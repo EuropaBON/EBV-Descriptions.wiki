@@ -11,4 +11,4 @@
 |Temporal resolution||
 |Taxonomic scope||
 
-Go back to [Freshwater Species Populations](./Freshwater-Community-composition)
+Go back to [Freshwater Community composition](./Freshwater-Community-composition)
