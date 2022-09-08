@@ -1,10 +1,10 @@
-# Freshwater Carbon stock (based on ecosystem typology)
+# Carbon stock (based on ecosystem typology)
 
 |Key|Value|
 |---|---|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
-|EBV name|Freshwater Carbon stock (based on ecosystem typology)|
+|EBV name|Carbon stock (based on ecosystem typology)|
 |Definition||
 |Metric||
 |Spatial resolution||
