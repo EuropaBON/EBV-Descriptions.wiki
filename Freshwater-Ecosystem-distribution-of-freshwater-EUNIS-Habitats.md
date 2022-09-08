@@ -1,10 +1,10 @@
-# Freshwater Ecosystem distribution of freshwater EUNIS Habitats
+# Ecosystem distribution of freshwater EUNIS Habitats
 
 |Key|Value|
 |---|---|
 |Realm|Freshwater|
 |EBV class|Ecosystem Structure|
-|EBV name|Freshwater Ecosystem distribution of freshwater EUNIS Habitats|
+|EBV name|Ecosystem distribution of freshwater EUNIS Habitats|
 |Definition||
 |Metric||
 |Spatial resolution||
