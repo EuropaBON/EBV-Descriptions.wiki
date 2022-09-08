@@ -1,10 +1,10 @@
-# Functional diversity of marine phyto
+# Functional diversity of marine phyto/zooplankton (based on traits)
 
 |Key|Value|
 |---|---|
 |Realm|Marine |
-|EBV class|Species populations|
-|EBV name|Functional diversity of marine phyto|
+|EBV class|Community composition|
+|EBV name|Functional diversity of marine phyto/zooplankton (based on traits)|
 |Definition||
 |Metric||
 |Spatial resolution||
