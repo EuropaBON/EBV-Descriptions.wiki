@@ -4,7 +4,7 @@
 |---|---|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species abundance of wetland birds|
+|EBV name|Species distribution of amphibians and freshwater reptiles|
 |Definition||
 |Metric||
 |Spatial resolution||
