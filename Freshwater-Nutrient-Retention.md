@@ -1,10 +1,10 @@
-# Freshwater Nutrient Retention
+# Nutrient Retention/Regulation of freshwater quality
 
 |Key|Value|
 |---|---|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
-|EBV name|Freshwater Nutrient Retention|
+|EBV name|Nutrient Retention/Regulation of freshwater quality|
 |Definition||
 |Metric||
 |Spatial resolution||
