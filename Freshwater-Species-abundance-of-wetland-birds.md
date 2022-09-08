@@ -9,3 +9,5 @@
 |Spatial resolution|1 × 1 km – 10 × 10 km   |
 |Temporal resolution|1 year |
 |Taxonomic scope|Wetland birds (as listed in Birds Directive or relevant for Ramsar convention)|
+
+[go back to Freshwater Species Populations](./Freshwater Species Populations)
