@@ -1,4 +1,4 @@
-# Overview of the EBV Names for freshwater - Species Populations
+# Overview of the EBV Names for marine - Species Populations
 
 * [Species distribution of marine fishes](./Marine-Species-distribution-of-marine-fishes)
 
