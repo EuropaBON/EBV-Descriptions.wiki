@@ -10,4 +10,4 @@
 |Temporal resolution|1 year |
 |Taxonomic scope|Wetland birds (as listed in Birds Directive or relevant for Ramsar convention)|
 
-[go back to Freshwater Species Populations](./Freshwater-Species-Populations)
+Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
