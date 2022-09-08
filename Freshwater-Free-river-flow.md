@@ -1,10 +1,10 @@
-# Free river flow
+# Free river flow/River continuity (including lakes and ponds connectivity)
 
 |Key|Value|
 |---|---|
 |Realm|Freshwater|
 |EBV class|Ecosystem Structure|
-|EBV name|Free river flow|
+|EBV name|Free river flow/River continuity (including lakes and ponds connectivity)|
 |Definition||
 |Metric||
 |Spatial resolution||
