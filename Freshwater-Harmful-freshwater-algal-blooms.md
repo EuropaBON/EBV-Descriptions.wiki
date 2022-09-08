@@ -1,10 +1,10 @@
-# Freshwater Harmful freshwater algal blooms
+# Harmful freshwater algal blooms
 
 |Key|Value|
 |---|---|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
-|EBV name|Freshwater Harmful freshwater algal blooms|
+|EBV name|Harmful freshwater algal blooms|
 |Definition||
 |Metric||
 |Spatial resolution||
