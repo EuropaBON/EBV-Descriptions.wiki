@@ -2,6 +2,7 @@
 
 |Key|Value|
 |---|---|
+|ID|20|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
 |EBV name|Carbon sequestration (based on ecosystem typology) and GHG emissions|
