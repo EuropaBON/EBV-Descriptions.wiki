@@ -4,7 +4,7 @@
 |---|---|
 |ID|68|
 |Realm| Terrestrial|
-|EBV class|Ecosystem Structure|
+|EBV class|Ecosystem Function|
 |EBV name|Ecosystem carbon pool (above and below ground)|
 |Definition||
 |Metric||
