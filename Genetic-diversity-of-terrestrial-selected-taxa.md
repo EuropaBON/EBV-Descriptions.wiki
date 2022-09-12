@@ -1,4 +1,4 @@
-# Genetic diversity of terrestrial (selected
+# Genetic diversity of terrestrial (selected/priority?) taxa
 
 |Key|Value|
 |---|---|
