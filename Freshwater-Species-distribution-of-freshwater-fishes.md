@@ -1,11 +1,11 @@
-# Species abundance of wetland birds
+# Species distribution of freshwater fishes
 
 |Key|Value|
 |---|---|
 |ID|2|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species abundance of wetland birds|
+|EBV name|Species distribution of freshwater fishes|
 |Definition||
 |Metric||
 |Spatial resolution||
