@@ -16,7 +16,7 @@
 
 * [Species distribution of terrestrial plants (all vascular; priority)](./Terrestrial-Species-distribution-of-terrestrial-plants)
 
-* [Species-distribution-of-(all/main)-trees](./Terrestrial-Species-distribution-of-(all/main)-trees)
+* [Species-distribution-of-(all/main)-trees](./Terrestrial-Species-distribution-of-main-trees)
 
 * [Species-distribution-(abundance?)-of-lichens-(as-indicators-of-pollution)](./Terrestrial-Species-distribution-(abundance?)-of-lichens)
 
