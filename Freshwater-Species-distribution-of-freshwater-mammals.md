@@ -1,6 +1,7 @@
 # Species distribution of freshwater mammals
 |Key|Value|
 |---|---|
+|ID|4|
 |Realm|Freshwater|
 |EBV class|Species populations|
 |EBV name|Species distribution of freshwater mammals|
