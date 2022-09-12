@@ -1,6 +1,7 @@
 # Marine primary productivity
 |Key|Value|
 |---|---|
+|ID|39|
 |Realm|Marine |
 |EBV class|Ecosystem function|
 |EBV name|Marine primary productivity|
