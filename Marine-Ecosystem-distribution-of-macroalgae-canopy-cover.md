@@ -2,6 +2,7 @@
 
 |Key|Value|
 |---|---|
+|ID|32|
 |Realm|Marine |
 |EBV class|Ecosystem structure|
 |EBV name|Ecosystem distribution of macroalgae canopy cover|
