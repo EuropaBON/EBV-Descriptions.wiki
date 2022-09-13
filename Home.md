@@ -1,6 +1,9 @@
 # EBV Descriptions
 The detailed description of the EBVs is divided into the different realm and EBV classes.
 
+## Master EBV List
+[Overview table](./Master-EBV-List) holding all 72 EBV definitions in one view.
+
 ## Terrestrial
 - [Genetic composition](./Terrestrial-Genetic-Composition)
 - [Species populations](./Terrestrial-Species-Populations)
@@ -22,3 +25,9 @@ The detailed description of the EBVs is divided into the different realm and EBV
 - [Community composition](./Freshwater-Community-Composition)
 - [Ecosystem structure](./Freshwater-Ecosystem-Structure)
 - [Ecosystem function](./Freshwater-Ecosystem-Function)
+
+## Generic Glossary (Joana)
+Click [here](./generic-glossary) to find a glossary presenting definitions and relevant concepts used in this report.
+
+## EBV Glossary (Henrique)
+Click [here](./ebv-glossary) to find a glossary about the EBV terms.
