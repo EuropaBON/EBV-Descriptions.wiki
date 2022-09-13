@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|50x50km - 200x200km|
 |Temporal resolution unit|10 years|
-|Taxonomic scope|Priority taxa in the Birds and Habitats Directives|
+|Taxonomic/ ecosystem focus group|Priority taxa in the Birds and Habitats Directives|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
