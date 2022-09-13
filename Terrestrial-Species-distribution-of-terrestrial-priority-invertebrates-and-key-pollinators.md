@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|Terrestrial priority invertebrates and key pollinators (EUPoMS)|
+|Taxonomic/ ecosystem focus group|Terrestrial priority invertebrates and key pollinators (EUPoMS)|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
