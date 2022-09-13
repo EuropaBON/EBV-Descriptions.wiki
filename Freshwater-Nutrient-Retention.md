@@ -1,15 +1,16 @@
-# Nutrient Retention/Regulation of freshwater quality
+# Nutrient Retention/ Regulation of freshwater quality
 
 |Key|Value|
 |---|---|
 |ID|18|
 |Realm|Freshwater|
-|EBV class|Ecosystem Function|
-|EBV name|Nutrient Retention/Regulation of freshwater quality|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|EBV class|Ecosystem function|
+|EBV name|Nutrient Retention/ Regulation of freshwater quality|
+|Step in identification process|User & Policy Needs Assessment|
+|Definition|The amount and retention of nutrients (e.g. nitrogen and phosphorus) within catchments over time.|
+|Metric|- Nutrient (P, N) concentrations - Nutrient (P, N) retention|
+|Spatial resolution unit|Lakes and river catchments as delineated by [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
+|Temporal resolution unit|6 months – 1 year|
+|Taxonomic/ ecosystem focus group|ECRINS lakes and river catchments|
 
-Go back to [Freshwater Ecosystem Function](./Freshwater-Ecosystem-Function)
+Go back to [Freshwater Ecosystem Structure](./Freshwater-Ecosystem-Structure)
