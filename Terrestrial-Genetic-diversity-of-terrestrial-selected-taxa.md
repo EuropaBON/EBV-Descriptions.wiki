@@ -6,6 +6,7 @@
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
 |EBV name|Genetic diversity of terrestrial (selected|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
 |Spatial resolution unit|50x50km - 200x200km|
