@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|5 years (max)|
-|Taxonomic scope|66 IAS of Union concern|
+|Taxonomic/ ecosystem focus group|66 IAS of Union concern|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
