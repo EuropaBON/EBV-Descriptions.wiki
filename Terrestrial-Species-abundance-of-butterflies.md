@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Current/ extended list of species underlying the European grassland butterfly indicator|
+|Taxonomic/ ecosystem focus group|Current/ extended list of species underlying the European grassland butterfly indicator|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
