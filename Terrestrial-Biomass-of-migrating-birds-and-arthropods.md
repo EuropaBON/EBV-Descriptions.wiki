@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Community Composition|
 |EBV name| Biomass of migrating birds and arthropods|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1km - 10x10km|
+|Temporal resolution unit|Real-time|
+|Taxonomic scope|All bird migrants (by size class); selected migrating arthropod species in agroecosystems|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
