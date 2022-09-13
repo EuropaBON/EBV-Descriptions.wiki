@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|Ecosystem based; national|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Forest arthropods; beetles|
+|Taxonomic/ ecosystem focus group|Forest arthropods; beetles|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
