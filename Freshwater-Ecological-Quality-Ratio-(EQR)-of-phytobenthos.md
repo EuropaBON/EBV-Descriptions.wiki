@@ -2,7 +2,7 @@
 
 |Key|Value|
 |---|---|
-|ID|10|
+|ID|11|
 |Realm|Freshwater|
 |EBV class|Community composition|
 |EBV name| Ecological Quality Ratio (EQR) of phytobenthos|
