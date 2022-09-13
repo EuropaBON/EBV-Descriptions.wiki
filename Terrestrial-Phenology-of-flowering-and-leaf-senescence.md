@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|1 week-1 month|
-|Taxonomic scope|Flowering plants and deciduous trees|
+|Taxonomic/ ecosystem focus group|Flowering plants and deciduous trees|
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
