@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10m|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Trees|
+|Taxonomic/ ecosystem focus group|Trees|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
