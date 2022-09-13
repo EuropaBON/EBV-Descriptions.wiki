@@ -8,8 +8,8 @@
 |EBV name|Inbreeding (genetic composition) of terrestrial priority taxa|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|per country or per population|
+|Temporal resolution unit|12 years|
+|Taxonomic scope|A subset of priority taxa in the Birds and Habitats Directives|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
