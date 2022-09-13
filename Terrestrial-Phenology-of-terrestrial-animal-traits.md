@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name| Phenology of terrestrial animal traits (e.g., frog spawning, birds start nesting, migrant bird arrival, emergence [mean flight date] of butterflies)|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10km|
+|Temporal resolution unit|1 week (traits derived from weekly distribution data)|
+|Taxonomic scope|Frogs, birds, butterflies|
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
