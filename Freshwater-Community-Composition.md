@@ -2,7 +2,7 @@
 
 * [Ecological Quality Ratio (EQR) of phytoplankton in lakes](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-phytoplankton-in-lakes)
 
-* [Community composition of macrophytes (Ecological Quality Ratio)](./Freshwater-Community-composition-of-macrophytes)
+* [Ecological Quality Ratio (EQR) of macrophytes](./Freshwater-Community-composition-of-macrophytes)
 
 * [Community composition of phytobenthos (Ecological Quality Ratio)](./Freshwater-Community-composition-of-phytobenthos)
 
