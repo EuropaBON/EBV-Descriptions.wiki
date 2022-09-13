@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|Terrestrial birds|
+|Taxonomic/ ecosystem focus group|Terrestrial birds|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
