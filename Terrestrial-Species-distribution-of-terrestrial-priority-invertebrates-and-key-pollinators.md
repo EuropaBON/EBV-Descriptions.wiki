@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name| Species distribution of terrestrial priority invertebrates and key pollinators|
+|Step in identification process|Internal review process|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10km - 50x50km|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Terrestrial priority invertebrates and key pollinators (EUPoMS)|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
