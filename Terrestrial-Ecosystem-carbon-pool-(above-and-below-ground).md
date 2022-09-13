@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Ecosystem Function|
 |EBV name|Ecosystem carbon pool (above and below ground)|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10m - 30x30m|
+|Temporal resolution unit|1 year|
+|Taxonomic scope|Ecosystem type|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
