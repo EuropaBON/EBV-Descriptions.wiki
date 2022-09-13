@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name| Species abundance of butterflies|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution|10x10km - 50x50km|
+|Temporal resolution|1 year|
+|Taxonomic scope|Current/ extended list of species underlying the European grassland butterfly indicator|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
