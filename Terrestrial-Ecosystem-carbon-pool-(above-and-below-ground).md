@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10m - 30x30m|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Ecosystem type|
+|Taxonomic/ ecosystem focus group|Ecosystem type|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
