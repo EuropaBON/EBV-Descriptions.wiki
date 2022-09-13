@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|animal vectors: 10x10km - 50x50km; crop pests: 100x100m - 1x1km|
 |Temporal resolution unit|Animal vectors: real-time; crop pests: strongly species-dependent|
-|Taxonomic scope|Animal vector: Aedes albopictus; crop pests: not yet defined|
+|Taxonomic/ ecosystem focus group|Animal vector: _Aedes albopictus_; crop pests: not yet defined|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
