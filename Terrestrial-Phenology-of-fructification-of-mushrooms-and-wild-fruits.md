@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name| Phenology of fructification of mushrooms and wild fruits|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1km - 10x10km|
+|Temporal resolution unit|1 week|
+|Taxonomic scope|Wild fruits and mushrooms|
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
