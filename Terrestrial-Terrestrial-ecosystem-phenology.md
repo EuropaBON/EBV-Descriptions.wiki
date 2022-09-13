@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Ecosystem Function|
 |EBV name|Terrestrial ecosystem phenology|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10m|
+|Temporal resolution unit|1 year|
+|Taxonomic scope|Trees|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
