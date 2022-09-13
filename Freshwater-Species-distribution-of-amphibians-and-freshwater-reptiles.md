@@ -6,10 +6,11 @@
 |Realm|Freshwater|
 |EBV class|Species populations|
 |EBV name|Species distribution of amphibians and freshwater reptiles|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Step in identification process|User & Policy Needs Assessment|
+|Definition|The presence/absence or probability of occurrence of each European amphibian and freshwater reptile species within contiguous spatial units (grid cells) over time.|
+|Metric|- Binary presence/absence - Probability of occurrence|
+|Spatial resolution|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
+|Temporal resolution|3-6 years|
+|Taxonomic scope|All European amphibians and freshwater reptiles|
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
