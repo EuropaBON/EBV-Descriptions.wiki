@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|Rare and priority: 1 year; migratory: real-time; common: 1 year|
-|Taxonomic scope||
+|Taxonomic/ ecosystem focus group||
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
