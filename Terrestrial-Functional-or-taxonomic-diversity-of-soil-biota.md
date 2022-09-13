@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Community Composition|
 |EBV name| Functional or taxonomic diversity of soil biota|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1m|
+|Temporal resolution unit|1 year|
+|Taxonomic scope|Collembola, Acari, small Coleoptera, fungi|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
