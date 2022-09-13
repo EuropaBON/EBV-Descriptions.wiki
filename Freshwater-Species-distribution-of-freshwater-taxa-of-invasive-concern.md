@@ -5,10 +5,11 @@
 |Realm|Freshwater|
 |EBV class|Species populations|
 |EBV name|Species distribution of freshwater taxa of invasive concern|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Step in identification process|User & Policy Needs Assessment|
+|Definition|The presence/absence or probability of occurrence of invasive freshwater species within lakes and river catchments over time |
+|Metric|- Binary presence/absence - Probability of occurrence|
+|Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
+|Temporal resolution unit|3-6 years|
+|Taxonomic/ ecosystem focus group|Freshwater species specified in the [Consolidated List of Invasive Alien Species of Union Concern](https://ec.europa.eu/environment/nature/invasivealien/list/index_en.htm)|
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
