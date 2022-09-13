@@ -10,8 +10,7 @@
 |Metric|- Binary presence/absence - Probability of occurrence|
 |Spatial resolution unit|Lakes and river catchments as delineated in ECRINS (European catchments and Rivers network system)|
 |Temporal resolution unit|3-6 years|
-|Taxonomic/ ecosystem focus group|Freshwater invertebrate species listed in the Habitats Directive Annex II:
-Dragonflies: _Coenagrion_ _hylas_, _C. mercuriale_, _Cordulegaster trinacriae_, _Gomphus graslinii_, _Leucorrhina pectoralis_, _Lindenia tetraphylla_, _Macromia splendens_, _Ophiogomphus cecilia_, _Oxygastra curtisii_
+|Taxonomic/ ecosystem focus group|Freshwater invertebrate species listed in the Habitats Directive Annex II: Dragonflies: _Coenagrion_ _hylas_, _C. mercuriale_, _Cordulegaster trinacriae_, _Gomphus graslinii_, _Leucorrhina pectoralis_, _Lindenia tetraphylla_, _Macromia splendens_, _Ophiogomphus cecilia_, _Oxygastra curtisii_
 Bivalves: _Margaritifera margaritifera_ and _Unio crassus_
 Freshwater invertebrate species listed in the Habitats Directive Annex IV:
 Dragonflies: _Aeshna viridis, Cordulegaster trinacriae, Gomphus graslinii, Leucorrhina albifrons, L. caudalis, L. pectoralis, Lindenia tetraphylla, Macromia splendens, Ophiogomphus cecilia, Oxygastra curtisii, Stylurus flavipes and Sympecma braueri_
