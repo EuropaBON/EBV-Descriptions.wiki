@@ -8,7 +8,7 @@
 |Step in ID process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of invertebrate species within lakes and river catchments over time.|
 |Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|Lakes and river catchments as delineated in ECRINS (European catchments and Rivers network system)|
+|Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ ecosystem focus group|Freshwater invertebrate species listed in the Habitats Directive Annex II: Dragonflies: _Coenagrion_ _hylas_, _C. mercuriale_, _Cordulegaster trinacriae_, _Gomphus graslinii_, _Leucorrhina pectoralis_, _Lindenia tetraphylla_, _Macromia splendens_, _Ophiogomphus cecilia_, _Oxygastra curtisii_ Bivalves: _Margaritifera margaritifera_ and _Unio crassus_ Freshwater invertebrate species listed in the Habitats Directive Annex IV: Dragonflies: _Aeshna viridis, Cordulegaster trinacriae, Gomphus graslinii, Leucorrhina albifrons, L. caudalis, L. pectoralis, Lindenia tetraphylla, Macromia splendens, Ophiogomphus cecilia, Oxygastra curtisii, Stylurus flavipes and Sympecma braueri_ Bivalves: _Lithophaga lithophaga, Pinna nobilis, Margaritifera auricularia_ and _Unio crassus_ Pollution-sensitive benthic invertebrates that are monitored for the Water Framework Directive: Mayflies (Ephemeroptera) Stoneflies (Plecoptera) Caddisflies (Trichoptera)|
 
