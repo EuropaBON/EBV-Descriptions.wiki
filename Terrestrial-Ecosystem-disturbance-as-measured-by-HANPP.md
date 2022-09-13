@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Ecosystem Function|
 |EBV name|Ecosystem disturbance as measured by HANPP|
+|Step in identification process|Internal review process|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10m|
+|Temporal resolution unit|10 days|
+|Taxonomic scope|EUNIS forest habitats|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
