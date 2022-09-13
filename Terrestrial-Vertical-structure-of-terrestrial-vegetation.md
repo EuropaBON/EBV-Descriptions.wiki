@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1m-10x10m|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|Vegetation height (m); vertical complexity; cover and vegetation density of layers|
+|Taxonomic/ ecosystem focus group|Vegetation height (m); vertical complexity; cover and vegetation density of layers|
 
 Go back to [Terrestrial Ecosystem Structure](./Terrestrial-Ecosystem-Structure)
