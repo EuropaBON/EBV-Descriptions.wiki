@@ -1,4 +1,4 @@
-# Community composition of phytoplankton in lakes
+# Ecological Quality Ratio (EQR) of phytoplankton in lakes
 
 |Key|Value|
 |---|---|
