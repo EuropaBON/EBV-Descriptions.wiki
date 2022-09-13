@@ -10,6 +10,6 @@
 |Metric|- Binary presence/absence - Probability of occurrence|
 |Spatial resolution unit|10x10 km - 50x50km|
 |Temporal resolution unit|3-6 years|
-|Taxonomic/ecosystem focus group|Freshwater mammal species listed in the Habitats Directive (_Lutra_ _lutra_, Galemys pyrenaicus, Mustela lutreola)|
+|Taxonomic/ecosystem focus group|Freshwater mammal species listed in the Habitats Directive (_Lutra_ _lutra_, _Galemys_ _pyrenaicus_, _Mustela_ _lutreola_)|
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
