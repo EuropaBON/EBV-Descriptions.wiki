@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km|
 |Temporal resolution unit|1 week (traits derived from weekly distribution data)|
-|Taxonomic scope|Frogs, birds, butterflies|
+|Taxonomic/ ecosystem focus group|Frogs, birds, butterflies|
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
