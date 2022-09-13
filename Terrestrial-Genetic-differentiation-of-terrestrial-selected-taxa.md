@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
 |EBV name|Genetic differentiation of terrestrial (selected/ priority?) taxa|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|per country or per population|
+|Temporal resolution unit|10 years|
+|Taxonomic scope|A subset of priority taxa in the Birds and Habitats Directives|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
