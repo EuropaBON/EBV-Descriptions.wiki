@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|Real-time|
-|Taxonomic scope|All bird migrants (by size class); selected migrating arthropod species in agroecosystems|
+|Taxonomic/ ecosystem focus group|All bird migrants (by size class); selected migrating arthropod species in agroecosystems|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
