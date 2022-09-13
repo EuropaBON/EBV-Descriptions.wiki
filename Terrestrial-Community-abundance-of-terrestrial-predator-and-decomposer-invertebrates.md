@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Community Composition|
 |EBV name| Community abundance of terrestrial predator and decomposer invertebrates|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10km - 50x50km|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Predator and decomposer invertebrates|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
