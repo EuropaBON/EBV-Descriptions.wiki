@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|EUNIS priority habitats|
+|Taxonomic/ ecosystem focus group|EUNIS priority habitats|
 
 Go back to [Terrestrial Ecosystem Structure](./Terrestrial-Ecosystem-Structure)
