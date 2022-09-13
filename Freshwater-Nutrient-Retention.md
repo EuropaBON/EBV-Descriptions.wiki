@@ -13,4 +13,4 @@
 |Temporal resolution unit|6 months – 1 year|
 |Taxonomic/ ecosystem focus group|ECRINS lakes and river catchments|
 
-Go back to [Freshwater Ecosystem Structure](./Freshwater-Ecosystem-Structure)
+Go back to [Freshwater Ecosystem Function](./Freshwater-Ecosystem-Function)
