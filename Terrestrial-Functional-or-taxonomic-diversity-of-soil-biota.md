@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1m|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Collembola, Acari, small Coleoptera, fungi|
+|Taxonomic/ ecosystem focus group|Collembola, Acari, small Coleoptera, fungi|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
