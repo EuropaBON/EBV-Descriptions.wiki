@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|All/ main tree species|
+|Taxonomic/ ecosystem focus group|All/ main tree species|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
