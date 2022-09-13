@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Community Composition|
 |EBV name| Community abundance and taxonomic diversity of pollinator insects|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|National scale to NUTS III; 100x100m UK|
+|Temporal resolution unit| 1-5 years (rotation across years)|
+|Taxonomic scope|All pollinator insects|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
