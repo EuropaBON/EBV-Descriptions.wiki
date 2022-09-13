@@ -1,16 +1,16 @@
-#  Ecological Quality Ratio (EQR) of macrophytes
+#  Ecological Quality Ratio (EQR) of phytobenthos
 
 |Key|Value|
 |---|---|
 |ID|10|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name| Ecological Quality Ratio (EQR) of macrophytes|
+|EBV name| Ecological Quality Ratio (EQR) of phytobenthos|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|Community composition of macrophytes (Ecological Quality Ratio) based on presence-absence data|
-|Metric|The Ecological Quality Ratio (EQR) of macrophytes in European lakes, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of macrophyte community composition and its deviation from a reference condition.|
-|Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
-|Temporal resolution unit|6 years|
-|Taxonomic/ ecosystem focus group|All macrophytes species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 2, Lakes](https://op.europa.eu/en/publication-detail/-/publication/7c03183f-a1b8-4608-9d6d-7bde9fa12e02/language-en))|
+|Definition|The ecological status of phytobenthos in European rivers, measured as Ecological Quality Ratio (EQR).|
+|Metric|The Ecological Quality Ratio (EQR) of phytobenthos in European rivers, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of phytobenthos community composition and its deviation from a reference condition.|
+|Spatial resolution unit|River catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
+|Temporal resolution unit|1-3 years|
+|Taxonomic/ ecosystem focus group|Phytobenthic species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 1, Rivers](https://op.europa.eu/en/publication-detail/-/publication/7be88d33-c8d2-4c6b-a9f2-0a274d6d782b/language-en/format-PDF/source-search))|
 
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
