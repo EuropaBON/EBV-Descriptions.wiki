@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|per country or per population|
 |Temporal resolution unit|12 years|
-|Taxonomic scope unit|A subset of priority taxa in the Birds and Habitats Directives|
+|Taxonomic/ ecosystem focus group|A subset of priority taxa in the Birds and Habitats Directives|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
