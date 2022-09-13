@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name| Phenology of flowering and leaf senescence|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|10x10km - 50x50km|
+|Temporal resolution unit|1 week-1 month|
+|Taxonomic scope|Flowering plants and deciduous trees|
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
