@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Community Composition|
 |EBV name| Community biomass of soil microbes|
+|Step in identification process|Internal review process|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1km|
+|Temporal resolution unit| 3 years|
+|Taxonomic scope|Soil microbial species|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
