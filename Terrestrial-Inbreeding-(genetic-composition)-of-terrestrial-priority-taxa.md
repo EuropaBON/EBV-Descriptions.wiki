@@ -6,6 +6,7 @@
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
 |EBV name|Inbreeding (genetic composition) of terrestrial priority taxa|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
 |Spatial resolution unit|per country or per population|
