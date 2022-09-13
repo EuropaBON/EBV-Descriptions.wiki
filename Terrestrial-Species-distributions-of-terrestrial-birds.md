@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name|Species distributions of terrestrial birds|
+|Step in identification process|User & Policy Needs Assessment|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1km - 10x10km|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Terrestrial birds|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
