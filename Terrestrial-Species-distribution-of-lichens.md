@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|Ecological quality indicator lichens|
+|Taxonomic/ ecosystem focus group|Ecological quality indicator lichens|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
