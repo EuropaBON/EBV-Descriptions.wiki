@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km|
 |Temporal resolution unit| 3 years|
-|Taxonomic scope|Soil microbial species|
+|Taxonomic/ ecosystem focus group|Soil microbial species|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
