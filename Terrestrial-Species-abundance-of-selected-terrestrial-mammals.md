@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Carnivora, Artiodactyla and bats|
+|Taxonomic/ ecosystem focus group|Carnivora, Artiodactyla and bats|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
