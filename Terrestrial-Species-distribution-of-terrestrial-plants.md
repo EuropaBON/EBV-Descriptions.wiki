@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|priority: 1x1km - 10x10km; vascular: 10x10km - 50x50km|
 |Temporal resolution unit|Priority: 1 year; vascular: 5 years|
-|Taxonomic scope|All/priority vascular plant species|
+|Taxonomic/ ecosystem focus group|All/priority vascular plant species|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
