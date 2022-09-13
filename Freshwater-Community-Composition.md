@@ -10,6 +10,7 @@
 
 * [Ecological Quality Ratio (EQR) of fish](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-fish)
 
-* [Community composition of zooplankton (Ecological Quality Ratio)](./Freshwater-Community-composition-of-zooplankton)
+* [Ecological Quality Ratio (EQR) of zooplankton](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-zooplankton)
+
 
 Go back to [home page](./Home)
