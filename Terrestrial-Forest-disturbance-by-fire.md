@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|10x10m|
 |Temporal resolution unit|10 days|
-|Taxonomic scope|EUNIS forest habitats|
+|Taxonomic/ ecosystem focus group|EUNIS forest habitats|
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
