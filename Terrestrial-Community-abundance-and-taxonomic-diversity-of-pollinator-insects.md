@@ -11,6 +11,6 @@
 |Metric||
 |Spatial resolution unit|National scale to NUTS III; 100x100m UK|
 |Temporal resolution unit| 1-5 years (rotation across years)|
-|Taxonomic scope|All pollinator insects|
+|Taxonomic/ ecosystem focus group|All pollinator insects|
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
