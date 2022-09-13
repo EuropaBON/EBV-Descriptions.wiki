@@ -6,10 +6,11 @@
 |Realm| Terrestrial|
 |EBV class|Ecosystem Structure|
 |EBV name| Vertical structure of terrestrial vegetation|
+|Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Spatial resolution unit|1x1m-10x10m|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Vegetation height (m); vertical complexity; cover and vegetation density of layers|
 
 Go back to [Terrestrial Ecosystem Structure](./Terrestrial-Ecosystem-Structure)
