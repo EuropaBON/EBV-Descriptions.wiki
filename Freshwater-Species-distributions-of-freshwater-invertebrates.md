@@ -5,7 +5,7 @@
 |Realm|Freshwater|
 |EBV class|Species populations|
 |EBV name| Species distributions of freshwater invertebrates|
-|Step in ID process|Internal review process|
+|Step in identification process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of invertebrate species within lakes and river catchments over time.|
 |Metric|- Binary presence/absence - Probability of occurrence|
 |Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
