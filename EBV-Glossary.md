@@ -4,24 +4,24 @@
 |---|---|---|---|
 |Genetic diversity|The count of the number of alleles in a population (richness) or expected and observed proportion of heterozygotes in a population at equilibrium (evenness), often measured at the population level, but could also be reported across contigouous spatial units. Adapted from Hoban et al. 2022.|This is probably the only genetic EBV that could be used in contigous spatial units|Yes (HP)|
 |Genetic differentiation|The number of genetic lineages/units within a species or alternatively, the degree of genetic differentiation among populations or units measured across species range or specific region. Hoban et al. 2022.||Yes (HP)|
-|Effective population size||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|Effective population size|The size of an ideal population that loses genetic variation at the same rate as the focal population. Hoban et al. 2022.||Yes (HP)|
+|Inbreeding|Degree of relatedness between pairs of individuals, mating among relatives, or identity by descent for a population. Hoban et al. 2022.||Yes (HP)|
+|Species distribution|The probability of occurrence for the species or group of species of interest along contiguous spatio-temporal units (often grid cells). In some cases it may be just a binary variable corresponding the presence/absence of the species, in others it may refer to the probability that the cell is occupied by the species of interest in a given time period. Jetz et al. 2019.||Yes (HP)|
+|Species abundance|The estimated count of individuals of a species or group of species of interest at the chosen resolution of contiguous spatio-temporal units (often grid cells). Jetz et al. 2019.||Yes (HP)|
+|Morphology|Values of dimensions related to shape and other physical traits of organisms (e.g., volume, mass, and height), for each species in the taxonomic scope at the chosen resolution of contiguous spatial temporal units. (adapted from Kissling et al. 2018). If species identity is not known, then it should be reported in trait diversity.||Yes (HP)|
+|Physiology|Values of traits related to biochemical or physical functions and mechanisms that have the potential to impact the ability of organisms to respond to their environment  for each species in the taxonomic scope at the chosen resolution of contiguous spatial temporal units. Adapted from Kissling et al. 2018. If species identity is not known, then it should be reported in trait diversity.||Yes (HP)|
+|Reproduction|Values about traits related to reproduction such as age at matury or number of offspring for each species in the taxonomic scope at the chosen resolution of contiguous spatial temporal units. If species identity is not known, then it should be reported in trait diversity.||Yes (HP)|
+|Phenology|The timing of cyclical biological phenomena, such as the presence, absence, abundance, or duration of seasonal activities of organisms (Kissling et al. 2018) for each species in the taxonomic scope at the chosen resolution of contigous spatial and temporal units. This can include the date of emergence of leaves and flowers, the first flight of butterflies, the first appearance of migratory birds, the date of leaf colouring and fall in deciduous trees, the dates of egg-laying of birds and amphibia, or the timing of the developmental cycles of honey bee colonies. If species identity is not known, then it should be reported in ecosystem phenology.||Yes (HP)|
+|Movement|Values of metrics related to the spatial mobility of specific taxonomic groups (e.g. natal dispersal distance, migration routes) for each species at the chosen resolution of contiguous spatial-temporal units. If species identity is not known, then it should be reported in trait diversity.||Yes (HP)|
+|Live cover fraction|The ratio per unit area of the vertical projection of area covered by living organisms, such as vegetation, macroalgae or live hard coral. for contigous spaital temporal units.|||
+|Ecosystem distribution|The area or probability of occurrence of one or more ecosystems of interest over the chosen resolution of contiguous spatio-temporal units (often grid cells). In some cases, this could be just a binary variable (presence/absence) or correspond to the output of a probabilistic model for one or more ecosystem types. Can be reported for different ecosystems as specified in the biological entity scope.||Yes (HP)|
+|Ecosystem vertical profile|Relative vertical distribution of volume and biomass in the ecosystem of interest over contiguous spatial-temporal units. Can be reported for different ecosystems as specified in the biological entity scope.||Yes (HP)|
+|Primary productivity|Estimated rate at which energy is converted to organic matter by photosynthetic producers over contiguous spatial-temporal units.  Can be reported for different ecosystems as specified in the biological entity scope.||Yes (HP)|
+|Ecosystem phenology|The timing of cyclic processes observed at the ecosystem level, such as the start or duration of vegetation activity, phytoplankton blooms, over continouus spatial temporal units.  Can be reported for different ecosystems as specified in the biological entity scope.||Yes (HP)|
+|Ecosystem disturbance|The amount of deviance in the functioning of each ecosystem  from its regular dynamics over contigous spatial-temporal units. Can be reported for different ecosystems as specified in the biological entity scope.||Yes (HP)|
+|Community abundance|The estimated count or biomass of all individuals in the community focus group at the chosen resolution of contiguous spatial and temporal units (often grid cells). Can be reported for different communities as specfied in the biological entity scope.||Yes (HP)|
+|Taxonomic/ phylogenetic diversity|The diversity of species identities and/or phylogenetic positions of organisms in ecological assemblages (GEO BON) over contiguous spatial-temporal units. There are many metrics that can be used, such a species richness, different Hill numbers, phylogenetic diversity, etc. Can be reported for different communities as specfied in the biological entity scope.||Yes (HP)|
+|Trait diversity|The diversity of traits of organisms within the focal communities in contiigouous spatial and temporal units. Typically this requires either a direct measurement of the whole community for each trait of interest, providing a distribution of the trait values in a community, often in a multidimensional trait space. This trait distribution is often summarized in a single metric (e.g. functional divergence or functional richness, Mason et al.l 2005). Alternatively there are measurements of abundance or presence of organisms in a community and a trait matrix describing the trait values for each species, which are use to reconstruct the trait distrubition in trait space. Can be reported for different communities as specfied in the biological entity scope.||Yes (HP)|
+|Interaction diversity|The diversity and structure of multi-trophic interactions between organisms and ecological assemblages (GEO BON) over contiguous spatial-temporal units. One could report the entire topology or more often topological properties such as diversity of interactions, connectedness, nestdness. Can be reported for different communities as specfied in the biological entity scope.||Yes (HP)|
 
 Go back to [home page](./Home)
