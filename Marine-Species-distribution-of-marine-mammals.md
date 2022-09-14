@@ -6,10 +6,11 @@
 |Realm|Marine |
 |EBV class|Species populations|
 |EBV name| Species distribution of marine mammals|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Step in identification process|User & Policy Needs Assessment|
+|Definition|The presence/absence (or probability of occurrence) of European marine mammal species within contiguous spatial units (grid cells) in EU's marine waters over time. or The predicted number of individuals of European marine mammal species in EU's marine waters within contiguous spatial units (grid cells) over time.|
+|Metric|- Binary presence/absence - Probability of occurrence or - Predicted number of individuals of marine mammal species - Modeled relative abundance of marine mammal  species|
+|Spatial resolution unit|10x10km - 50x50km|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|All marine mammals|
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
