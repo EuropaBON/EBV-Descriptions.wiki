@@ -6,10 +6,11 @@
 |Realm|Marine |
 |EBV class|Ecosystem function|
 |EBV name|Degree of seabed disturbance|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Step in identification process| Expert workshop|
+|Definition|The estimated amount of permanent or temporal disturbance of seabed substrate or morphology caused by human activities such as construction, dredging, sand and gravel extraction, deposition of dredged material, shipping and bottom trawling. |
+|Metric|Estimated amount or intensity of disturbance of seabed disturbance on benthic habitat over time.|
+|Spatial resolution unit|1x1km - 10x10km|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Seabed|
 
 Go back to [Marine Ecosystem function](./Marine-Ecosystem-function)
