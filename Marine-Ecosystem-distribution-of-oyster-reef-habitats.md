@@ -6,10 +6,11 @@
 |Realm|Marine |
 |EBV class|Ecosystem structure|
 |EBV name|Ecosystem distribution of oyster reef habitats|
-|Definition||
-|Metric||
-|Spatial resolution||
-|Temporal resolution||
-|Taxonomic scope||
+|Step in identification process| Internal review process|
+|Definition|Presence/absence or probability of occurrence of oyster reef habitats in EU's marine waters within contiguous spatial units (grid cells) over time.|
+|Metric|- Binary presence/absence - Probability of occurrence|
+|Spatial resolution unit|10x10m - 300x300m|
+|Temporal resolution unit|5 years|
+|Taxonomic scope|Oyster reefs|
 
 Go back to [Marine Ecosystem structure](./Marine-Ecosystem-structure)
