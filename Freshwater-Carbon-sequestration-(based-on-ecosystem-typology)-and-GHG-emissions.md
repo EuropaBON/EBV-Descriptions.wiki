@@ -1,4 +1,4 @@
-# 20. Carbon sequestration (based on ecosystem typology) and GHG emissions
+# Carbon sequestration (based on ecosystem typology) and GHG emissions
 
 |Key|Value|
 |---|---|
