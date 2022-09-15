@@ -11,6 +11,6 @@
 |Metric|- Binary presence/absence -Probability of occurrence|
 |Spatial resolution unit|50x50km - 200x200km|
 |Temporal resolution unit|5 years|
-|Taxonomic scope|Selected fish species|
+|Taxonomic/ ecosystem focus group|Selected fish species|
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
