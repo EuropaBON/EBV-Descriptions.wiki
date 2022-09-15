@@ -3,7 +3,7 @@
 |Key|Value|
 |---|---|
 |ID|23|
-|Realm|Marine |
+|Realm|Marine|
 |EBV class|Species populations|
 |EBV name|Species distribution of marine fishes|
 |Step in identification process|User & Policy Needs Assessment|
