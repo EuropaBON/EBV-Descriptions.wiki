@@ -1,5 +1,5 @@
-|Term|Description|Comments|Checked|
-|---|---|---|---|
+|Term|Description|
+|---|---|
 |EBV|Abbreviation for Essential Biodiversity Variable. EBVs are defined as the derived measurements required to study, report, and manage biodiversity change, focusing on status and trend in elements of biodiversity. EBVs are organized in six classes (Genetic composition, Species populations, Species traits, Community composition, Ecosystem functioning, Ecosystem structure) and cover the three earth realms (Marine, Terrestrial and Freshwater). https://geobon.org/ebvs||
 |<b><i>Genetic composition</b></i>||||
 |Infraspecific genetic diversity|The level of genetic variability within species populations. It is typically captured by two complementary metrics: the number of alleles in a population (richness) and the expected and observed proportion of heterozygotes in a population at equilibrium (evenness). Adapted from Hoban et al. 2022. |<br><br>Previous definition: "The count of the number of alleles in a population (richness) or expected and observed proportion of heterozygotes in a population at equilibrium (evenness), often measured at the population level, but could also be reported across contigouous spatial units."This is probably the only genetic EBV that could be used in contigous spatial units|Yes (HP, NF)|
