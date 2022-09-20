@@ -14,4 +14,8 @@
 |Taxonomic/ ecosystem focus group|Carnivora, Artiodactyla and bats|
 |Which EESVs can be deduced from this EBV?|Elimination of carcasses by scavengers|
 
+## comments:
+Jessi Junker:
+1) I couldn't align this EESV (proposed by an expert during the EBV workshop in April 2022) with a corresponding EESV category from the SEEA EA reference list.
+
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
