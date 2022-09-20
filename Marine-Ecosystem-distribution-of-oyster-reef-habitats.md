@@ -12,7 +12,7 @@
 |Spatial resolution unit|10x10m - 300x300m|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|Oyster reefs|
-|Which EESVs can be deduced from this EBV?|Biomass provisioning services|
+|Which EESVs can be deduced from this EBV?|Biomass provisioning services, Soil and sediment retention services|
 
 ## comments:
 Jessi Junker:
