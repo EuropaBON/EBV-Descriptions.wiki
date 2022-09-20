@@ -12,5 +12,6 @@
 |Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|1-3 years|
 |Taxonomic/ ecosystem focus group|Lake zooplankton species with indicator values|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
