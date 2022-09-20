@@ -12,5 +12,6 @@
 |Spatial resolution unit|10×10m (if derived from airborne laser scanning data) 100×100m (modeled from in-situ data)|
 |Temporal resolution unit|6 years|
 |Taxonomic/ ecosystem focus group|Riparian habitats (or distance defined from river)|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Ecosystem Structure](./Freshwater-Ecosystem-Structure)
