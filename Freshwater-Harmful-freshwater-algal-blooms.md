@@ -12,5 +12,6 @@
 |Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|Real-time, weekly-monthly during the growing season|
 |Taxonomic/ ecosystem focus group|ECRINS lakes|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Ecosystem Function](./Freshwater-Ecosystem-Function)
