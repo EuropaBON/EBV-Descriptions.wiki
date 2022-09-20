@@ -11,6 +11,9 @@
 |Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ ecosystem focus group|Freshwater invertebrate species listed in the Habitats Directive Annex II: Dragonflies: _Coenagrion_ _hylas_, _C. mercuriale_, _Cordulegaster trinacriae_, _Gomphus graslinii_, _Leucorrhina pectoralis_, _Lindenia tetraphylla_, _Macromia splendens_, _Ophiogomphus cecilia_, _Oxygastra curtisii_ Bivalves: _Margaritifera margaritifera_ and _Unio crassus_ Freshwater invertebrate species listed in the Habitats Directive Annex IV: Dragonflies: _Aeshna viridis, Cordulegaster trinacriae, Gomphus graslinii, Leucorrhina albifrons, L. caudalis, L. pectoralis, Lindenia tetraphylla, Macromia splendens, Ophiogomphus cecilia, Oxygastra curtisii, Stylurus flavipes and Sympecma braueri_ Bivalves: _Lithophaga lithophaga, Pinna nobilis, Margaritifera auricularia_ and _Unio crassus_ Pollution-sensitive benthic invertebrates that are monitored for the Water Framework Directive: Mayflies (Ephemeroptera) Stoneflies (Plecoptera) Caddisflies (Trichoptera)|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Biomass provisioning services|
+
+Jessi Junker:
+1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
