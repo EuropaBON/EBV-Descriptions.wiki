@@ -26,8 +26,8 @@ The detailed description of the EBVs is divided into the different realm and EBV
 - [Ecosystem structure](./Freshwater-Ecosystem-Structure)
 - [Ecosystem function](./Freshwater-Ecosystem-Function)
 
-## Generic Glossary (Joana)
-Click [here](./generic-glossary) to find a glossary presenting definitions and relevant concepts used the report for TR3.2 on gaps.
+## Generic Glossary
+Click [here](./generic-glossary) to find a glossary presenting definitions and relevant concepts used in WP3 and WP4.
 
 ## EBV Glossary (Henrique)
 Click [here](./ebv-glossary) to find a glossary about the EBV terms.
