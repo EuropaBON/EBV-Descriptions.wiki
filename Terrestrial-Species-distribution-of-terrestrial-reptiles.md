@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|5 years|
 |Taxonomic/ ecosystem focus group|All terrestrial reptiles|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
