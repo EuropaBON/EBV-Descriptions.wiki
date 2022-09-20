@@ -12,7 +12,7 @@
 |Spatial resolution unit|10x10m - 300x300m|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|Seagrass|
-|Which EESVs can be deduced from this EBV?|Flood mitigation services, Biomass provisioning services|
+|Which EESVs can be deduced from this EBV?|Flood mitigation services, Biomass provisioning services, Global climate regulation services, Soil and sediment retention services|
 
 ## comments:
 Jessi Junker:
