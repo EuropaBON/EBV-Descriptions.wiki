@@ -27,7 +27,7 @@ The detailed description of the EBVs is divided into the different realm and EBV
 - [Ecosystem function](./Freshwater-Ecosystem-Function)
 
 ## Generic Glossary
-Click [here](./generic-glossary) to find a glossary presenting definitions and relevant concepts used in WP3 and WP4.
+Click [here](./generic-glossary) to find a glossary presenting definitions and relevant concepts used in WP3 & 4.
 
 ## EBV Glossary (Henrique)
 Click [here](./ebv-glossary) to find a glossary about the EBV terms.
