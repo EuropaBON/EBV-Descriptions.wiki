@@ -12,5 +12,6 @@
 |Spatial resolution unit|50x50km - 200x200km|
 |Temporal resolution unit|1 year|
 |Taxonomic scope|All commercial marine fishes|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
