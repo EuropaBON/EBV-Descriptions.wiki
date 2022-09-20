@@ -12,5 +12,6 @@
 |Spatial resolution unit|Lakes and large river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|EUNIS freshwater habitats (except small rivers)|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Ecosystem Function](./Freshwater-Ecosystem-Function)
