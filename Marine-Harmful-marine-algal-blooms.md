@@ -12,6 +12,10 @@
 |Spatial resolution unit|300x300m|
 |Temporal resolution unit|Real-time, weekly or monthly|
 |Taxonomic scope|EUNIS marine habitats|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Recreation-related (dis)services, Biomass provisioning (dis)services|
+
+## comments:
+Jessi Junker:
+1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
 Go back to [Marine Ecosystem function](./Marine-Ecosystem-function)
