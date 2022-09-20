@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km|
 |Temporal resolution unit| 3 years|
 |Taxonomic/ ecosystem focus group|Soil microbial species|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
