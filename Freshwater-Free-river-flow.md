@@ -12,6 +12,9 @@
 |Spatial resolution unit|0.1×0.1km - 1×1km or per river segment|
 |Temporal resolution unit|6 years|
 |Taxonomic/ ecosystem focus group|Broad types of rivers or level 3 EUNIS river habitats|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Recreation-related services, Water flow regulation services, Flood mitigation services|
+
+Jessi Junker:
+1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
 Go back to [Freshwater Ecosystem Structure](./Freshwater-Ecosystem-Structure)
