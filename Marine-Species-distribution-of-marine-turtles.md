@@ -12,6 +12,10 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|2 (or 3) most common marine turtle species|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Recreation-related services|
+
+## comments:
+Jessi Junker:
+1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
