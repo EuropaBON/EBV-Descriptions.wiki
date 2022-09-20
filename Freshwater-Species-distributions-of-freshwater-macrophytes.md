@@ -11,5 +11,6 @@
 |Spatial resolution unit|Lakes of [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ecosystem focus group|European macrophytes|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
