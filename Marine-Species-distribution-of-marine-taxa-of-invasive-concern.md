@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|Coastal marine taxa of invasive concern within 1-5 km from the shore|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
