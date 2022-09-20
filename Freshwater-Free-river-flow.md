@@ -12,5 +12,6 @@
 |Spatial resolution unit|0.1×0.1km - 1×1km or per river segment|
 |Temporal resolution unit|6 years|
 |Taxonomic/ ecosystem focus group|Broad types of rivers or level 3 EUNIS river habitats|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Ecosystem Structure](./Freshwater-Ecosystem-Structure)
