@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|Real-time|
 |Taxonomic/ ecosystem focus group|All bird migrants (by size class); selected migrating arthropod species in agroecosystems|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
