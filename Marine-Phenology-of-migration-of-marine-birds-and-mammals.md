@@ -12,5 +12,6 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|1 year|
 |Taxonomic scope|All marine bird and mammal migrants|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Species Traits](./Marine-Species-Traits)
