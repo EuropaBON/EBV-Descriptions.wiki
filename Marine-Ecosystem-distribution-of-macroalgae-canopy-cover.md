@@ -12,5 +12,6 @@
 |Spatial resolution unit|10x10m - 300x300m|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|Macroalgae|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Ecosystem structure](./Marine-Ecosystem-structure)
