@@ -12,5 +12,6 @@
 |Spatial resolution unit|River catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|1-3 years|
 |Taxonomic/ ecosystem focus group|Phytobenthic species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 1, Rivers](https://op.europa.eu/en/publication-detail/-/publication/7be88d33-c8d2-4c6b-a9f2-0a274d6d782b/language-en/format-PDF/source-search))|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
