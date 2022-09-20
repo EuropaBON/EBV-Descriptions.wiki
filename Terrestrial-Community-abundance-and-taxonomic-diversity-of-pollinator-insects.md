@@ -12,5 +12,6 @@
 |Spatial resolution unit|National scale to NUTS III; 100x100m UK|
 |Temporal resolution unit| 1-5 years (rotation across years)|
 |Taxonomic/ ecosystem focus group|All pollinator insects|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
