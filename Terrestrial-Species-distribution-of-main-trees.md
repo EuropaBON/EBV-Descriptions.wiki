@@ -12,7 +12,7 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
 |Taxonomic/ ecosystem focus group|All/ main tree species|
-|Which EESVs can be deduced from this EBV?|Local (micro and meso) climate regulation services, Air filtration services|
+|Which EESVs can be deduced from this EBV?|Rainfall pattern regulation services   (at sub-continental scale), Global climate  regulation services, Air filtration services, Soil and sediment retention services|
 
 ## comments:
 Jessi Junker:
