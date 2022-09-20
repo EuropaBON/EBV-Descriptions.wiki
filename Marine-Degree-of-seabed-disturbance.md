@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|Seabed|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Ecosystem function](./Marine-Ecosystem-function)
