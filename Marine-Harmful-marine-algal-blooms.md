@@ -12,5 +12,6 @@
 |Spatial resolution unit|300x300m|
 |Temporal resolution unit|Real-time, weekly or monthly|
 |Taxonomic scope|EUNIS marine habitats|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Ecosystem function](./Marine-Ecosystem-function)
