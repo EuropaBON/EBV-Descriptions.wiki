@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|Rare and priority: 1 year; migratory: real-time; common: 1 year|
 |Taxonomic/ ecosystem focus group|Rare, priority, migratory, common birds|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
