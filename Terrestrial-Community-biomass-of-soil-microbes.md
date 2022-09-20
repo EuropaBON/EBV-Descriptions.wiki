@@ -12,7 +12,7 @@
 |Spatial resolution unit|1x1km|
 |Temporal resolution unit| 3 years|
 |Taxonomic/ ecosystem focus group|Soil microbial species|
-|Which EESVs can be deduced from this EBV?|Soil and sediment retention services, Soil quality regulation services|
+|Which EESVs can be deduced from this EBV?|Soil quality regulation services|
 
 ## comments:
 Jessi Junker:
