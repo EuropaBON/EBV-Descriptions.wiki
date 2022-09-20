@@ -11,5 +11,6 @@
 |Spatial resolution unit|10x10 km - 50x50km|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ecosystem focus group|Freshwater mammal species listed in the Habitats Directive (_Lutra_ _lutra_, _Galemys_ _pyrenaicus_, _Mustela_ _lutreola_)|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
