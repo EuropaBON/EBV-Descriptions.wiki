@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|1 week|
 |Taxonomic/ ecosystem focus group|Wild fruits and mushrooms|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
