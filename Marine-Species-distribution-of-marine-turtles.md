@@ -12,5 +12,6 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|5 years|
 |Taxonomic scope|2 (or 3) most common marine turtle species|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Species Populations](./Marine-Species-Populations)
