@@ -12,5 +12,6 @@
 |Spatial resolution unit|10x10m - 30x30m|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|Ecosystem type|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Ecosystem Function](./Terrestrial-Ecosystem-Function)
