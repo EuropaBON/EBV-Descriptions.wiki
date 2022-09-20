@@ -12,5 +12,6 @@
 |Spatial resolution unit|10×10km - 50×50km|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ecosystem focus group|All European amphibians and freshwater reptiles|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
