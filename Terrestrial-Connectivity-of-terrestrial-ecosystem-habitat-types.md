@@ -12,5 +12,6 @@
 |Spatial resolution unit|10x10m|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|EUNIS habitats|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Ecosystem Structure](./Terrestrial-Ecosystem-Structure)
