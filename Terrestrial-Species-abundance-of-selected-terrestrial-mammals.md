@@ -12,6 +12,6 @@
 |Spatial resolution unit|1x1km - 10x10km|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|Carnivora, Artiodactyla and bats|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Elimination of carcasses by scavengers|
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
