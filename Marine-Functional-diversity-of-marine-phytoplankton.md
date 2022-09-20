@@ -12,6 +12,6 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|Seasonal-1 year|
 |Taxonomic scope|Functional groups|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Global climate regulation services|
 
 Go back to [Marine Community Composition](./Marine-Community-Composition)
