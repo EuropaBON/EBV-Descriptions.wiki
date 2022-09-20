@@ -12,5 +12,6 @@
 |Spatial resolution unit|1x1m|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|Collembola, Acari, small Coleoptera, fungi|
+|Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Community Composition](./Terrestrial-Community-Composition)
