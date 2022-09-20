@@ -12,6 +12,9 @@
 |Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3-6 years|
 |Taxonomic/ ecosystem focus group|Freshwater fish species with indicator values defined in the Water Framework Directive Intercalibration Technical Reports ([Part 1, Rivers](https://op.europa.eu/en/publication-detail/-/publication/7be88d33-c8d2-4c6b-a9f2-0a274d6d782b/language-en/format-PDF/source-search); [Part 2, Lakes](https://op.europa.eu/en/publication-detail/-/publication/7c03183f-a1b8-4608-9d6d-7bde9fa12e02/language-en))|
-|Which EESVs can be deduced from this EBV?||
+|Which EESVs can be deduced from this EBV?|Biomass provisioning services|
+
+Jessi Junker:
+1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
