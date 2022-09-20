@@ -12,7 +12,7 @@
 |Spatial resolution unit|10x10km - 50x50km|
 |Temporal resolution unit|Seasonal-1 year|
 |Taxonomic scope|Species in the Habitats Directive|
-|Which EESVs can be deduced from this EBV?|Recreation-related services, Other cultural services, Flood mitigation services|
+|Which EESVs can be deduced from this EBV?|Recreation-related services, Other cultural services, Water purification services (water quality amelioration)|
 
 ## comments:
 Jessi Junker:
