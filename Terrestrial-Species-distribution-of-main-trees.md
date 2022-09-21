@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species distribution of (all/ main) trees|
 |Step in identification process|Expert workshop|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|5 years|
-|Taxonomic/ ecosystem focus group|All/ main tree species|
+|Definition|The presence/absence or probability of occurrence of European tree species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic/ ecosystem focus group|Tree species included in the[ EU-Trees4F dataset](https://publications.jrc.ec.europa.eu/repository/handle/JRC127314) (67 species)|
 |Which EESVs can be deduced from this EBV?|Rainfall pattern regulation services   (at sub-continental scale), Global climate  regulation services, Air filtration services, Soil and sediment retention services|
 
 ## comments:
