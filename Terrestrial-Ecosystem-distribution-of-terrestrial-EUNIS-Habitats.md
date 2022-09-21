@@ -5,13 +5,13 @@
 |ID|66|
 |Realm| Terrestrial|
 |EBV class|Ecosystem Structure|
-|EBV name| Ecosystem distribution of terrestrial EUNIS Habitats|
+|EBV name|Ecosystem distribution of terrestrial EUNIS Habitats|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10km|
+|Definition|The geographical/spatial distribution of terrestrial EUNIS habitats within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 m|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|EUNIS priority habitats|
+|Taxonomic/ ecosystem focus group|[EUNIS terrestrial habitats](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) (e.g. level 3 or 4)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services|
 
 ## comments:
