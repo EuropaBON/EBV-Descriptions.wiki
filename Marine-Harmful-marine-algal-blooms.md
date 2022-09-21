@@ -7,11 +7,11 @@
 |EBV class|Ecosystem function|
 |EBV name|Harmful marine algal blooms|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|The estimated distribution, extent and position of harmful algal blooms in European coastal waters which occurs when cyanobacteria, chlorophytes or diatoms grow quickly in water, with the potential to harm the health of humans, plants, and animals.|
-|Metric|- Estimated location and extent of algal blooms (e.g. cyanobacterial density based on Chlorophyll content) as derived from satellite imagery (e.g. Copernicus Sentinel-3) - Modelled cyanobacterial density, based on hydrodynamic models and satellite imagery|
-|Spatial resolution unit|300x300m|
-|Temporal resolution unit|Real-time, weekly or monthly|
-|Taxonomic scope|EUNIS marine habitats|
+|Definition|Distribution, intensity, frequency and position of harmful algal blooms in European coastal waters which occur when cyanobacteria accumulate in water, with the potential to harm the health of humans, plants, and animals|
+|Metric|<ul><li>Observed location and intensity of algal blooms as derived from satellite imagery (e.g. Copernicus Sentinel-3) or regulatory monitoring</li><li>Modeled cyanobacterial density based on hydrodynamic models and satellite imagery</li></ul>|
+|Spatial resolution unit|300 × 300 m |
+|Temporal resolution unit|Real-time, weekly-monthly during the growing season|
+|Taxonomic scope|EUNIS marine and costal habitats|
 |Which EESVs can be deduced from this EBV?|Recreation-related (dis)services, Biomass provisioning (dis)services|
 
 ## comments:
