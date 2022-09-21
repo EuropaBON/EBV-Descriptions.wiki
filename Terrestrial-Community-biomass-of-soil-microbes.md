@@ -7,10 +7,10 @@
 |EBV class|Community Composition|
 |EBV name| Community biomass of soil microbes|
 |Step in identification process|Internal review process|
-|Definition||
-|Metric||
-|Spatial resolution unit|1x1km|
-|Temporal resolution unit| 3 years|
+|Definition|Estimated biomass of the living component of soil organic matter (bacteria, fungi and protozoa) within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Mass of microbial carbon / mass of dry soil</li><li>Mass of microbial carbon / area</li></ul>|
+|Spatial resolution unit|1 × 1 km|
+|Temporal resolution unit|3 years|
 |Taxonomic/ ecosystem focus group|Soil microbial species|
 |Which EESVs can be deduced from this EBV?|Soil quality regulation services|
 
