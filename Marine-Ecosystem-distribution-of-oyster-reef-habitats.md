@@ -11,7 +11,7 @@
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|10 × 10 m  – 300 × 300 m|
 |Temporal resolution unit|3 or 6 years|
-|Taxonomic scope|Oyster reefs in the EU's marine waterss|
+|Taxonomic scope|Oyster reefs in the EU's marine waters|
 |Which EESVs can be deduced from this EBV?|Biomass provisioning services, Soil and sediment retention services|
 
 ## comments:
