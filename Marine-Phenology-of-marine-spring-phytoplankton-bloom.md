@@ -8,8 +8,8 @@
 |EBV name|Phenology of marine spring phytoplankton bloom|
 |Step in identification process| Expert workshop|
 |Definition|The annual timing and intensity of spring phytoplankton blooms in EU's marine waters over time.|
-|Metric|Phenology parameters of surface chlorophyll-a concentrations (e.g. day of start-of-blooming, day of end-of-blooming, blooming amplitude, slope of the blooming up period, length of blooming season)|
-|Spatial resolution unit|10x10km - 50x50km|
+|Metric|Phenology metrics of surface chlorophyll-a concentrations such:<ul><li>Day of start-of-blooming</li><li>Day of end-of-blooming</li><li>Blooming amplitude</li><li>Slope of the blooming up period</li><li>Length of the blooming season</li></ul>|
+|Spatial resolution unit|10 × 10 km  – 50 × 50 km|
 |Temporal resolution unit|1 year|
 |Taxonomic scope|All phytoplankton|
 |Which EESVs can be deduced from this EBV?||
