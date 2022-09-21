@@ -10,7 +10,7 @@
 |Metric|Surface chlorophyll-a concentrations or estimates of primary production from satellite observations based on ocean color (proxy of chlorophyll-a)|
 |Spatial resolution unit|10 × 10 km  – 50 × 50 km|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Algae cyanobacteria; other microorganisms|
+|Taxonomic scope|<ul><li>Algae cyanobacteria</li><li>Other microorganisms</li></ul>|
 |Which EESVs can be deduced from this EBV?|Global climate regulation services|
 
 ## comments:
