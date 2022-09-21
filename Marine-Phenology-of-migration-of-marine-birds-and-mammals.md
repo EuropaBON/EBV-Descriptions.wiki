@@ -8,10 +8,12 @@
 |EBV name|Phenology of migration of marine birds and mammals|
 |Step in identification process| Expert workshop|
 |Definition|The annual timing of arrival and departure of European marine migratory bird and mammal species at breeding, staging and wintering sites over time.|
-|Metric|- Migration phenology parameters (e.g. day of arrival, day of departure, length of stay etc.)|
-|Spatial resolution unit|10x10km - 50x50km|
+|Metric|Migration phenology metrics such as: <ul><li>Day of arrival</li><li>Day of departure</li><li>Length of stay</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km  |
 |Temporal resolution unit|1 year|
-|Taxonomic scope|All marine bird and mammal migrants|
+|Taxonomic scope|Marine migratory birds (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm), and defined as full migrants in the European Red List.
+
+Migratory mammal species defined as full migrants in the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
 |Which EESVs can be deduced from this EBV?||
 
 Go back to [Marine Species Traits](./Marine-Species-Traits)
