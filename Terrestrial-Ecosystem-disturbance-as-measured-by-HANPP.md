@@ -7,11 +7,11 @@
 |EBV class|Ecosystem Function|
 |EBV name|Ecosystem disturbance as measured by HANPP|
 |Step in identification process|Internal review process|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10m|
+|Definition|Human Appropriation of Net Primary Production (HANPP) is the proportion of terrestrial NPP consumed directly and indirectly through human land.|
+|Metric|<ul><li>HANPP = HANPPluc + HANPPharv</li><li>HANPPluc is the change in NPP as a result of human-induced land use change</li><li>HANPPharv is the quantity of carbon in biomass harvested or otherwise consumed by people, including crops, timber, harvested crop residues, forest slash, forages consumed by livestock, and biomass lost to human-induced fires</li></ul>|
+|Spatial resolution unit|10 × 10 m|
 |Temporal resolution unit|10 days|
-|Taxonomic/ ecosystem focus group|EUNIS forest habitats|
+|Taxonomic/ ecosystem focus group|European terrestrial land areas|
 |Which EESVs can be deduced from this EBV?|Rainfall pattern regulation services   (at sub-continental scale), Global climate  regulation services, Air filtration services, Soil and sediment retention services|
 
 ## comments:
