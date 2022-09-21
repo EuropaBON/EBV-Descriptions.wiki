@@ -1,4 +1,4 @@
-# Functional diversity of marine phyto/zooplankton (based on traits)
+# Functional diversity of marine phyto/zooplankton
 
 |Key|Value|
 |---|---|
