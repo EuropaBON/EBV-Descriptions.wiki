@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name|Species abundance of selected terrestrial mammals|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|1x1km - 10x10km|
+|Definition|The estimated count of individuals of European terrestrial Carnivora, Artiodactyla and Chiroptera species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
+|Spatial resolution unit|1 × 1 km – 10 × 10 km|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|Carnivora, Artiodactyla and bats|
+|Taxonomic/ ecosystem focus group|Terrestrial Carnivora, Artiodactyla and Chiroptera species included in the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
 |Which EESVs can be deduced from this EBV?|Elimination of carcasses by scavengers, Biological control services (bats)|
 
 ## comments:
