@@ -8,10 +8,10 @@
 |EBV name|Carbon stock (based on ecosystem typology)|
 |Step in identification process|Expert workshop|
 |Definition|The absolute quantity of carbon (organic or inorganic) held in an EUNIS freshwater habitat in a given time.|
-|Metric|- Carbon mass per area (e.g. t C / ha)|
+|Metric|Carbon mass per area (e.g. t C / ha)|
 |Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|EUNIS freshwater habitats|
+|Taxonomic/ ecosystem focus group|Freshwater [EUNIS Habitats (level 3)](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) (except small rivers)|
 |Which EESVs can be deduced from this EBV?|Global climate regulation services|
 
 Jessi Junker:
