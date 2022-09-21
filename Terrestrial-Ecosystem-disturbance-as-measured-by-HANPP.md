@@ -12,7 +12,7 @@
 |Spatial resolution unit|10 × 10 m|
 |Temporal resolution unit|10 days|
 |Taxonomic/ ecosystem focus group|European terrestrial land areas|
-|Which EESVs can be deduced from this EBV?|Rainfall pattern regulation services   (at sub-continental scale), Global climate  regulation services, Air filtration services, Soil and sediment retention services|
+|Which EESVs can be deduced from this EBV?|Rainfall pattern regulation services (at sub-continental scale); Global climate regulation services; Air filtration services; Soil and sediment retention services|
 
 ## comments:
 Jessi Junker:
