@@ -10,7 +10,7 @@
 |Definition|The ecological status of zooplankton in European lakes, measured as Ecological Quality Ratio (EQR).|
 |Metric|The Ecological Quality Ratio (EQR) of zooplankton in European lakes, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of zooplankton community composition and its deviation from a reference condition.|
 |Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
-|Temporal resolution unit|1-3 years|
+|Temporal resolution unit|1–3 years|
 |Taxonomic/ ecosystem focus group|Lake zooplankton species with indicator values|
 |Which EESVs can be deduced from this EBV?|Water purification services (water quality amelioration)|
 
