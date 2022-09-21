@@ -1,17 +1,17 @@
-# Species distribution (abundance?) of lichens (as indicators of pollution)
+# Species distribution of lichens (as indicators of pollution)
 
 |Key|Value|
 |---|---|
 |ID|53|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species distribution (abundance?) of lichens (as indicators of pollution)|
+|EBV name| Species distribution of lichens (as indicators of pollution)|
 |Step in identification process|Expert workshop|
 |Definition||
 |Metric||
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|5 years|
-|Taxonomic/ ecosystem focus group|Ecological quality indicator lichens|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic/ecosystem focus group|Ecological quality indicator lichens as defined in POPLAIR and other sources|
 |Which EESVs can be deduced from this EBV?|Other regulating and maintenance services|
 
 ## comments:
