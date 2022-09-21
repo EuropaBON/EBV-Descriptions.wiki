@@ -11,7 +11,7 @@
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|10 × 10 km – 50 × 50 km|
 |Temporal resolution unit| 3 or 6 years|
-|Taxonomic scope|Turtle species indicated in the[ Habitats Directive](https://ec.europa.eu/environment/nature/legislation/habitatsdirective/index_en.htm) and the [Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity](https://publications.jrc.ec.europa.eu/repository/handle/JRC124085): Caretta caretta (Loggerhead turtle), Chelonia mydas (Green turtle), Dermochelys coriacea (Leatherback turtle), Eretmochelys imbricata (Hawksbill turtle), Lepidochelys kempii (Kemp’sRidley turtle)|
+|Taxonomic scope|Turtle species indicated in the[ Habitats Directive](https://ec.europa.eu/environment/nature/legislation/habitatsdirective/index_en.htm) and the [Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity](https://publications.jrc.ec.europa.eu/repository/handle/JRC124085): <em>Caretta caretta<em> (Loggerhead turtle), <em>Chelonia mydas<em> (Green turtle), <em>Dermochelys coriacea<em> (Leatherback turtle), <em>Eretmochelys imbricata<em> (Hawksbill turtle), <em>Lepidochelys kempii<em> (Kemp’sRidley turtle)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services|
 
 ## comments:
