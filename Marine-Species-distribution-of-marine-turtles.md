@@ -8,10 +8,11 @@
 |EBV name|Species distribution of marine turtles|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of marine turtle species in EU's marine waters within contiguous spatial units (grid cells) over time|
-|Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|5 years|
-|Taxonomic scope|2 (or 3) most common marine turtle species|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit| 3 or 6 years|
+|Taxonomic scope|Turtle species indicated in the[ Habitats Directive](https://ec.europa.eu/environment/nature/legislation/habitatsdirective/index_en.htm) and the [Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity](https://publications.jrc.ec.europa.eu/repository/handle/JRC124085):
+Caretta caretta (Loggerhead turtle), Chelonia mydas (Green turtle), Dermochelys coriacea (Leatherback turtle), Eretmochelys imbricata (Hawksbill turtle), Lepidochelys kempii (Kemp’sRidley turtle)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services|
 
 ## comments:
