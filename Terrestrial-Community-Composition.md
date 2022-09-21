@@ -8,7 +8,7 @@
 
 * [Community abundance and taxonomic diversity of pollinator insects](./Terrestrial-Community-abundance-and-taxonomic-diversity-of-pollinator-insects)
 
-* [Biomass of migrating birds and arthropods](./Terrestrial-Biomass-of-migrating-birds-and-arthropods)
+* [Biomass of migrating birds, bats and insects](./Terrestrial-Biomass-of-migrating-birds-bats-and-insects)
 
 * [Functional or taxonomic diversity of soil biota](./Terrestrial-Functional-or-taxonomic-diversity-of-soil-biota)
 
