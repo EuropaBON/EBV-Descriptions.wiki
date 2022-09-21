@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name|Species distributions of terrestrial birds|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|1x1km - 10x10km|
-|Temporal resolution unit|5 years|
-|Taxonomic/ ecosystem focus group|Terrestrial birds|
+|Definition|The presence/absence or probability of occurrence of each European terrestrial bird species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|1 × 1 km – 10 × 10 km|
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic/ ecosystem focus group|All terrestrial birds of the EU (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm).|
 |Which EESVs can be deduced from this EBV?|Biological control services, Pollination services|
  
 ## comments:
