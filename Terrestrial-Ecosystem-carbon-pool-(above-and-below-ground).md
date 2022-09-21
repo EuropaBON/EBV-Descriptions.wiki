@@ -1,17 +1,17 @@
-# Ecosystem carbon pool (above and below ground)
+# Ecosystem carbon stock (above and below ground)
 
 |Key|Value|
 |---|---|
 |ID|68|
 |Realm| Terrestrial|
 |EBV class|Ecosystem Function|
-|EBV name|Ecosystem carbon pool (above and below ground)|
+|EBV name|Ecosystem carbon stock (above and below ground)|
 |Step in identification process|Expert workshop|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10m - 30x30m|
+|Definition|The absolute quantity of carbon (organic or inorganic) held in an EUNIS terrestrial habitat within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|Carbon mass per area (e.g. t C / ha)|
+|Spatial resolution unit|10 ×  10 m – 30 × 30 m|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|Ecosystem type|
+|Taxonomic/ ecosystem focus group|[EUNIS terrestrial habitats](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) (e.g. level 3 or 4)|
 |Which EESVs can be deduced from this EBV?|Global climate  regulation services|
 
 ## comments:
