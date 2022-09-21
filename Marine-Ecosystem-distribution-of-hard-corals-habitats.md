@@ -8,10 +8,10 @@
 |EBV name|Ecosystem distribution of hard corals habitats|
 |Step in identification process| Internal review process|
 |Definition|Presence/absence or probability of occurrence of hard corals habitats in EU's marine waters within contiguous spatial units (grid cells) over time|
-|Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|10x10m - 300x300m|
-|Temporal resolution unit|5 years|
-|Taxonomic scope|Hard coral habitats|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 m – 300 × 300 m |
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic scope|Live hard coral covers defined by [EMODnet Seabed Habitats](https://www.emodnet-seabedhabitats.eu/access-data/launch-map-viewer/?zoom=4&center=-14.450,53.260&layerIds=820,821,822&baseLayerId=-3&activeFilters=)|
 |Which EESVs can be deduced from this EBV?|Flood mitigation services, Global climate regulation services, Soil and sediment retention services|
 
 ## comments:
