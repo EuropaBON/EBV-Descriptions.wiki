@@ -11,7 +11,7 @@
 |Metric||
 |Spatial resolution unit|10 × 10 km – 50 × 50 km|
 |Temporal resolution unit|3 or 6 years|
-|Taxonomic/ecosystem focus group|Ecological quality indicator lichens as defined in POPLAIR and other sources|
+|Taxonomic/ecosystem focus group|Ecological quality indicator lichens as defined in [POPLAIR](https://cordis.europa.eu/project/id/624022/reporting) and other sources|
 |Which EESVs can be deduced from this EBV?|Other regulating and maintenance services|
 
 ## comments:
