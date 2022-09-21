@@ -9,9 +9,9 @@
 |Step in identification process| Expert workshop|
 |Definition|The estimated amount of permanent or temporal disturbance of seabed substrate or morphology caused by human activities such as construction, dredging, sand and gravel extraction, deposition of dredged material, shipping and bottom trawling. |
 |Metric|Estimated amount or intensity of disturbance of seabed disturbance on benthic habitat over time.|
-|Spatial resolution unit|1x1km - 10x10km|
-|Temporal resolution unit|5 years|
-|Taxonomic scope|Seabed|
+|Spatial resolution unit|1 × 1 km  – 10 × 10 km|
+|Temporal resolution unit| 3 or 6 years|
+|Taxonomic scope|Seabed zones defined at the[ Marine Strategy Framework Directive – Review and analysis of EU Member States’ 2018 reports – Descriptor 6: Sea-floor integrity and Descriptor 1: Benthic habitats](https://publications.jrc.ec.europa.eu/repository/handle/JRC125288)|
 |Which EESVs can be deduced from this EBV?|Flood mitigation (dis)services|
 
 ## comments:
