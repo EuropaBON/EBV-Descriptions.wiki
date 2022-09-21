@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species distribution of terrestrial taxa of invasive concern|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|1x1km - 10x10km|
-|Temporal resolution unit|5 years (max)|
-|Taxonomic/ ecosystem focus group|66 IAS of Union concern|
+|Definition|The presence/absence or probability of occurrence of invasive terrestrial species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|1 × 1 km – 10 × 10 km|
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic/ ecosystem focus group|Species specified in the [Consolidated List of Invasive Alien Species of Union Concern ](https://ec.europa.eu/environment/nature/invasivealien/list/index_en.htm)(66 species)|
 |Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
