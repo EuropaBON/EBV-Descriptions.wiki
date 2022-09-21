@@ -8,7 +8,7 @@
 |EBV name|Species abundances of terrestrial birds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of European rare, priority, migratory and common bird species within contiguous spatial units (grid cells) across the EU over time.|
-|Metric|<ul><li>Estimated count of individuals<li><li>Modeled relative abundance</li></ul>|
+|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
 |Spatial resolution unit|1 × 1 km – 10 × 10 km|
 |Temporal resolution unit|Rare and priority species: 1 year; migratory species: real-time; common species: 1 year|
 |Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Rare bird species as included in the Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. species with small populations or restricted local distribution)</li><li>Priority bird species as included in Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. in danger of extinction, vulnerable to specific changes in their habitat or requiring particular attention for reasons of the specific nature of the habitat)</li><li>
