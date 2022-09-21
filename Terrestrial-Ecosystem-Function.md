@@ -1,6 +1,6 @@
 # Overview of the EBV Names for terrestrial - Ecosystem Function
 
-* [Ecosystem carbon pool (above and below ground)](./Terrestrial-Ecosystem-carbon-pool-(above-and-below-ground))
+* [Ecosystem carbon stock (above and below ground)](./Terrestrial-Ecosystem-carbon-stock-(above-and-below-ground))
 
 * [Terrestrial primary productivity](./Terrestrial-Terrestrial-primary-productivity)
 
