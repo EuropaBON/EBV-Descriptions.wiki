@@ -10,7 +10,7 @@
 |Definition|The presence/absence or probability of occurrence of European marine bird species at their breeding, staging and wintering sites over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|10 × 10 km – 50 × 50 km   |
-|Temporal resolution unit|5 years|
+|Temporal resolution unit| 3 or 6 years|
 |Taxonomic scope|Marine bird species indicated in the [Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity](https://publications.jrc.ec.europa.eu/repository/handle/JRC124085)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services|
 
