@@ -8,8 +8,8 @@
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European freshwater mammal species within contiguous spatial units (grid cells) over time.|
 |Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|10x10 km - 50x50km|
-|Temporal resolution unit|3-6 years|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
 |Taxonomic/ecosystem focus group|Freshwater mammal species listed in the Habitats Directive (_Lutra_ _lutra_, _Galemys_ _pyrenaicus_, _Mustela_ _lutreola_)|
 |Which EESVs can be deduced from this EBV?||
 
