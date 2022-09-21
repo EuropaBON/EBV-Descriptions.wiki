@@ -7,11 +7,11 @@
 |EBV class|Ecosystem Structure|
 |EBV name| Connectivity of terrestrial ecosystem habitat types|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10m|
+|Definition|The degree of connection of EUNIS habitats within a landscape, in terms of their components, spatial distribution and ecological functions.|
+|Metric|Connectivity indices that incorporate connections among habitat patches and their quality, including:<ul><li>Distance to nearest neighbor patch</li><li>Habitat within specific buffer area</li><li>Graph-related indices</li><li>Other connectivity metrics</li></ul>|
+|Spatial resolution unit|10 × 10 m|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|EUNIS habitats|
+|Taxonomic/ ecosystem focus group|[EUNIS terrestrial habitats](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) (e.g. level 3 or 4)|
 |Which EESVs can be deduced from this EBV?|Nursery population and habitat maintenance services|
 
 ## comments:
