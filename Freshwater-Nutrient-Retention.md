@@ -8,7 +8,7 @@
 |EBV name|Nutrient Retention/ Regulation of freshwater quality|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The amount and retention of nutrients (e.g. nitrogen and phosphorus) within catchments over time.|
-|Metric|- Nutrient (P, N) concentrations - Nutrient (P, N) retention|
+|Metric|<ul><li>Nutrient (P, N) concentrations</li><li>Nutrient (P, N) retention</li></ul>|
 |Spatial resolution unit|Lakes and river catchments as delineated by [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|6 months – 1 year|
 |Taxonomic/ ecosystem focus group|ECRINS lakes and river catchments|
