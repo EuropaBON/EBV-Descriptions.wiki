@@ -9,8 +9,8 @@
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European amphibian and freshwater reptile species within contiguous spatial units (grid cells) over time.|
 |Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|10×10km - 50×50km|
-|Temporal resolution unit|3-6 years|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
 |Taxonomic/ecosystem focus group|All European amphibians and freshwater reptiles|
 |Which EESVs can be deduced from this EBV?||
 
