@@ -8,10 +8,10 @@
 |EBV name|Ecosystem distribution of freshwater EUNIS Habitats|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of freshwater EUNIS habitats in contiguous spatial units (grid cells) over time.|
-|Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|100×100m - 1 km×1km|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|100 × 100 m – 1 km × 1 km|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|Freshwater EUNIS Habitats (level 3)|
+|Taxonomic/ ecosystem focus group|Freshwater [EUNIS Habitats (level 3)](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services, Flood mitigation services|
 
 Jessi Junker:
