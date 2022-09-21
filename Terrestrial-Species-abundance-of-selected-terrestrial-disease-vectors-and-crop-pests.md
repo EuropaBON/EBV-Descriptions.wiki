@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species abundance of selected terrestrial disease vectors and crop pests|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|animal vectors: 10x10km - 50x50km; crop pests: 100x100m - 1x1km|
-|Temporal resolution unit|Animal vectors: real-time; crop pests: strongly species-dependent|
-|Taxonomic/ ecosystem focus group|Animal vector: _Aedes albopictus_; crop pests: not yet defined|
+|Definition|The estimated count of individuals of animal vectors and crop pests within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
+|Spatial resolution unit|<ul><li>Animal vectors: 10 × 10 km – 50 × 50 km</li><li>Crop pests: 100 × 100 m – 1 × 1 km</li></ul>|
+|Temporal resolution unit|<ul><li>Animal vectors: real-time</li><li>Crop pests: species-dependent</li></ul>|
+|Taxonomic/ ecosystem focus group|<ul><li>Animal vectors: _Aedes albopictus_</li><li>Crop pests: species in the [EU list of priority pests](https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1570788497660&uri=CELEX:32019R1702)</li></ul>|
 |Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
