@@ -7,7 +7,7 @@
 |EBV name|Species distributions of freshwater macrophytes|
 |Step in identification process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of European freshwater macrophyte species within lakes over time.|
-|Metric|- Binary presence/absence - Probability of occurrence|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|Lakes of [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3 or 6 years|
 |Taxonomic/ecosystem focus group|European macrophytes|
