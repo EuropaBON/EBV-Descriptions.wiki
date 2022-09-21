@@ -8,10 +8,10 @@
 |EBV name|Carbon sequestration (based on ecosystem typology) and GHG emissions|
 |Step in identification process|Expert workshop|
 |Definition|The amount of carbon that is removed by lake habitats (and large rivers) from the atmosphere over time and stored in biomass, roots and sediments.|
-|Metric|- Amount of carbon in mass per time unit (e.g. Mg C yr-1)|
+|Metric|Amount of carbon in mass per time unit (e.g. Mg C yr-1)|
 |Spatial resolution unit|Lakes and large river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|EUNIS freshwater habitats (except small rivers)|
+|Taxonomic/ ecosystem focus group|Freshwater [EUNIS Habitats (level 3)](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) (except small rivers)|
 |Which EESVs can be deduced from this EBV?|Global climate regulation services|
 
 Jessi Junker:
