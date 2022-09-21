@@ -1,6 +1,6 @@
 # Overview of the EBV Names for terrestrial - Community Composition
 
-* [Biomass of terrestrial arthropods; Biomass of terrestrial arthropod functional; terrestrial taxonomic groups](./Terrestrial-Biomass-of-terrestrial-arthropods-Biomass-of-terrestrial-arthropod-functional-terrestrial-taxonomic-groups)
+* [Biomass of terrestrial arthropods](./Terrestrial-Biomass-of-terrestrial-arthropods)
 
 * [Community abundance of terrestrial predator and decomposer invertebrates](./Terrestrial-Community-abundance-of-terrestrial-predator-and-decomposer-invertebrates)
 
