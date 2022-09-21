@@ -10,6 +10,6 @@
 
 * [Biomass of migrating birds, bats and insects](./Terrestrial-Biomass-of-migrating-birds-bats-and-insects)
 
-* [Functional or taxonomic diversity of soil biota](./Terrestrial-Functional-or-taxonomic-diversity-of-soil-biota)
+* [Functional composition of soil biota](./Terrestrial-Functional-composition-of-soil-biota)
 
 Go back to [home page](./Home)
