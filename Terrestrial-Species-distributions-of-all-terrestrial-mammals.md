@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species distributions of all terrestrial mammals|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|5 years|
-|Taxonomic/ ecosystem focus group|All terrestrial mammals|
+|Definition|The presence/absence or probability of occurrence of all European terrestrial mammal species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
+|Taxonomic/ ecosystem focus group|European terrestrial mammal species included in the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
 |Which EESVs can be deduced from this EBV?|Biological control services|
 
 ## comments:
