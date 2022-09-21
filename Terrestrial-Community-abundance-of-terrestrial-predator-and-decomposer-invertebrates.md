@@ -7,10 +7,10 @@
 |EBV class|Community Composition|
 |EBV name| Community abundance of terrestrial predator and decomposer invertebrates|
 |Step in identification process|Expert workshop|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|5 years|
+|Definition|The measured or predicted total amount of terrestrial predator and decomposer invertebrates in key ecosystem types (e.g. forests, grasslands, agricultural land) within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Predicted number of individuals of predator and decomposer invertebrates</li><li>Modeled relative abundance of predator and decomposer invertebrates</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|3 or 6 years|
 |Taxonomic/ ecosystem focus group|Predator and decomposer invertebrates|
 |Which EESVs can be deduced from this EBV?|Soil quality regulation services|
 
