@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species distribution of terrestrial plants (all vascular; priority)|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|priority: 1x1km - 10x10km; vascular: 10x10km - 50x50km|
-|Temporal resolution unit|Priority: 1 year; vascular: 5 years|
-|Taxonomic/ ecosystem focus group|All/priority vascular plant species|
+|Definition|The presence/absence or probability of occurrence of terrestrial vascular plant species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|<ul><li>Priority species: 1 × 1 km – 10 × 10 km</li><li>All vascular plant species: 10 × 10 km – 50 × 50 km</li></ul>|
+|Temporal resolution unit|<ul><li>Priority species: 1 year</li><li>All vascular plant species: 3 or 6 years</li></ul>|
+|Taxonomic/ ecosystem focus group|<ul><li>All European terrestrial vascular plants species included in the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm)</li><li>Priority terrestrial vascular plants as listed in Annex II and Annex IV of the [Habitats Directive](https://ec.europa.eu/environment/nature/legislation/habitatsdirective/index_en.htm)</li></ul>|
 |Which EESVs can be deduced from this EBV?|Soil and sediment retention services|
 
 ## comments:
