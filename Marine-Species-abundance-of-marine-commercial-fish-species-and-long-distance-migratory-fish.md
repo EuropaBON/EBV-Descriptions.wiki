@@ -11,7 +11,7 @@
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
 |Spatial resolution unit|50 × 50 km – 200 × 200 km|
 |Temporal resolution unit|1 year|
-|Taxonomic scope|Commercial marine fish species listed in the Common Fisheries Policy|
+|Taxonomic scope|Commercial marine fish species listed in the [Common Fisheries Policy](https://oceans-and-fisheries.ec.europa.eu/policy/common-fisheries-policy-cfp_en)|
 |Which EESVs can be deduced from this EBV?|Biomass provisioning services|
 
 ## comments:
