@@ -2,10 +2,10 @@
 
 * [Effective population size of terrestrial priority taxa](./Terrestrial-Effective-population-size-of-terrestrial-priority-taxa)
 
-* [Inbreeding (genetic composition) of terrestrial priority taxa](./Terrestrial-Inbreeding-(genetic-composition)-of-terrestrial-priority-taxa)
+* [Inbreeding of terrestrial priority taxa](./Terrestrial-Inbreeding-of-terrestrial-priority-taxa)
 
-* [Genetic diversity of terrestrial (selected/priority?) taxa](./Terrestrial-Genetic-diversity-of-terrestrial-selected-taxa)
+* [Genetic diversity of selected terrestrial taxa](./Terrestrial-Genetic-diversity-of-selected-terrestrial-taxa)
 
-* [Genetic differentiation of terrestrial (selected/priority?) taxa](./Terrestrial-Genetic-differentiation-of-terrestrial-selected-taxa)
+* [Genetic differentiation of selected terrestrial taxa](./Terrestrial-Genetic-differentiation-of-selected-terrestrial-taxa)
 
 Go back to [home page](./Home)
