@@ -1,17 +1,17 @@
-# Functional or taxonomic diversity of soil biota
+# Functional composition of soil biota
 
 |Key|Value|
 |---|---|
 |ID|64|
 |Realm| Terrestrial|
 |EBV class|Community Composition|
-|EBV name| Functional or taxonomic diversity of soil biota|
+|EBV name|Functional composition of soil biota|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|1x1m|
+|Definition|The functional composition and diversity of soil biota based on morphological, physiological, phenological and behavioral traits or functional/taxonomic groups.|
+|Metric|<ul><li>Functional group richness</li><li>Functional diversity indices</li></ul>|
+|Spatial resolution unit|1 × 1 m|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|Collembola, Acari, small Coleoptera, fungi|
+|Taxonomic/ ecosystem focus group|Bacteria, fungi, protozoa, nematodes, collembola, mites, earthworms, larval and adult insects (e.g. Hymenoptera, Coleoptera and Diptera larvae), myriapods, spiders, molluscs and crustaceans|
 |Which EESVs can be deduced from this EBV?|Soil quality regulation services|
 
 ## comments:
