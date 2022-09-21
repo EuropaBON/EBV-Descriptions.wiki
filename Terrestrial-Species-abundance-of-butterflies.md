@@ -7,11 +7,11 @@
 |EBV class|Species Populations|
 |EBV name| Species abundance of butterflies|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|10x10km - 50x50km|
+|Definition|The estimated count of individuals of butterfly species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Estimated count of individuals of grassland butterfly species</li><li>Modeled relative abundance of grassland butterfly species</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
 |Temporal resolution unit|1 year|
-|Taxonomic/ ecosystem focus group|Current/ extended list of species underlying the European grassland butterfly indicator|
+|Taxonomic/ ecosystem focus group|Current list of butterfly species underlying the [European grassland butterfly indicator](https://www.eea.europa.eu/publications/the-european-grassland-butterfly-indicator-19902011), with extension to butterfly species from other habitats.|
 |Which EESVs can be deduced from this EBV?|Pollination services|
 
 ## comments:
