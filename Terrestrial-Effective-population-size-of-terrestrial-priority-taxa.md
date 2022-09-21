@@ -7,11 +7,11 @@
 |EBV class|Genetic Composition|
 |EBV name|Effective population size of terrestrial priority taxa|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition||
-|Metric||
-|Spatial resolution unit|per country or per population|
-|Temporal resolution unit|12 years|
-|Taxonomic/ ecosystem focus group|A subset of priority taxa in the Birds and Habitats Directives|
+|Definition|The ideal population size of a taxon that loses genetic variation at the same rate as the focal population, as a measure of genetic diversity change (particularly rate of loss) due to drift in the next generations.|
+|Metric|Parameter Ne, defined as the number of individuals in a theoretically ideal population (e.g. adults randomly mate and contribute a certain number of offspring every generation) that will experience the same magnitude of genetic diversity loss (due to random genetic drift) as the real population.|
+|Spatial resolution unit|Sample sites (populations) across the geographic range of selected taxa|
+|Temporal resolution unit|10 years|
+|Taxonomic/ ecosystem focus group|Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/).|
 |Which EESVs can be deduced from this EBV?|Biomass provisioning services|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
