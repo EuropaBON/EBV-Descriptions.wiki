@@ -7,11 +7,11 @@
 |EBV class|Species populations|
 |EBV name|Species distribution of benthic invertebrates|
 |Step in identification process|Internal review process|
-|Definition|The presence/absence or probability of occurrence of benthic invertebrate species form the Habitats Directive in EU's benthic habitats within contiguous spatial units (grid cells) over time|
-|Metric|- Binary presence/absence - Probability of occurrence|
-|Spatial resolution unit|10x10km - 50x50km|
-|Temporal resolution unit|Seasonal-1 year|
-|Taxonomic scope|Species in the Habitats Directive|
+|Definition|The presence/absence or probability of occurrence of benthic invertebrate species within contiguous spatial units (grid cells) over time|
+|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Spatial resolution unit|10 × 10 km – 50 × 50 km|
+|Temporal resolution unit|Seasonal – 1 year|
+|Taxonomic scope|Benthic invertebrate species indicated in the [Review and analysis of EU Member States’ 2018 reports – Descriptor 6: Sea-floor integrity and Descriptor 1: Benthic habitats](https://publications.jrc.ec.europa.eu/repository/handle/JRC125288)|
 |Which EESVs can be deduced from this EBV?|Recreation-related services, Other cultural services, Water purification services (water quality amelioration)|
 
 ## comments:
