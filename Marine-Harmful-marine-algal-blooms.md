@@ -11,7 +11,7 @@
 |Metric|<ul><li>Observed location and intensity of algal blooms as derived from satellite imagery (e.g. Copernicus Sentinel-3) or regulatory monitoring</li><li>Modeled cyanobacterial density based on hydrodynamic models and satellite imagery</li></ul>|
 |Spatial resolution unit|300 × 300 m |
 |Temporal resolution unit|Real-time, weekly-monthly during the growing season|
-|Taxonomic scope|EUNIS marine and costal habitats|
+|Taxonomic scope|EUNIS marine and coastal habitats|
 |Which EESVs can be deduced from this EBV?|Recreation-related (dis)services, Biomass provisioning (dis)services|
 
 ## comments:
