@@ -1,11 +1,11 @@
-# Marine Species abundance of marine commercial fish species and long distance migratory fish
+# Species abundances of marine commercial fish species and long-distance migratory fishes
 
 |Key|Value|
 |---|---|
 |ID|24|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name|Marine Species abundance of marine commercial fish species and long distance migratory fish|
+|EBV name|Species abundances of marine commercial fish species and long-distance migratory fishesh|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of commercially relevant marine fish species and long-distance migratory fishes in EU's marine waters within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
