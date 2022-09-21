@@ -9,7 +9,7 @@
 |Step in identification process|Internal review process|
 |Definition|The length of free-flowing rivers (without barriers) and the natural longitudinal and lateral connectivity of rivers and lakes.|
 |Metric|- The percentage of free flowing river length per sub-catchment - The presence, number and location of artificial barriers in river segments - The connectivity between rivers, lakes and ponds|
-|Spatial resolution unit|0.1×0.1km - 1×1km or per river segment|
+|Spatial resolution unit|0.1 × 0.1 km – 1 × 1 km or per river segment|
 |Temporal resolution unit|6 years|
 |Taxonomic/ ecosystem focus group|Broad types of rivers or level 3 EUNIS river habitats|
 |Which EESVs can be deduced from this EBV?|Recreation-related services, Water flow regulation services, Flood mitigation services|
