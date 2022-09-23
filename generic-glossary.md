@@ -43,7 +43,7 @@
 |EBV entity/ taxonomic classification system|The system that is used to classify the taxonomic/ ecosystem focus group (e.g.The Clements Checklist of Birds of the World, EUNIS habitat classification).||
 |EBV scenario|Biodiversity forecasts under e.g., different policy or management scenarios. Other examples include climate or land-use scenarios.||
 |Biodiversity indicator|Measures of biodiversity that help scientists, managers and politicians understand the condition of biodiversity and the factors that affect it ([International Union for the Conservation of Nature 2015](https://www.bipindicators.net/)). Examples of indicators include information on threats, or on society’s response to changes in biodiversity ([Pettorelli et al. 2016](https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1002/rse2.15)).||
-|EESV|Abbreviation for Essential Ecosystem Service Variable. EESVs are defined as variables that can be derived from EBV to provide a comprehensive picture of how links between nature and people are changing. https://geobon.org/ebvs/ecosystem-services/||
+|EESV|Abbreviation for Essential Ecosystem Services Variable. EESVs are defined as a minimum set of measurements, complementary to one another, that can capture major dimensions of ecosystem services change. https://geobon.org/ebvs/ecosystem-services/||
 |**Terms about the raw monitoring data and sampling**|||
 |Spatial coverage|The scope of the monitoring scheme (e.g. local, regional, sub-national, national, international).|HP: maybe delete?|
 |Taxonomic/ ecosystem coverage|Taxa or ecosystem types covered by the monitoring scheme.||
