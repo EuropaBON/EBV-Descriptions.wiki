@@ -1,11 +1,11 @@
-#  Ecological Quality Ratio (EQR) of zooplankton
+#  Ecological Quality Ratio (EQR) of freshwater zooplankton
 
 |Key|Value|
 |---|---|
 |ID|14|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name|Ecological Quality Ratio (EQR) of zooplankton|
+|EBV name|Ecological Quality Ratio (EQR) of freshwater zooplankton|
 |Step in identification process|Internal review process|
 |Definition|The ecological status of zooplankton in European lakes, measured as Ecological Quality Ratio (EQR).|
 |Metric|The Ecological Quality Ratio (EQR) of zooplankton in European lakes, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of zooplankton community composition and its deviation from a reference condition.|
