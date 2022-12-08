@@ -1,11 +1,11 @@
-# Carbon sequestration (based on ecosystem typology) and GHG emissions
+# Freshwater primary productivity
 
 |Key|Value|
 |---|---|
 |ID|20|
 |Realm|Freshwater|
 |EBV class|Ecosystem function|
-|EBV name|Carbon sequestration (based on ecosystem typology) and GHG emissions|
+|EBV name|Freshwater primary productivity|
 |Step in identification process|Expert workshop|
 |Definition|The amount of carbon that is removed by lake habitats (and large rivers) from the atmosphere over time and stored in biomass, roots and sediments.|
 |Metric|Amount of carbon in mass per time unit (e.g. Mg C yr-1)|
