@@ -1,11 +1,11 @@
-# Species distribution of terrestrial taxa of invasive concern
+# Species distribution of invasive alien terrestrial taxa of European concern
 
 |Key|Value|
 |---|---|
 |ID|54|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species distribution of terrestrial taxa of invasive concern|
+|EBV name| Species distribution of invasive alien terrestrial taxa of European concern|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of invasive terrestrial species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
