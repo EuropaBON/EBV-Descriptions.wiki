@@ -1,11 +1,11 @@
-# Inbreeding of terrestrial priority taxa
+# Inbreeding of terrestrial priority taxa _REMOVE_
 
 |Key|Value|
 |---|---|
 |ID|40|
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
-|EBV name|Inbreeding of terrestrial priority taxa|
+|EBV name|Inbreeding of terrestrial priority taxa _REMOVE_|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|For a given species, the degree of relatedness between pairs of individuals, mating among relatives, or identity by descent.|
 |Metric|<ul><li>FIS = genetic differentiation of individuals relative to the subpopulation, reflecting deviations from random mating within subpopulations (inbreeding)</li><li>FROH = inbreeding by autozygosity estimated from runs of homozygosity, i.e. the proportion of the autosomal genome above a specified length</li><li>FH = increase in individual homozygosity relative to mean Hardy–Weinberg expected homozygosity</li><li>tm = multilocus outcrossing rate, which is 1 – the self-fertilization rate</li><li>tm – ts = estimated rate of biparental inbreeding with ts = the degree of outcrossing among unrelated individuals only</li></ul>|
