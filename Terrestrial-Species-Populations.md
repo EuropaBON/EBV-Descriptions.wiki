@@ -16,7 +16,7 @@
 
 * [Species distribution of terrestrial plants](./Terrestrial-Species-distribution-of-terrestrial-plants)
 
-* [Species-distribution-of-(all/main)-trees](./Terrestrial-Species-distribution-of-main-trees)
+* [Species-distribution-of-main-trees](./Terrestrial-Species-distribution-of-main-trees)
 
 * [Species-distribution-of-lichens-(as-indicators-of-pollution)](./Terrestrial-Species-distribution-of-lichens)
 
