@@ -1,6 +1,6 @@
 # Overview of the EBV Names for freshwater - Ecosystem Structure
 
-* [Free river flow/ River continuity (including lakes and ponds connectivity)](./Freshwater-Free-river-flow)
+* [River Connectivity/Free river flow](./River-Connectivity/Free-river-flow)
 
 * [Ecosystem distribution of freshwater EUNIS Habitats](./Freshwater-Ecosystem-distribution-of-freshwater-EUNIS-Habitats)
 
