@@ -1,11 +1,11 @@
-# Effective population size of terrestrial priority taxa
+# Effective population size of terrestrial priority taxa __REMOVE__
 
 |Key|Value|
 |---|---|
 |ID|40|
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
-|EBV name|Effective population size of terrestrial priority taxa|
+|EBV name|Effective population size of terrestrial priority taxa __REMOVE__|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The ideal population size of a taxon that loses genetic variation at the same rate as the focal population, as a measure of genetic diversity change (particularly rate of loss) due to drift in the next generations.|
 |Metric|Parameter Ne, defined as the number of individuals in a theoretically ideal population (e.g. adults randomly mate and contribute a certain number of offspring every generation) that will experience the same magnitude of genetic diversity loss (due to random genetic drift) as the real population.|
