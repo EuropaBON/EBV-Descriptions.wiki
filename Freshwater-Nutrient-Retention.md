@@ -1,11 +1,11 @@
-# Nutrient Retention/ Regulation of freshwater quality
+# Nutrient Retention/ Regulation of freshwater quality _REMOVE_
 
 |Key|Value|
 |---|---|
 |ID|18|
 |Realm|Freshwater|
 |EBV class|Ecosystem function|
-|EBV name|Nutrient Retention/ Regulation of freshwater quality|
+|EBV name|Nutrient Retention/ Regulation of freshwater quality| _REMOVE_
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The amount and retention of nutrients (e.g. nitrogen and phosphorus) within catchments over time.|
 |Metric|<ul><li>Nutrient (P, N) concentrations</li><li>Nutrient (P, N) retention</li></ul>|
