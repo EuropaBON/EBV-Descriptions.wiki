@@ -18,4 +18,4 @@
 Jessi Junker:
 1) We decided to add this EBV during an internal review process (after analysing the information from the Brussels KCBD meeting in Oct 2022) 
  
-Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
+Go back to [Freshwater Genetic Composition](./Freshwater-Genetic-Composition)
