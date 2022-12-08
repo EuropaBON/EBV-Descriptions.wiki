@@ -13,6 +13,7 @@ The detailed description of the EBVs is divided into the different realm and EBV
 - [Ecosystem function](./Terrestrial-Ecosystem-Function)
 
 ## Marine
+- [Genetic composition](./Marine-Genetic-Composition)
 - [Species populations](./Marine-Species-Populations)
 - [Species traits](./Marine-Species-Traits)
 - [Community composition](./Marine-Community-Composition)
@@ -21,6 +22,7 @@ The detailed description of the EBVs is divided into the different realm and EBV
 
 
 ## Freshwater
+- [Genetic composition](./Freshwater-Genetic-Composition)
 - [Species populations](./Freshwater-Species-Populations)
 - [Community composition](./Freshwater-Community-Composition)
 - [Ecosystem structure](./Freshwater-Ecosystem-Structure)
