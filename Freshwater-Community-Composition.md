@@ -6,7 +6,7 @@
 
 * [Ecological Quality Ratio (EQR) of freshwater phytobenthos](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-freshwater-phytobenthos)
 
-* [Ecological Quality Ratio (EQR) of benthic invertebrates](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-benthic-invertebrates)
+* [Ecological Quality Ratio (EQR) of benthic freshwater invertebrates](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-benthic-invertebrates)
 
 * [Ecological Quality Ratio (EQR) of fish](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-fish)
 
