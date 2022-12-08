@@ -1,7 +1,7 @@
 # Genetic diversity of selected freshwater taxa
 |Key|Value|
 |---|---|
-|ID|1|
+|ID|43b|
 |Realm|Freshwater|
 |EBV class|Genetic composition|
 |EBV name|Genetic diversity of selected freshwater taxa|
