@@ -1,11 +1,11 @@
-# Flood resilience
+# Flood resilience _REMOVE_
 
 |Key|Value|
 |---|---|
 |ID|22|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
-|EBV name|Flood resilience|
+|EBV name|Flood resilience _REMOVE_|
 |Step in identification process|Expert workshop|
 |Definition|The capacity of ecosystems (e.g. lakes, floodplains, marshes, estuaries, peatlands and reservoirs) to minimize damages during times of flooding, resulting in less risk to people and infrastructure and ensuring that there is ample room for flooding and river adjustment to occur.|
 |Metric|<ul><li>Area of lakes, floodplains, marshes, estuaries, peatlands and reservoirs in the catchment of rivers</li><li>River flood index: maximum daily river discharge for a given return period (typically 50 or 100 years) per catchment</li></ul>|
