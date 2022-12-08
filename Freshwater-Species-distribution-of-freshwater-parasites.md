@@ -1,10 +1,10 @@
-# Species distribution of freshwater parasites REMOVE
+# Species distribution of freshwater parasites _REMOVE_
 |Key|Value|
 |---|---|
 |ID|8|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species distribution of freshwater parasites REMOVE|
+|EBV name|Species distribution of freshwater parasites _REMOVE_|
 |Step in identification process|Expert workshop|
 |Definition|The presence/absence or probability of occurrence of freshwater parasites of public health concern within European lakes and river catchments over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
