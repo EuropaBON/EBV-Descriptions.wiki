@@ -1,4 +1,4 @@
-#  Ecological Quality Ratio (EQR) of phytobenthos
+#  Ecological Quality Ratio (EQR) of freshwater phytobenthos
 
 |Key|Value|
 |---|---|
