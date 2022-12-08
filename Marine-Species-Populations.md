@@ -8,7 +8,7 @@
 
 * [Species distribution of marine mammals](./Marine-Species-distribution-of-marine-mammals)
 
-* [Species distribution of marine turtles](./Marine-Species-distribution-of-marine-turtles)
+* [Distribution of marine turtle species nesting grounds](./Marine-Distribution-of-marine-turtle-species-nesting-grounds)
 
 * [Species distribution of benthic invertebrates](./Marine-Species-distribution-of-benthic-invertebrates)
 
