@@ -1,11 +1,11 @@
-# Free river flow/ River continuity (including lakes and ponds connectivity)
+# River Connectivity/Free river flow
 
 |Key|Value|
 |---|---|
 |ID|15|
 |Realm|Freshwater|
 |EBV class|Ecosystem structure|
-|EBV name|Free river flow/ River continuity|
+|EBV name|River Connectivity/Free river flow|
 |Step in identification process|Internal review process|
 |Definition|The length of free-flowing rivers (without barriers) and the natural longitudinal and lateral connectivity of rivers and lakes.|
 |Metric|<ul><li>The percentage of free flowing river length per sub-catchment</li><li>The presence, number and location of artificial barriers in river segments</li><li>The connectivity between rivers, lakes and ponds</li></ul>|
