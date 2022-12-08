@@ -1,10 +1,10 @@
-# Species distribution of freshwater taxa of invasive concern
+# Species distribution of invasive alien freshwater taxa of European concern
 |Key|Value|
 |---|---|
 |ID|7|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species distribution of freshwater taxa of invasive concern|
+|EBV name|Species distribution of invasive alien freshwater taxa of European concern|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of invasive freshwater species within lakes and river catchments over time |
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
