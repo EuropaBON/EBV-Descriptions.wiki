@@ -1,11 +1,11 @@
-# Ecosystem distribution of macroalgae canopy cover
+# Ecosystem distribution of marine macroalgae canopy cover
 
 |Key|Value|
 |---|---|
 |ID|33|
 |Realm|Marine |
 |EBV class|Ecosystem structure|
-|EBV name|Ecosystem distribution of macroalgae canopy cover|
+|EBV name|Ecosystem distribution of marine macroalgae canopy cover|
 |Step in identification process| Internal review process|
 |Definition|The estimated percentage of macroalgae canopy cover in EU's marine waters within contiguous spatial units (grid cells) over time |
 |Metric|Estimated canopy cover|
