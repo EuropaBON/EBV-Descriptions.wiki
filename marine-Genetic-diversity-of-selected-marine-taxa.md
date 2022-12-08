@@ -1,7 +1,7 @@
 # Genetic diversity of selected marine taxa
 |Key|Value|
 |---|---|
-|ID|43c|
+|ID|42c|
 |Realm|Marine|
 |EBV class|Genetic composition|
 |EBV name|Genetic diversity of selected marine taxa|
