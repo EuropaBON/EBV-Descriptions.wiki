@@ -18,7 +18,7 @@
 
 * [Species-distribution-of-main-trees](./Terrestrial-Species-distribution-of-main-trees)
 
-* [Species-distribution-of-lichens-(as-indicators-of-pollution)](./Terrestrial-Species-distribution-of-lichens)
+* [Species-distribution-of-lichens-(as indicators of pollution)](./Terrestrial-Species-distribution-of-lichens)
 
 * [Species distribution of terrestrial taxa of invasive concern](./Terrestrial-Species-distribution-of-terrestrial-taxa-of-invasive-concern)
 
