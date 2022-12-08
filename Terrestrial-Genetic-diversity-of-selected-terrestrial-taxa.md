@@ -2,7 +2,7 @@
 
 |Key|Value|
 |---|---|
-|ID|40|
+|ID|42a|
 |Realm| Terrestrial|
 |EBV class|Genetic Composition|
 |EBV name|Genetic diversity of selected terrestrial taxa|
