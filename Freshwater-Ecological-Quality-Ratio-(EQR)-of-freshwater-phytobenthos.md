@@ -5,7 +5,7 @@
 |ID|11|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name| Ecological Quality Ratio (EQR) of phytobenthos|
+|EBV name| Ecological Quality Ratio (EQR) of freshwater phytobenthos|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The ecological status of phytobenthos in European rivers, measured as Ecological Quality Ratio (EQR).|
 |Metric|The Ecological Quality Ratio (EQR) of phytobenthos in European rivers, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of phytobenthos community composition and its deviation from a reference condition.|
