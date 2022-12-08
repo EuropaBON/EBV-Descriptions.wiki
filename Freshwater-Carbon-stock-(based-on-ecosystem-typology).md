@@ -1,11 +1,11 @@
-# Carbon stock (based on ecosystem typology)
+# Carbon stock (based on ecosystem typology) _REMOVE_
 
 |Key|Value|
 |---|---|
 |ID|21|
 |Realm|Freshwater|
 |EBV class|Ecosystem Function|
-|EBV name|Carbon stock (based on ecosystem typology)|
+|EBV name|Carbon stock (based on ecosystem typology) _REMOVE_|
 |Step in identification process|Expert workshop|
 |Definition|The absolute quantity of carbon (organic or inorganic) held in an EUNIS freshwater habitat in a given time.|
 |Metric|Carbon mass per area (e.g. t C / ha)|
