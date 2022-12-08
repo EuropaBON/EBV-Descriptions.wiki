@@ -1,11 +1,11 @@
-# Species distribution of marine taxa of invasive concern
+# Species distribution of invasive alien marine taxa of European concern
 
 |Key|Value|
 |---|---|
 |ID|29|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name|Species distribution of marine taxa of invasive concern|
+|EBV name|Species distribution of invasive alien marine taxa of European concern|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of invasive freshwater species (as specified in the Consolidated List of Invasive Alien Species of Union Concern) in EU's marine waters within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
