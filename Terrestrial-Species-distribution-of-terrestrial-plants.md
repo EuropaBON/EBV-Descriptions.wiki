@@ -1,11 +1,11 @@
-# Species distribution of terrestrial plants (all vascular; priority)
+# Species distribution of terrestrial plants
 
 |Key|Value|
 |---|---|
 |ID|51|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species distribution of terrestrial plants (all vascular; priority)|
+|EBV name| Species distribution of terrestrial plants|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of terrestrial vascular plant species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
