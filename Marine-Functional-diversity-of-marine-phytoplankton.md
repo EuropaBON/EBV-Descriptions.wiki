@@ -7,7 +7,7 @@
 |EBV class|Community Composition|
 |EBV name|Functional diversity of marine phyto/zooplankton|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|The functional composition and diversity (e.g. based on morphological, physiological or behavioral traits) of marine phyto/ zooplankton in EU's marine waters within contiguous spatial units (grid cells) over time|
+|Definition|The functional composition and diversity (e.g. based on morphological, physiological or behavioral traits) of marine phyto/zooplankton in EU's marine waters within contiguous spatial units (grid cells) over time|
 |Metric|<ul><li>Presence and dominance of key functional groups or life forms</li><li>Diversity of functional groups or life forms</li><li>Functional diversity indices</li></ul>|
 |Spatial resolution unit|10 × 10 km – 50 × 50 km      |
 |Temporal resolution unit| Seasonal  – 1 year |
