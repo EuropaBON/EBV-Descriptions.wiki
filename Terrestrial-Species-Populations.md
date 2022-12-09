@@ -24,4 +24,6 @@
 
 * [Species abundance of selected terrestrial disease vectors](./Terrestrial-Species-abundance-of-selected-terrestrial-disease-vectors)
 
+* [Species abundance of selected terrestrial crop pests](./Terrestrial-Species-abundance-of-selected-terrestrial-crop-pests)
+
 Go back to [home page](./Home)
