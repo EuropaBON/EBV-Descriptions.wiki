@@ -11,7 +11,7 @@
 |Metric|Migration phenology metrics such as:<ul><li>Day of arrival</li><li>Day of departure</li><li>Length of stay</li></ul>|
 |Spatial resolution unit|10 × 10 km|
 |Temporal resolution unit|1 week (traits derived from weekly distribution data)|
-|Taxonomic/ ecosystem focus group|Migratory bird species defined as full migrants in the [European Red List]((https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html)|
+|Taxonomic/ ecosystem focus group|Migratory bird species defined as full migrants in the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html)|
 |Which EESVs can be deduced from this EBV?||
 
 Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
