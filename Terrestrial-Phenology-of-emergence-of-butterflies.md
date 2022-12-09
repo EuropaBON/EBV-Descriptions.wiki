@@ -14,4 +14,4 @@
 |Taxonomic/ ecosystem focus group|Priority butterfly species listed in the [Annex II](https://lexparency.org/eu/31992L0043/ANX_II/) and [Annex IV](https://lexparency.org/eu/31992L0043/ANX_IV/) of the Habitats Directive|
 |Which EESVs can be deduced from this EBV?||
 
-Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)|
+Go back to [Terrestrial Species Traits](./Terrestrial-Species-Traits)
