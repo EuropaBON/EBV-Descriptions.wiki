@@ -3,6 +3,5 @@
 * [Nutrient Retention/ Regulation of freshwater quality](./Freshwater-Nutrient-Retention/-Regulation-of-freshwater-quality)
 * [Harmful freshwater algal blooms](./Freshwater-Harmful-freshwater-algal-blooms)
 * [Freshwater primary productivity](./Freshwater-Freshwater-primary-productivity)
-* [Carbon stock (based on ecosystem typology)](./Freshwater-Carbon-stock-(based-on-ecosystem-typology))
 
 Go back to [home page](./Home)
