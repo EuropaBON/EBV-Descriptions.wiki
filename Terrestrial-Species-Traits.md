@@ -4,6 +4,6 @@
 
 * [Phenology of flowering and leaf senescence](./Terrestrial-Phenology-of-flowering-and-leaf-senescence)
 
-* [Phenology of terrestrial animal traits](./Terrestrial-Phenology-of-terrestrial-animal-traits)
+* [Phenology of migration of terrestrial birds](./Terrestrial-Phenology-of-migration-of-terrestrial-birds)
 
 Go back to [home page](./Home)
