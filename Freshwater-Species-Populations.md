@@ -14,6 +14,4 @@
 
 * [Species distribution of invasive alien freshwater taxa of European concern](./freshwater-Species-distribution-of-invasive-alien-freshwater-taxa-of-European-concern)
 
-* [Species distribution of freshwater parasites](./freshwater-Species-distribution-of-freshwater-parasites)
-
 Go back to [home page](./Home)
