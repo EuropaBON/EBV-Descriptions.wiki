@@ -1,4 +1,4 @@
-# Biomass of terrestrial arthropods
+# Community biomass of selected functional groups of terrestrial arthropods (e.g. predator, decomposer)
 
 |Key|Value|
 |---|---|
