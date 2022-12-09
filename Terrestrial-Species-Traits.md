@@ -4,7 +4,7 @@
 
 * [Phenology of flowering and leaf senescence](./Terrestrial-Phenology-of-flowering-and-leaf-senescence)
 
-* [Phenology of migration of terrestrial/wetland birds](./Terrestrial-Phenology-of-migration-of-terrestrial/wetland-birds)
+* [Phenology of migration of terrestrial/wetland birds](./Terrestrial-Phenology-of-migration-of-terrestrial-birds)
 
 * [Phenology of the emergence of butterflies](./Terrestrial-Phenology-of-emergence-of-butterflies)
 
