@@ -7,7 +7,7 @@
 |EBV class|Ecosystem Function|
 |EBV name|Fire disturbance per habitat type|
 |Step in identification process|Internal review process|
-|Definition|Geographic distribution of forest areas which have been sufficiently affected by wildfires to display significant changes in the vegetation cover (destruction of dry material, reduction or loss of green material) and in the ground surface (temporarily darker because of ash).|
+|Definition|Geographic distribution of habitats which have been sufficiently affected by wildfires to display significant changes in the vegetation cover (destruction of dry material, reduction or loss of green material) and in the ground surface (temporarily darker because of ash).|
 |Metric|<ul><li>Binary presence/absence</li><li>Forest area affected by wildfires</li></ul>|
 |Spatial resolution unit|10 × 10 m|
 |Temporal resolution unit|10 days|
