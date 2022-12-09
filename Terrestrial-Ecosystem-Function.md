@@ -2,7 +2,7 @@
 
 * [Terrestrial primary productivity](./Terrestrial-Terrestrial-primary-productivity)
 
-* [Forest disturbance by fire](./Terrestrial-Forest-disturbance-by-fire)
+* [Fire disturbance per habitat type](./Terrestrial-Fire-disturbance-per-habitat-type)
 
 * [Ecosystem disturbance as measured by HANPP](./Terrestrial-Ecosystem-disturbance-as-measured-by-HANPP)
 
