@@ -1,11 +1,11 @@
-# Forest disturbance by fire
+# Fire disturbance per habitat type
 
 |Key|Value|
 |---|---|
 |ID|70|
 |Realm| Terrestrial|
 |EBV class|Ecosystem Function|
-|EBV name|Forest disturbance by fire|
+|EBV name|Fire disturbance per habitat type|
 |Step in identification process|Internal review process|
 |Definition|Geographic distribution of forest areas which have been sufficiently affected by wildfires to display significant changes in the vegetation cover (destruction of dry material, reduction or loss of green material) and in the ground surface (temporarily darker because of ash).|
 |Metric|<ul><li>Binary presence/absence</li><li>Forest area affected by wildfires</li></ul>|
