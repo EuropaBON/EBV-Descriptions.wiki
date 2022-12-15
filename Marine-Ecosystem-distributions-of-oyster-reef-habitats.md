@@ -1,11 +1,11 @@
-# Ecosystem distribution of oyster reef habitats
+# Ecosystem distributions of oyster reef habitats
 
 |Key|Value|
 |---|---|
 |ID|35|
 |Realm|Marine |
 |EBV class|Ecosystem structure|
-|EBV name|Ecosystem distribution of oyster reef habitats|
+|EBV name|Ecosystem distributions of oyster reef habitats|
 |Step in identification process| Internal review process|
 |Definition|Presence/absence or probability of occurrence of oyster reef habitats in EU's marine waters within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
