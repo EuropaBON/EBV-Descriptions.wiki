@@ -24,7 +24,7 @@
 
 * [Species distributions of invasive alien terrestrial taxa of European concern](./Terrestrial-Species-distributions-of-invasive-alien-terrestrial-taxa-of-European-concern)
 
-* [Species abundance of selected terrestrial disease vectors](./Terrestrial-Species-abundance-of-selected-terrestrial-disease-vectors)
+* [Species abundances of selected terrestrial disease vectors](./Terrestrial-Species-abundance-of-selected-terrestrial-disease-vectors)
 
 * [Species abundance of selected terrestrial crop pests](./Terrestrial-Species-abundance-of-selected-terrestrial-crop-pests)
 
