@@ -1,11 +1,11 @@
-# Species distribution of marine fishes
+# Species distributions of marine fishes
 
 |Key|Value|
 |---|---|
 |ID|23|
 |Realm|Marine|
 |EBV class|Species populations|
-|EBV name|Species distribution of marine fishes|
+|EBV name|Species distributions of marine fishes|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of European marine fish species in EU's marine waters within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
