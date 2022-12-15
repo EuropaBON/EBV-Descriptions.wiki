@@ -12,7 +12,7 @@
 
 * [Species distributions of terrestrial reptiles](./Terrestrial-Species-distributions-of-terrestrial-reptiles)
 
-* [Species abundance of butterflies](./Terrestrial-Species-abundance-of-butterflies)
+* [Species abundances of butterflies](./Terrestrial-Species-abundances-of-butterflies)
 
 * [Species distribution of terrestrial priority invertebrates and key pollinators](./Terrestrial-Species-distribution-of-terrestrial-priority-invertebrates-and-key-pollinators)
 
