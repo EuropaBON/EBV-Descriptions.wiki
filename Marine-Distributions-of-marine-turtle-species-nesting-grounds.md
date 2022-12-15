@@ -1,11 +1,11 @@
-# Distribution of marine turtle species nesting grounds
+# Distributions of marine turtle species nesting grounds
 
 |Key|Value|
 |---|---|
 |ID|27|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name|Distribution of marine turtle species nesting grounds|
+|EBV name|Distributions of marine turtle species nesting grounds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of marine turtle species nesting grounds in EU's coastline over time|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
