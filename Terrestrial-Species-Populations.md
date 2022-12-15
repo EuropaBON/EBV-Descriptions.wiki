@@ -16,7 +16,7 @@
 
 * [Species distributions of terrestrial priority invertebrates and key pollinators](./Terrestrial-Species-distributions-of-terrestrial-priority-invertebrates-and-key-pollinators)
 
-* [Species distribution of terrestrial plants](./Terrestrial-Species-distribution-of-terrestrial-plants)
+* [Species distributions of terrestrial plants](./Terrestrial-Species-distributions-of-terrestrial-plants)
 
 * [Species distribution of main trees](./Terrestrial-Species-distribution-of-main-trees)
 
