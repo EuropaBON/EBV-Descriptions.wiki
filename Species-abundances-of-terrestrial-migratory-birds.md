@@ -5,7 +5,7 @@
 |ID|45b|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name|Species abundances of terrestrial birds|
+|EBV name|Species abundances of terrestrial migratory birds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of European migratory bird species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Estimated count of individuals in spring and winter</li><li>Modeled relative abundance in spring and winter</li></ul>|
