@@ -24,7 +24,7 @@ The detailed description of the EBVs is divided into the different realm and EBV
 ## Freshwater
 - [Genetic composition](./Freshwater-Genetic-Composition)
 - [Species populations](./Freshwater-Species-Populations)
-- [Species traits](.Freshwater-Species-Traits)
+- [Species traits](./Freshwater-Species-Traits)
 - [Community composition](./Freshwater-Community-Composition)
 - [Ecosystem structure](./Freshwater-Ecosystem-Structure)
 - [Ecosystem function](./Freshwater-Ecosystem-Function)
