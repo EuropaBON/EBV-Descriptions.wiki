@@ -1,4 +1,4 @@
-# Phenology of migration of terrestrial and wetland birds
+# Phenology of migration of terrestrial birds
 
 |Key|Value|
 |---|---|
