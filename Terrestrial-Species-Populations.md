@@ -20,7 +20,7 @@
 
 * [Species distributions of main trees](./Terrestrial-Species-distributions-of-main-trees)
 
-* [Species distribution of lichens (as indicators of pollution)](./Terrestrial-Species-distribution-of-lichens)
+* [Species distributions of lichens (as indicators of pollution)](./Terrestrial-Species-distributions-of-lichens)
 
 * [Species distribution of invasive alien terrestrial taxa of European concern](./Terrestrial-Species-distribution-of-invasive-alien-terrestrial-taxa-of-European-concern)
 
