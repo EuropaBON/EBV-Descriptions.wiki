@@ -1,11 +1,11 @@
-# Ecosystem distributions of hard corals habitats
+# Ecosystem distribution of hard corals habitats
 
 |Key|Value|
 |---|---|
 |ID|32|
 |Realm|Marine |
 |EBV class|Ecosystem structure|
-|EBV name|Ecosystem distributions of hard corals habitats|
+|EBV name|Ecosystem distribution of hard corals habitats|
 |Step in identification process| Internal review process|
 |Definition|Presence/absence or probability of occurrence of hard corals habitats in EU's marine waters within contiguous spatial units (grid cells) over time|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
