@@ -1,11 +1,11 @@
-# Species distribution of amphibians and freshwater reptiles
+# Species distributions of amphibians and freshwater reptiles
 
 |Key|Value|
 |---|---|
 |ID|3|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species distribution of amphibians and freshwater reptiles|
+|EBV name|Species distributions of amphibians and freshwater reptiles|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European amphibian and freshwater reptile species within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
