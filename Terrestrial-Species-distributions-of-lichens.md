@@ -1,11 +1,11 @@
-# Species distribution of lichens (as indicators of pollution)
+# Species distributions of lichens (as indicators of pollution)
 
 |Key|Value|
 |---|---|
 |ID|53|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species distribution of lichens (as indicators of pollution)|
+|EBV name| Species distributions of lichens (as indicators of pollution)|
 |Step in identification process|Expert workshop|
 |Definition|The presence/absence or probability of occurrence of ecological quality indicator lichen species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
