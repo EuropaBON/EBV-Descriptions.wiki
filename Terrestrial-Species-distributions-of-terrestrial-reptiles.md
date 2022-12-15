@@ -5,7 +5,7 @@
 |ID|48|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name|Species distribution of terrestrial reptiles|
+|EBV name|Species distributions of terrestrial reptiles|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of all European terrestrial reptile species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
