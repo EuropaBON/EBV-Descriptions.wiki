@@ -6,7 +6,7 @@
 
 * [Species distributions of marine birds](./Marine-Species-distributions-of-marine-birds)
 
-* [Species distribution of marine mammals](./Marine-Species-distribution-of-marine-mammals)
+* [Species distributions of marine mammals](./Marine-Species-distributions-of-marine-mammals)
 
 * [Distribution of marine turtle species nesting grounds](./Marine-Distribution-of-marine-turtle-species-nesting-grounds)
 
