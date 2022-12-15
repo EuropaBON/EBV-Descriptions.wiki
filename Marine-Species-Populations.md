@@ -12,6 +12,6 @@
 
 * [Species distributions of benthic marine invertebrates](./Marine-Species-distributions-of-benthic-marine-invertebrates)
 
-* [Species distribution of invasive alien marine taxa of European concern](./Marine-Species-distribution-of-invasive-alien-marine-taxa-of-European-concern)
+* [Species distributions of invasive alien marine taxa of European concern](./Marine-Species-distributions-of-invasive-alien-marine-taxa-of-European-concern)
 
 Go back to [home page](./Home)
