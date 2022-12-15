@@ -1,4 +1,4 @@
-# Species Species abundances of butterflies
+# Species abundances of butterflies
 
 |Key|Value|
 |---|---|
