@@ -1,11 +1,11 @@
-# Species abundance of selected terrestrial mammals
+# Species abundances of selected terrestrial mammals
 
 |Key|Value|
 |---|---|
 |ID|46|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name|Species abundance of selected terrestrial mammals|
+|EBV name|Species abundances of selected terrestrial mammals|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of European terrestrial Carnivora, Artiodactyla and Chiroptera species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li><li>Estimated counts of individuals in key underground sites (hibernation, breeding and transitional roost-sites) as defined by [EUROBATS](https://www.eurobats.org/activities/intersessional_working_groups/underground_sites)</li><li>Estimated counts of individuals in key overground sites (hibernation, breeding and transitional roost-sites) as defined by [EUROBATS](https://www.eurobats.org/node/969)</li></ul>|
