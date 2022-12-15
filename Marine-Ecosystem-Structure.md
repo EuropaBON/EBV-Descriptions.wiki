@@ -6,6 +6,6 @@
 
 * [Ecosystem distributions of marine seagrass habitats](./Marine-Ecosystem-distributions-of-marine-seagrass-habitats)
 
-* [Ecosystem distribution of oyster reef habitats](./Marine-Ecosystem-distribution-of-oyster-reef-habitats)
+* [Ecosystem distributions of oyster reef habitats](./Marine-Ecosystem-distributions-of-oyster-reef-habitats)
 
 Go back to [home page](./Home)
