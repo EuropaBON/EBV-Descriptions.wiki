@@ -1,11 +1,11 @@
-# Species abundance of selected terrestrial crop pests
+# Species abundances of selected terrestrial crop pests
 
 |Key|Value|
 |---|---|
 |ID|55b|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species abundance of selected terrestrial crop pests|
+|EBV name| Species abundances of selected terrestrial crop pests|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of crop pests within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
