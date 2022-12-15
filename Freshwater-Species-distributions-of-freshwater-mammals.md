@@ -1,10 +1,10 @@
-# Species distribution of freshwater mammals
+# Species distributions of freshwater mammals
 |Key|Value|
 |---|---|
 |ID|4|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species distribution of freshwater mammals|
+|EBV name|Species distributions of freshwater mammals|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European freshwater mammal species within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
