@@ -1,11 +1,11 @@
-# Species Species abundance of butterflies
+# Species Species abundances of butterflies
 
 |Key|Value|
 |---|---|
 |ID|49|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species abundance of butterflies|
+|EBV name| Species abundances of butterflies|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of butterfly species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
