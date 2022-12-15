@@ -8,7 +8,7 @@
 |EBV name|Species distributions of terrestrial birds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European terrestrial bird species within contiguous spatial units (grid cells) across the EU over time.|
-|Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
+|Metric|<ul><li>Binary presence/absence during breeding season</li><li>Probability of occurrence during breeding season</li></ul>|
 |Spatial resolution unit|1 × 1 km – 10 × 10 km|
 |Temporal resolution unit|3 or 6 years|
 |Taxonomic/ ecosystem focus group|All terrestrial birds of the EU (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm).|
