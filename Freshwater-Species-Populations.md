@@ -2,7 +2,7 @@
 
 * [Species abundances of wetland birds](./freshwater-Species-abundances-of-wetland-birds)
 
-* [Species distribution of freshwater fishes](./freshwater-Species-distribution-of-freshwater-fishes)
+* [Species distributions of freshwater fishes](./freshwater-Species-distributions-of-freshwater-fishes)
 
 * [Species distribution of amphibians and freshwater reptiles](./freshwater-Species-distribution-of-amphibians-and-freshwater-reptiles)
 
