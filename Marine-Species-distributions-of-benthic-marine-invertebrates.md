@@ -1,11 +1,11 @@
-# Species distribution of benthic marine invertebrates
+# Species distributions of benthic marine invertebrates
 
 |Key|Value|
 |---|---|
 |ID|28|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name|Species distribution of benthic marine invertebrates|
+|EBV name|Species distributions of benthic marine invertebrates|
 |Step in identification process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of benthic invertebrate species within contiguous spatial units (grid cells) over time|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
