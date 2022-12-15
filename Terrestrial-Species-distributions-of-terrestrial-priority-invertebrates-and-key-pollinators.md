@@ -1,11 +1,11 @@
-# Species Species distribution of terrestrial priority invertebrates and key pollinators
+# Species distributions of terrestrial priority invertebrates and key pollinators
 
 |Key|Value|
 |---|---|
 |ID|50|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
-|EBV name| Species distribution of terrestrial priority invertebrates and key pollinators|
+|EBV name| Species distributions of terrestrial priority invertebrates and key pollinators|
 |Step in identification process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of priority invertebrates and key pollinator species within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
