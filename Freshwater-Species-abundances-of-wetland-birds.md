@@ -1,10 +1,10 @@
-# Species abundance of wetland birds
+# Species abundances of wetland birds
 |Key|Value|
 |---|---|
 |ID|1|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species abundance of wetland birds|
+|EBV name|Species abundances of wetland birds|
 |Step in identification process|Expert workshop|
 |Definition|The estimated count of individuals/modeled relative abundance of European wetland bird species within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Estimated count of individuals in winter</li><li>Modeled relative abundance in winter</li></ul> |
