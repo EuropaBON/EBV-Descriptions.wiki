@@ -10,7 +10,7 @@
 
 * [Species distributions of all terrestrial mammals](./Terrestrial-Species-distributions-of-all-terrestrial-mammals)
 
-* [Species distribution of terrestrial reptiles](./Terrestrial-Species-distribution-of-terrestrial-reptiles)
+* [Species distributions of terrestrial reptiles](./Terrestrial-Species-distributions-of-terrestrial-reptiles)
 
 * [Species abundance of butterflies](./Terrestrial-Species-abundance-of-butterflies)
 
