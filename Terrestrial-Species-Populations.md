@@ -4,7 +4,7 @@
 
 * [Species abundances of terrestrial (rare; priority; migratory; common) birds](./Terrestrial-Species-abundances-of-terrestrial-birds)
 
-* [Species abundance of selected terrestrial mammals](./Terrestrial-Species-abundance-of-selected-terrestrial-mammals)
+* [Species abundances of selected terrestrial mammals](./Terrestrial-Species-abundances-of-selected-terrestrial-mammals)
 
 * [Species distributions of all terrestrial mammals](./Terrestrial-Species-distributions-of-all-terrestrial-mammals)
 
