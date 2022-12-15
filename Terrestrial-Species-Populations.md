@@ -22,7 +22,7 @@
 
 * [Species distributions of lichens (as indicators of pollution)](./Terrestrial-Species-distributions-of-lichens)
 
-* [Species distribution of invasive alien terrestrial taxa of European concern](./Terrestrial-Species-distribution-of-invasive-alien-terrestrial-taxa-of-European-concern)
+* [Species distributions of invasive alien terrestrial taxa of European concern](./Terrestrial-Species-distributions-of-invasive-alien-terrestrial-taxa-of-European-concern)
 
 * [Species abundance of selected terrestrial disease vectors](./Terrestrial-Species-abundance-of-selected-terrestrial-disease-vectors)
 
