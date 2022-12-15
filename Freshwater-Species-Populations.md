@@ -1,6 +1,6 @@
 # Overview of the EBV Names for freshwater - Species Populations
 
-* [Species abundance of wetland birds](./freshwater-Species-abundance-of-wetland-birds)
+* [Species abundances of wetland birds](./freshwater-Species-abundances-of-wetland-birds)
 
 * [Species distribution of freshwater fishes](./freshwater-Species-distribution-of-freshwater-fishes)
 
