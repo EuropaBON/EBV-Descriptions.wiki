@@ -1,6 +1,6 @@
 # Overview of the EBV Names for marine - Species Populations
 
-* [Species distribution of marine fishes](./Marine-Species-distribution-of-marine-fishes)
+* [Species distributions of marine fishes](./Marine-Species-distributions-of-marine-fishes)
 
 * [Species abundance of marine commercial fish species and long distance migratory fish](./Marine-Species-abundance-of-marine-commercial-fish-species-and-long-distance-migratory-fish)
 
