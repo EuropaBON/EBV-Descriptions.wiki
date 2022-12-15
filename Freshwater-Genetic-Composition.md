@@ -1,4 +1,4 @@
-# Overview of the EBV Names for freshwater - Genetic Composition
+# Overview of the EBV Names for Freshwater - Genetic Composition
 
 * [Genetic diversity of selected freshwater taxa](./freshwater-Genetic-diversity-of-selected-freshwater-taxa)
 
