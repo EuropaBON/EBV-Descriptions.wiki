@@ -2,16 +2,16 @@
 
 |Key|Value|
 |---|---|
-|ID|45|
+|ID|45a|
 |Realm| Terrestrial|
 |EBV class|Species Populations|
 |EBV name|Species abundances of terrestrial birds|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|The estimated count of individuals of European rare, priority, migratory and common bird species within contiguous spatial units (grid cells) across the EU over time.|
-|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
+|Definition|The estimated count of individuals of European rare, priority, and common bird species within contiguous spatial units (grid cells) across the EU over time.|
+|Metric|<ul><li>Estimated count of individuals in spring and winter</li><li>Modeled relative abundance in spring and winter</li></ul>|
 |Spatial resolution unit|1 × 1 km – 10 × 10 km|
-|Temporal resolution unit|<ul><li>Rare and priority species: 1 year</li><li>Migratory species: real-time</li><li>Common species: 1 year</li></ul>|
-|Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Rare bird species as included in the Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. species with small populations or restricted local distribution)</li><li>Priority bird species as included in Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. in danger of extinction, vulnerable to specific changes in their habitat or requiring particular attention for reasons of the specific nature of the habitat)</li><li>Migratory bird species defined as full migrants in the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html</li><li>Common bird species as included in the [Pan-European Common Bird Monitoring Scheme (PECBMS)](https://pecbms.info/)</li></ul>|
+|Temporal resolution unit|1 year|
+|Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Rare bird species as included in the Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. species with small populations or restricted local distribution)</li><li>Priority bird species as included in Annex 1 of the [Birds Directive](https://ec.europa.eu/environment/nature/legislation/birdsdirective/index_en.htm) (i.e. in danger of extinction, vulnerable to specific changes in their habitat or requiring particular attention for reasons of the specific nature of the habitat)</li><li>Common bird species as included in the [Pan-European Common Bird Monitoring Scheme (PECBMS)](https://pecbms.info/)</li></ul>|
 |Which EESVs can be deduced from this EBV?|Biological control services, Pollination services, Recreation-related services|
  
 ## comments:
