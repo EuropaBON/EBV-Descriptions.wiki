@@ -2,7 +2,7 @@
 
 * [Ecosystem distribution of hard corals habitats](./Marine-Ecosystem-distribution-of-hard-corals-habitats)
 
-* [Ecosystem distributions of marine macroalgae canopy cover](./Marine-Ecosystem-distributions-of-marine-macroalgae-canopy-cover)
+* [Ecosystem distribution of marine macroalgae canopy cover](./Marine-Ecosystem-distribution-of-marine-macroalgae-canopy-cover)
 
 * [Ecosystem distributions of marine seagrass habitats](./Marine-Ecosystem-distributions-of-marine-seagrass-habitats)
 
