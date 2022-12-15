@@ -1,4 +1,4 @@
-# Species Species distributions of all terrestrial mammals
+# Species distributions of all terrestrial mammals
 
 |Key|Value|
 |---|---|
