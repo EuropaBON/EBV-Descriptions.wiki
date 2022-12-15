@@ -1,11 +1,11 @@
-# Ecosystem distributions of terrestrial EUNIS Habitats
+# Ecosystem distribution of terrestrial EUNIS Habitats
 
 |Key|Value|
 |---|---|
 |ID|66|
 |Realm| Terrestrial|
 |EBV class|Ecosystem Structure|
-|EBV name|Ecosystem distributions of terrestrial EUNIS Habitats|
+|EBV name|Ecosystem distribution of terrestrial EUNIS Habitats|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The geographical/spatial distribution of terrestrial EUNIS habitats within contiguous spatial units (grid cells) across the EU over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
