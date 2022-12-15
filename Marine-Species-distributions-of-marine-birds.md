@@ -1,11 +1,11 @@
-# Species distribution of marine birds
+# Species distributions of marine birds
 
 |Key|Value|
 |---|---|
 |ID|25|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name| Species distribution of marine birds|
+|EBV name| Species distributions of marine birds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of European marine bird species at their breeding sites over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
