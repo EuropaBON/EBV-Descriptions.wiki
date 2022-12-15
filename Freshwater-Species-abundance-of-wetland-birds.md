@@ -7,8 +7,8 @@
 |EBV name|Species abundance of wetland birds|
 |Step in identification process|Expert workshop|
 |Definition|The estimated count of individuals/modeled relative abundance of European wetland bird species within contiguous spatial units (grid cells) over time.|
-|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul> |
-|Spatial resolution unit|1 × 1 km – 10 × 10 km   |
+|Metric|<ul><li>Estimated count of individuals in winter</li><li>Modeled relative abundance in winter</li></ul> |
+|Spatial resolution unit|Wetlands|
 |Temporal resolution unit|1 year |
 |Taxonomic/ ecosystem focus group|Wetland birds (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm), and wetland affiliation defined as the [linkages of species and habitat types to MAES [wetland] ecosystems](https://www.eea.europa.eu/data-and-maps/data/linkages-of-species-and-habitat))|
 |Which EESVs can be deduced from this EBV?|Recreation-related services, Biomass provisioning services|
