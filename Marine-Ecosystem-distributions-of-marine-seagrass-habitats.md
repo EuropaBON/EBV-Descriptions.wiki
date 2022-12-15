@@ -1,11 +1,11 @@
-# Ecosystem distribution of marine seagrass habitats
+# Ecosystem distributions of marine seagrass habitats
 
 |Key|Value|
 |---|---|
 |ID|34|
 |Realm|Marine |
 |EBV class|Ecosystem structure|
-|EBV name|Ecosystem distribution of marine seagrass habitats|
+|EBV name|Ecosystem distributions of marine seagrass habitats|
 |Step in identification process| Internal review process|
 |Definition|Presence/absence or probability of occurrence of seagrass habitats in EU's marine waters within contiguous spatial units (grid cells) over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
