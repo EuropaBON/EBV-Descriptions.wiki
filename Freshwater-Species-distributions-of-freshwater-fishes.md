@@ -1,11 +1,11 @@
-# Species distribution of freshwater fishes
+# Species distributions of freshwater fishes
 
 |Key|Value|
 |---|---|
 |ID|2|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name|Species distribution of freshwater fishes|
+|EBV name|Species distributions of freshwater fishes|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence or probability of occurrence of each European freshwater fish species within lakes and river catchments over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
