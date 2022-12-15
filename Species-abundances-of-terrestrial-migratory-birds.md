@@ -17,5 +17,6 @@
 ## comments:
 Jessi Junker:
 1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
+2) EBV 45 was split in 2 EBVs, separating the migratory species from other species after getting expert feedback from BIOPOLIS.
 
 Go back to [Terrestrial Species Populations](./Terrestrial-Species-Populations)
