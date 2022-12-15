@@ -2,7 +2,7 @@
 
 * [Species distributions of marine fishes](./Marine-Species-distributions-of-marine-fishes)
 
-* [Species abundances of marine commercial fish species and long distance migratory fish](./Marine-Species-abundances-of-marine-commercial-fish-species-and-long-distance-migratory-fish)
+* [Species abundance of marine commercial fish species and long distance migratory fish](./Marine-Species-abundance-of-marine-commercial-fish-species-and-long-distance-migratory-fish)
 
 * [Species distribution of marine birds](./Marine-Species-distribution-of-marine-birds)
 
