@@ -7,7 +7,7 @@
 |EBV class|Species populations|
 |EBV name| Species distribution of marine birds|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|The presence/absence or probability of occurrence of European marine bird species at their breeding, staging and wintering sites over time.|
+|Definition|The presence/absence or probability of occurrence of European marine bird species at their breeding sites over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|10 × 10 km – 50 × 50 km   |
 |Temporal resolution unit| 3 or 6 years|
