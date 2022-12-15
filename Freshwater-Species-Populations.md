@@ -4,7 +4,7 @@
 
 * [Species distributions of freshwater fishes](./freshwater-Species-distributions-of-freshwater-fishes)
 
-* [Species distribution of amphibians and freshwater reptiles](./freshwater-Species-distribution-of-amphibians-and-freshwater-reptiles)
+* [Species distributions of amphibians and freshwater reptiles](./freshwater-Species-distributions-of-amphibians-and-freshwater-reptiles)
 
 * [Species distribution of freshwater mammals](./freshwater-Species-distribution-of-freshwater-mammals)
 
