@@ -4,6 +4,8 @@
 
 * [Species abundances of terrestrial birds](./Terrestrial-Species-abundances-of-terrestrial-birds)
 
+* [Species abundances of terrestrial migratory birds](./Terrestrial-Species-abundances-of-terrestrial-migratory-birds)
+
 * [Species abundances of selected terrestrial mammals](./Terrestrial-Species-abundances-of-selected-terrestrial-mammals)
 
 * [Species distributions of all terrestrial mammals](./Terrestrial-Species-distributions-of-all-terrestrial-mammals)
