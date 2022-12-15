@@ -2,7 +2,7 @@
 
 * [Vertical structure of terrestrial vegetation](./Terrestrial-Vertical-structure-of-terrestrial-vegetation)
 
-* [Ecosystem distribution of terrestrial EUNIS Habitats](./Terrestrial-Ecosystem-distribution-of-terrestrial-EUNIS-Habitats)
+* [Ecosystem distributions of terrestrial EUNIS Habitats](./Terrestrial-Ecosystem-distributions-of-terrestrial-EUNIS-Habitats)
 
 * [Connectivity of terrestrial ecosystem habitat types](./Terrestrial-Connectivity-of-terrestrial-ecosystem-habitat-types)
 
