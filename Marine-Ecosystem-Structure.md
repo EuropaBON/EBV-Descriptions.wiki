@@ -4,7 +4,7 @@
 
 * [Ecosystem distributions of marine macroalgae canopy cover](./Marine-Ecosystem-distributions-of-marine-macroalgae-canopy-cover)
 
-* [Ecosystem distribution of marine seagrass habitats](./Marine-Ecosystem-distribution-of-marine-seagrass-habitats)
+* [Ecosystem distributions of marine seagrass habitats](./Marine-Ecosystem-distributions-of-marine-seagrass-habitats)
 
 * [Ecosystem distribution of oyster reef habitats](./Marine-Ecosystem-distribution-of-oyster-reef-habitats)
 
