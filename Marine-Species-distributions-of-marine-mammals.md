@@ -1,11 +1,11 @@
-#  Species distribution of marine mammals
+#  Species distributions of marine mammals
 
 |Key|Value|
 |---|---|
 |ID|26|
 |Realm|Marine |
 |EBV class|Species populations|
-|EBV name| Species distribution of marine mammals|
+|EBV name| Species distributions of marine mammals|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The presence/absence (or probability of occurrence) of European marine mammal species within contiguous spatial units (grid cells) in EU's marine waters over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
