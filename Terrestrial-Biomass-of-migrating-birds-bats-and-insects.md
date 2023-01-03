@@ -1,4 +1,4 @@
-# Biomass of migrating birds, bats and insects
+# Aerial biomass of migrating birds, bats and insects
 
 |Key|Value|
 |---|---|
