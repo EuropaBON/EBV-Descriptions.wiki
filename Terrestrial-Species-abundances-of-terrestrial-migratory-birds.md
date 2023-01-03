@@ -8,7 +8,7 @@
 |EBV name|Species abundances of terrestrial migratory birds|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of European migratory bird species within contiguous spatial units (grid cells) across the EU over time.|
-|Metric|<ul><li>Estimated count of individuals in spring and winter</li><li>Modeled relative abundance in spring and winter</li></ul>|
+|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
 |Spatial resolution unit|1 x 1 km - 10 x 10 km|
 |Temporal resolution unit|Real-time|
 |Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Migratory bird species defined as full migrants in the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html)</li></ul>|
