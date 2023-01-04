@@ -8,7 +8,7 @@
 |EBV name|Species abundances of selected terrestrial mammals|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The estimated count of individuals of European terrestrial Carnivora, Artiodactyla and Chiroptera species within contiguous spatial units (grid cells) across the EU over time.|
-|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li><li>Estimated counts of individuals in key underground sites (hibernation, breeding and transitional roost-sites) as defined by [EUROBATS](https://www.eurobats.org/activities/intersessional_working_groups/underground_sites)</li><li>Estimated counts of individuals in key overground roosts (hibernation, breeding and transitional roost-sites) as defined by [EUROBATS](https://www.eurobats.org/node/969)</li></ul>|
+|Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li><li>Estimated counts of individuals in key underground sites (hibernation, breeding and transitional roost-sites) as defined by [EUROBATS](https://www.eurobats.org/activities/intersessional_working_groups/underground_sites)</li><li>Estimated counts of individuals in key overground roosts as defined by [EUROBATS](https://www.eurobats.org/node/969)</li></ul>|
 |Spatial resolution unit|1 × 1 km – 10 × 10 km|
 |Temporal resolution unit|1 year|
 |Taxonomic/ ecosystem focus group|Terrestrial Carnivora, Artiodactyla and Chiroptera species included in the [European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
