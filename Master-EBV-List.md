@@ -3,9 +3,8 @@ This will help in making them relevant and necessary for the EU parliament"
 
 |ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution unit|Taxonomic/ecosystem focus group|
 |---|---|---|---|---|---|---|---|
-|1|Freshwater|Species populations|Species abundance of wetland birds|Expert workshop|1x1km - 10x10km|1 year|All wetland birds|"Is this at this spatial and temporal resolution or just at the wetlands?
-ask Lluis Brotons"||tourism (birdwatching), energy, extractive, |
-|2|||||||||||
+|1|Freshwater|Species populations|Species abundance of wetland birds|Expert workshop|1x1km - 10x10km|1 year|All wetland birds|
+|2|xxx|xxx|xxx|xxx|xxx|xxx|xxx|
 |3|||||||||||
 |4|||||||||||
 |5|||||||||||
@@ -74,7 +73,6 @@ ask Lluis Brotons"||tourism (birdwatching), energy, extractive, |
 |68|||||||||||
 |69|||||||||||
 |70|||||||||||
-|71|||||||||||
-|72|||||||||||
+
 
 Go back to [home page](./Home)
