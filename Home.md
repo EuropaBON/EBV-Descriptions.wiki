@@ -2,7 +2,7 @@
 The detailed description of the EBVs is divided into the different realm and EBV classes.
 
 ## Master EBV List
-[Overview table](./Master-EBV-List) holding all 72 EBV definitions in one view.
+[Overview table](./Master-EBV-List) holding all 70 EBV definitions in one view.
 
 ## Terrestrial
 - [Genetic composition](./Terrestrial-Genetic-Composition)
