@@ -4,7 +4,7 @@ This will help in making them relevant and necessary for the EU parliament"
 |ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution unit|Taxonomic/ecosystem focus group|
 |---|---|---|---|---|---|---|---|
 |1|Freshwater|Species populations|Species abundance of wetland birds|Expert workshop|1x1km - 10x10km|1 year|All wetland birds|
-|2|xxx|xxx|xxx|xxx|xxx|xxx|xxx|
+|2|Freshwater|Species populations|Species distribution of freshwater fishes|User & Policy Needs Assessment|Catchment Characterisation Model (CCM2)|5 years|All freshwater fishes|
 |3|||||||||||
 |4|||||||||||
 |5|||||||||||
