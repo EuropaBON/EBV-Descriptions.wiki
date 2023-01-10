@@ -1,12 +1,6 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
 
-<style>
-.tablelines table, .tablelines td, .tablelines th {
-    border: 1px solid black; padding:10px;
-    }
-</style>
-
 |ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution unit|Taxonomic/ecosystem focus group|
 |---|---|---|---|---|---|---|---|
 |1|Freshwater|Species populations|Species abundances of wetland birds|Expert workshop|Wetlands as defined by The Critical Site Network (CSN) Tool which is an online resource for the conservation of 312 species of waterbirds and the important sites upon which they depend in Africa and Western Eurasia (http://criticalsites.wetlands.org/en/sites).|1 year|Wetland birds (taxonomy based on the HBW and BirdLife Taxonomic Checklist, with focus on those bird species that are officially recognized in the List of birds of the European Union, and wetland affiliation defined as the linkages of species and habitat types to MAES [wetland] ecosystems)
