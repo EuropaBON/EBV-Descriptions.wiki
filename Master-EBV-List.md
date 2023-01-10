@@ -3,8 +3,8 @@ This will help in making them relevant and necessary for the EU parliament"
 
 |ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution unit|Taxonomic/ecosystem focus group|
 |---|---|---|---|---|---|---|---|
-|1|Freshwater|Species populations|Species abundance of wetland birds|Expert workshop|1x1km - 10x10km|1 year|All wetland birds|
-|2|Freshwater|Species populations|Species distribution of freshwater fishes|User & Policy Needs Assessment|Catchment Characterisation Model (CCM2)|5 years|All freshwater fishes|
+|1|Freshwater|Species populations|Species abundances of wetland birds|Expert workshop|Wetlands as defined by The Critical Site Network (CSN) Tool which is an online resource for the conservation of 312 species of waterbirds and the important sites upon which they depend in Africa and Western Eurasia (http://criticalsites.wetlands.org/en/sites).|1 year|Wetland birds (taxonomy based on the HBW and BirdLife Taxonomic Checklist, with focus on those bird species that are officially recognized in the List of birds of the European Union, and wetland affiliation defined as the linkages of species and habitat types to MAES [wetland] ecosystems)
+|2|Freshwater|Species populations|Species distributions of freshwater fishes|User & Policy Needs Assessment|Lakes and river catchments as delineated in ECRINS (European catchments and rivers network system)|3-6 years|Freshwater fishes listed in the European Red List of Freshwater Fishes (currently 531 native and described European species)
 |3|||||||||||
 |4|||||||||||
 |5|||||||||||
@@ -46,6 +46,7 @@ This will help in making them relevant and necessary for the EU parliament"
 |41|||||||||||
 |42|||||||||||
 |43|||||||||||
+|43b|Freshwater|Genetic composition|Genetic diversity of selected freshwater taxa|Internal review process|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.|
 |44|||||||||||
 |45|||||||||||
 |46|||||||||||
