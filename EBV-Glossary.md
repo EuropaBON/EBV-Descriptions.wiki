@@ -1,6 +1,6 @@
 # EBV Glossary
 
-|Generic EBV|Definition|Comment|
+|Generic EBV|Definition|Comment|Checked|
 |---|---|---|---|
 |<b><i>Genetic composition</b></i>||||
 |Infraspecific genetic diversity|The level of genetic variability within species populations. It is typically captured by two complementary metrics: the number of alleles in a population (richness) and the expected and observed proportion of heterozygotes in a population at equilibrium (evenness). Adapted from Hoban et al. 2022. |<br><br>Previous definition: "The count of the number of alleles in a population (richness) or expected and observed proportion of heterozygotes in a population at equilibrium (evenness), often measured at the population level, but could also be reported across contigouous spatial units."This is probably the only genetic EBV that could be used in contigous spatial units|
