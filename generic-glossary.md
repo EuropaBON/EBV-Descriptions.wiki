@@ -35,7 +35,7 @@
 |EBV Metric|Name of metric used to measure an EBV (for instance probability of occupancy or relative abundance in relation to a baseline).||
 |EBV Realm/domain|Three realms (Marine, Terrestrial and Freshwater).||
 |EBV Spatial Extent|Region covered by the EBV (e.g. Europe, EU27+UK).||
-|EBV Spatial scope|The scope of its spatial extent (Global, continental, national, local, etc)||
+|EBV Spatial Scope|The scope of its spatial extent (Global, continental, national, local, etc)||
 |EBV Temporal Extent|Time frame covered by the EBV (e.g. 2018-onwards).||
 |EBV Spatial Resolution Unit|Resolution of the map (e.g. 1x1 km grid cell) obtained by interpolation/extrapolation of the original data collected.||
 |EBV Temporal Resolution Unit|Resolution of the time-series (e.g. 1 year) obtained by interpolation/extrapolation from data collected.||
