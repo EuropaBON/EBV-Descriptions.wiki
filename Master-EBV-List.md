@@ -70,7 +70,7 @@ This will help in making them relevant and necessary for the EU parliament"
 |67|Terrestrial|Ecosystem structure|Connectivity of terrestrial ecosystem habitat types|User & Policy Needs Assessment|10x10m|1 year|EUNIS habitats|
 |69|Terrestrial|Ecosystem function|Terrestrial primary productivity|User & Policy Needs Assessment|10x10m|10 days|European terrestrial land areas|
 |70|Terrestrial|Ecosystem function|Fire disturbance per habitat type|Internal review process|10x10m|10 days|European terrestrial land areas and EUNIS forest habitats (e.g. level 3 or 4)|
-|71|||||||||||
-|72|||||||||||
-|73|||||||||||
+|71|Terrestrial|Ecosystem function|Ecosystem disturbance as measured by HANPP|Internal review process|10x10m|10 days|European terrestrial land areas|
+|72|Terrestrial|Ecosystem function|Terrestrial ecosystem phenology|User & Policy Needs Assessment|10x10m|1 year|European terrestrial land areas|
+|73|Terrestrial|Ecosystem function|Standing and lying deadwood|KCBD ad hoc monitoring group meeting|100x100m|3 years| EUNIS forest habitats (e.g. level 3 or 4)|
 
