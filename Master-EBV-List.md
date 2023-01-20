@@ -1,7 +1,7 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
 
-|ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution unit|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
+|ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 |---|---|---|---|---|---|---|---|
 |43b|Freshwater|Genetic composition|Genetic diversity of selected freshwater taxa|Internal review process|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.|
 |1|Freshwater|Species populations|Species abundances of wetland birds|Expert workshop|Wetlands as defined by The Critical Site Network (CSN) Tool which is an online resource for the conservation of 312 species of waterbirds and the important sites upon which they depend in Africa and Western Eurasia (http://criticalsites.wetlands.org/en/sites).|1 year|Wetland birds (taxonomy based on the HBW and BirdLife Taxonomic Checklist, with focus on those bird species that are officially recognized in the List of birds of the European Union, and wetland affiliation defined as the linkages of species and habitat types to MAES [wetland] ecosystems)
@@ -41,36 +41,36 @@ This will help in making them relevant and necessary for the EU parliament"
 |37|Marine|Ecosystem function|Harmful marine algal blooms|User & Policy Needs Assessment|300x300m|Real-time, weekly-monthly during the growing season|EUNIS marine and coastal habitats|
 |38|Marine|Ecosystem function|Phenology of marine spring phytoplankton bloom|Expert workshop|10x10km - 50x50km|1 year|All marine phytoplankton|
 |39|Marine|Ecosystem function|Marine primary productivity|Internal review process|10x10km - 50x50km|1 year|- Algae cyanobacteria <br>- Other microorganisms|
-|40|||||||||||
-|41|||||||||||
-|42|||||||||||
-|43|||||||||||
-|44|||||||||||
-|45|||||||||||
-|46|||||||||||
-|47|||||||||||
-|48|||||||||||
-|49|||||||||||
-|50|||||||||||
-|51|||||||||||
-|52|||||||||||
-|53|||||||||||
-|54|||||||||||
-|55|||||||||||
-|56|||||||||||
-|57|||||||||||
-|58|||||||||||
-|59|||||||||||
-|60|||||||||||
-|61|||||||||||
-|62|||||||||||
-|63|||||||||||
-|64|||||||||||
-|65|||||||||||
-|66|||||||||||
-|67|||||||||||
-|68|||||||||||
-|69|||||||||||
-|70|||||||||||
-
+|42a|Terrestrial|Genetic composition|Genetic diversity of selected terrestrial taxa|Expert workshop|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.|
+|44|Terrestrial|Species populations|Species distributions of terrestrial birds|User & Policy Needs Assessment|1x1km - 10x10km|3 or 6 years|All terrestrial birds of the EU (taxonomy based on the HBW and BirdLife Taxonomic Checklist, with focus on those bird species that are officially recognized in the List of birds of the European Union.|
+|45a|Terrestrial|Species populations|Species abundances of terrestrial birds|User & Policy Needs Assessment|1x1km - 10x10km|1 year|- Taxonomy based on the HBW and BirdLife Taxonomic Checklist <br>- Rare bird species as included in the Annex 1 of the Birds Directive (i.e. species with small populations or restricted local distribution)<br>- Priority bird species as included in Annex 1 of the Birds Directive (i.e. in danger of extinction, vulnerable to specific changes in their habitat or requiring particular attention for reasons of the specific nature of the habitat)<br>- Common bird species as included in the Pan-European Common Bird Monitoring Scheme (PECBMS)|
+|45b|Terrestrial|Species populations|Species abundances of terrestrial migratory birds|User & Policy Needs Assessment|1x1km - 10x10km|Real-time|- Taxonomy based on the HBW and BirdLife Taxonomic Checklist<br>- Migratory bird species defined as full migrants in the European Red List|
+|46|Terrestrial|Species populations|Species abundances of selected terrestrial mammals|User & Policy Needs Assessment|1x1km - 10x10km|1 year|Terrestrial Carnivora, Artiodactyla and Chiroptera species included in the European Red List.|
+|47|Terrestrial|Species populations|Species distributions of all terrestrial mammals|User & Policy Needs Assessment|10x10km - 50x50km|3 or 6 years|European terrestrial mammal species included in the European Red List.|
+|48|Terrestrial|Species populations|Species distributions of terrestrial reptiles|User & Policy Needs Assessment|1x1km - 10x10km|3 or 6 years|European terrestrial reptile species included in the European Red List.|
+|49|Terrestrial|Species populations|Species abundances of butterflies|User & Policy Needs Assessment|10x10km - 50x50km|1 year|Current list of butterfly species underlying the European grassland butterfly indicator, with extension to butterfly species from other habitats.|
+|50|Terrestrial|Species populations|Species distributions of terrestrial priority invertebrates and key pollinators|Internal review process|10x10km - 50x50km|3 or 6 years|- Priority invertebrates as listed in the Annex II and Annex IV of the Habitats Directive<br>- Key pollinator species as specified by the EU Pollinator Monitoring Scheme (EUPoMS)|
+|51|Terrestrial|Species populations|Species distributions of terrestrial plants|User & Policy Needs Assessment|- Priority species: <br>1 × 1 km – 10 × 10 km <br>- All vascular plant species: <br>10 × 10 km – 50 × 50 km|- Priority species: 1 year<br>- All vascular plant species: 3 or 6 years|- All European terrestrial vascular plants species included in the European Red List<br>- Priority terrestrial vascular plants as listed in Annex II and Annex IV of the Habitats Directive||||
+|52|Terrestrial|Species populations|Species distributions of main trees|Expert workshop|10x10km - 50x50km|3 or 6 years|Tree species included in the EU-Trees4F dataset (67 species)|
+|53|Terrestrial|Species populations|Species distributions of lichens (as indicators of pollution)|Expert workshop|10x10km - 50x50km|3 or 6 years|Ecological quality indicator lichens as defined in POPLAIR and other sources|
+|54|Terrestrial|Species populations|Species distributions of invasive alien terrestrial taxa of European concern|User & Policy Needs Assessment|1x1km - 10x10km|3 or 6 years|Species specified in the List of Invasive Alien Species of Union Concern (66 species)|
+|55a|Terrestrial|Species populations|Species abundances of selected terrestrial disease vectors|User & Policy Needs Assessment|10x10km - 50x50km|Real-time|The taxonomic scope for disease vectors is defined in ECDPC|
+|55b|Terrestrial|Species populations|Species abundances of selected terrestrial crop pests|User & Policy Needs Assessment|100x100m - 1x1km|Strongly species-dependent|The taxonomic scope for crop pests is defined in EU list of priority pests|
+|56|Terrestrial|Species traits|Phenology of fructification of mushrooms and wild fruits|User & Policy Needs Assessment|1x1km - 10x10km|1 week|- Wild mushroom species of commercial and recreational significance<br>- Wild fruits of trees and shrubs|
+|57|Terrestrial|Species traits|Phenology of flowering and leaf senescence|User & Policy Needs Assessment|10x10km - 50x50km|1 week-1 month|Flowering plants and deciduous trees|
+|58a|Terrestrial|Species traits|Phenology of migration of terrestrial birds|Expert workshop|10x10km|1 week (traits derived from weekly distribution data)|Migratory bird species defined as full migrants in the European Red List|
+|58b|Terrestrial|Species traits|Phenology of the emergence of butterflies|Expert workshop|10x10km|1 week (traits derived from weekly distribution data)|Priority butterfly species listed in the Annex II and Annex IV of the Habitats Directive|
+|59/60|Terrestrial|Community composition|Community biomass of selected functional groups of terrestrial arthropods (e.g. predator, decomposer)|Expert workshop|- Ecosystem based<br>- National|1 year|The taxonomical scope should be defined with the help of experts (https://www.nature.com/articles/s41586-019-1684-3) & (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809)|
+|61|Terrestrial|Community composition|Community biomass of soil microbes|Internal review process|1x1km|3 years|Soil microbial species||||
+|62|Terrestrial|Community composition|Community abundance and taxonomic diversity of pollinator insects|User & Policy Needs Assessment|Small regions within countries based on nomenclature of territorial units for statistics (NUTS) from Eurostat (1166 regions at NUTS 3 level)| 1-5 years (rotation across years)|All pollinator insects as proposed in the species lists of butterflies, wild bees and hoverflies of the EU Pollinator Monitoring Scheme (EUPoMS)|
+|63|Terrestrial|Community composition|Aerial biomass of migrating birds, bats and insects|User & Policy Needs Assessment|1x1km - 10x10km|1 day|All migratory bird, bat and insect species (by size class)|
+|64|Terrestrial|Community composition|Functional composition of soil biota|User & Policy Needs Assessment|1x1m|1 year|Bacteria, fungi, protozoa, nematodes, collembola, mites, earthworms, larval and adult insects (e.g. Hymenoptera, Coleoptera and Diptera larvae), myriapods, spiders, molluscs and crustaceans|
+|65|Terrestrial|Ecosystem structure|Vertical structure of terrestrial vegetation|Expert workshop|1x1m-10x10m|5 years|European terrestrial land areas|
+|66|Terrestrial|Ecosystem structure|Ecosystem distribution of terrestrial EUNIS Habitats|User & Policy Needs Assessment|10x10km|1 year|EUNIS terrestrial habitats (e.g. level 3 or 4)|
+|67|Terrestrial|Ecosystem structure|Connectivity of terrestrial ecosystem habitat types|User & Policy Needs Assessment|10x10m|1 year|EUNIS habitats|
+|69|Terrestrial|Ecosystem function|Terrestrial primary productivity|User & Policy Needs Assessment|10x10m|10 days|European terrestrial land areas|
+|70|Terrestrial|Ecosystem function|Fire disturbance per habitat type|Internal review process|10x10m|10 days|European terrestrial land areas and EUNIS forest habitats (e.g. level 3 or 4)|
+|71|||||||||||
+|72|||||||||||
+|73|||||||||||
 
