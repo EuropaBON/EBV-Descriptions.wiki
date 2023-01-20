@@ -25,22 +25,22 @@ This will help in making them relevant and necessary for the EU parliament"
 |20|Freshwater|Ecosystem function|Freshwater primary productivity|Expert workshop|Lakes and large river catchments as delineated in ECRINS (European catchments and rivers network system)|1 year|EUNIS freshwater habitats (except small rivers)|
 |42c|Marine|Genetic composition|Genetic diversity of selected marine taxa|Internal review process|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, or other taxonomic groups which are categorized as threatened by the European Red List|
 |23|Marine|Species populations|Species distributions of marine fishes|User & Policy Needs Assessment|50x50km - 200x200km |3 or 6 years|Marine fish species indicated in the Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity|
-|24|||||||||||
-|25|||||||||||
-|26|||||||||||
-|27|||||||||||
-|28|||||||||||
-|29|||||||||||
-|30|||||||||||
-|31|||||||||||
-|32|||||||||||
-|33|||||||||||
-|34|||||||||||
-|35|||||||||||
-|36|||||||||||
-|37|||||||||||
-|38|||||||||||
-|39|||||||||||
+|24|Marine|Species populations|Species abundances of marine commercial fish species and long-distance migratory fishes|User & Policy Needs Assessment|50x50km - 200x200km|1 year|Commercial marine fish species listed in the Common Fisheries Policy|
+|25|Marine|Species populations|Species distributions of marine birds|User & Policy Needs Assessment|10x10km - 50x50km|3 or 6 years|Marine bird species indicated in the Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity|
+|26|Marine|Species populations|Species distributions of marine mammals|User & Policy Needs Assessment|10x10km - 50x50km|3 or 6 years|Marine mammal species indicated in the Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity|
+|27|Marine|Species populations|Distributions of marine turtle species nesting grounds|User & Policy Needs Assessment|10x10km - 50x50km|3 or 6 years|Turtle species indicated in the Habitats Directive and the Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity: Caretta caretta (Loggerhead turtle), Chelonia mydas (Green turtle), Dermochelys coriacea (Leatherback turtle), Eretmochelys imbricata (Hawksbill turtle), Lepidochelys kempii (Kemp’s Ridley turtle)|
+|28|Marine|Species populations|Species distributions of benthic marine invertebrates|Internal review process|10x10km - 50x50km|Seasonal-1 year|Benthic invertebrate species indicated in the Review and analysis of EU Member States’ 2018 reports – Descriptor 6: Sea-floor integrity and Descriptor 1: Benthic habitats|
+|29|Marine|Species populations|Species distributions of invasive alien marine taxa of European concern|User & Policy Needs Assessment|1x1km - 10x10km|3 or 6 years|Coastal marine taxa of invasive concern within 1-5 km from the shore|
+|30|Marine|Species traits|Phenology of migration of marine birds and mammals|Expert workshop|10x10km - 50x50km|1 year|- Marine migratory birds (taxonomy based on the HBW and BirdLife Taxonomic Checklist), with focus on those bird species that are officially recognized in the List of birds of the European Union, and defined as full migrants in the European Red List <br>- Migratory mammal species defined as full migrants in the European Red List|
+|31|Marine|Community composition|Functional composition of marine phyto/zooplankton (based on traits)|User & Policy Needs Assessment|10x10km - 50x50km|Seasonal-1 year|Phytoplankton and zooplankton in EU's marine waters defined in the Marine Strategy Framework Directive - Review and analysis of EU Member States’ 2018 reports - Descriptor 1: Pelagic habitats|
+|32|Marine|Ecosystem structure|Ecosystem distribution of hard corals habitats|Internal review process|10x10m - 300x300m|3 or 6 years|Live hard coral covers defined by EMODnet Seabed Habitats|
+|33|Marine|Ecosystem structure|Ecosystem distribution of marine macroalgae canopy cover|Internal review process|10x10m - 300x300m|3 or 6 years|Macroalgae canopy covers defined by EMODnet Seabed Habitats|
+|34|Marine|Ecosystem structure|Ecosystem distribution of marine seagrass habitats|Internal review process|10x10m - 300x300m|3 or 6 years|Seagrass covers defined by EMODnet Seabed Habitats|
+|35|Marine|Ecosystem structure|Ecosystem distribution of oyster reef habitats|Internal review process|10x10m - 300x300m|3 or 6 years|Oyster reefs in the EU's marine waters|
+|36|Marine|Ecosystem function|Degree of seabed disturbance|Expert workshop|1x1km - 10x10km|3 or 6 years|Seabed zones defined at the Marine Strategy Framework Directive – Review and analysis of EU Member States’ 2018 reports – Descriptor 6: Sea-floor integrity and Descriptor 1: Benthic habitats|
+|37|Marine|Ecosystem function|Harmful marine algal blooms|User & Policy Needs Assessment|300x300m|Real-time, weekly-monthly during the growing season|EUNIS marine and coastal habitats|
+|38|Marine|Ecosystem function|Phenology of marine spring phytoplankton bloom|Expert workshop|10x10km - 50x50km|1 year|All marine phytoplankton|
+|39|Marine|Ecosystem function|Marine primary productivity|Internal review process|10x10km - 50x50km|1 year|- Algae cyanobacteria <br>- Other microorganisms|
 |40|||||||||||
 |41|||||||||||
 |42|||||||||||
