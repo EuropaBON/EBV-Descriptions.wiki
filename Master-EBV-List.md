@@ -12,22 +12,19 @@ This will help in making them relevant and necessary for the EU parliament"
 |6|Freshwater|Species populations|Species distributions of freshwater macrophytes|Internal review process|Lakes as delineated in ECRINS (European catchments and rivers network system)|3-6 years|European macrophytes|
 |7|Freshwater|Species populations|Species distributions of invasive alien freshwater taxa of European concern|User & Policy Needs Assessment|Lakes and river catchments as delineated in ECRINS (European catchments and rivers network system)|3-6 years|Freshwater species specified in the Consolidated List of Invasive Alien Species of Union Concern|
 |58c|Freshwater|Species traits|Phenology of migration of wetland birds|Expert workshop|10x10km|1 week (traits derived from weekly distribution data)|Migratory bird species defined as full migrants in the European Red List|
-|8|||||||||||
 |9|Freshwater|Community composition|Ecological Quality Ratio (EQR) of phytoplankton in lakes|User & Policy Needs Assessment|Lakes as delineated in ECRINS (European catchments and rivers network system)|1 year, weekly-monthly during growing season|Phytoplankton indicator taxa and reference taxa as described in the Water Framework Directive Intercalibration Technical Reports (Part 2, Lakes)|
 |10|Freshwater|Community composition|Ecological Quality Ratio (EQR) of freshwater macrophytes|User & Policy Needs Assessment|Lakes as delineated in ECRINS (European catchments and rivers network system)|6 years|All macrophytes species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports (Part 2, Lakes)|
-|11|||||||||||
-|12|||||||||||
-|13|||||||||||
-|14|||||||||||
-|15|||||||||||
-|16|||||||||||
-|17|||||||||||
-|18|||||||||||
-|19|||||||||||
-|20|||||||||||
-|21|||||||||||
-|22|||||||||||
-|23|||||||||||
+|11|Freshwater|Community composition|Ecological Quality Ratio (EQR) of freshwater phytobenthos|User & Policy Needs Assessment|River catchments as delineated in ECRINS (European catchments and rivers network system)|1-3 years|Phytobenthic species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports (Part 1, Rivers)|
+|12|Freshwater|Community composition|Ecological Quality Ratio (EQR) of benthic freshwater invertebrates|User & Policy Needs Assessment|River catchments as delineated in ECRINS (European catchments and rivers network system)|2-3 years|Benthic invertebrate species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports (Part 1, Rivers)|
+|13|Freshwater|Community composition|Ecological Quality Ratio (EQR) of freshwater fish|User & Policy Needs Assessment|Lakes and river catchments as delineated in ECRINS (European catchments and rivers network system)|3-6 years|Freshwater fish species with indicator values defined in the Water Framework Directive Intercalibration Technical Reports (Part 1, Rivers; Part 2, Lakes)|
+|14|Freshwater|Community composition|Ecological Quality Ratio (EQR) of freshwater zooplankton|Internal review process|Lakes as delineated in ECRINS (European catchments and rivers network system)|1-3 years|Lake zooplankton species with indicator values|
+|15|Freshwater|Ecosystem structure|River Connectivity/Free river flow|Internal review process|0.1×0.1km - 1×1km or per river segment|6 years|Broad types of rivers or level 3 EUNIS river habitats|
+|16|Freshwater|Ecosystem structure|Ecosystem distribution of freshwater EUNIS Habitats|User & Policy Needs Assessment|100×100m - 1 km×1km|1 year|Freshwater EUNIS Habitats (level 3)|
+|17|Freshwater|Ecosystem structure|Structural complexity of riparian habitats|Expert workshop|10×10m (if derived from airborne laser scanning data)100×100m (modeled from in-situ data)|6 years|Riparian habitats (or distance defined from river)|
+|19|Freshwater|Ecosystem function|Harmful freshwater algal blooms|User & Policy Needs Assessment|Lakes as delineated in ECRINS (European catchments and rivers network system)|Real-time, weekly-monthly during the growing season|ECRINS lakes|
+|20|Freshwater|Ecosystem function|Freshwater primary productivity|Expert workshop|Lakes and large river catchments as delineated in ECRINS (European catchments and rivers network system)|1 year|EUNIS freshwater habitats (except small rivers)|
+|42c|Marine|Genetic composition|Genetic diversity of selected marine taxa|Internal review process|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, or other taxonomic groups which are categorized as threatened by the European Red List|
+|23|Marine|Species populations|Species distributions of marine fishes|User & Policy Needs Assessment|50x50km - 200x200km |3 or 6 years|Marine fish species indicated in the Review and analysis of Member States’ 2018 reports Descriptor 1: Species biological diversity|
 |24|||||||||||
 |25|||||||||||
 |26|||||||||||
