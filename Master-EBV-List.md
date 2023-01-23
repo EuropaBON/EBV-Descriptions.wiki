@@ -1,8 +1,8 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
 
-<div style="width:290px">
-|<sub>ID</sub>|<sub>Realm</sub>|<sub>EBV class</sub>|<sub>EBV name</sub>|<sub>Step in identification process</sub>|<sub>Spatial resolution unit</sub>|<sub>Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|
+
+|<sub>ID</sub>|<sub>Realm</sub>|<sub>EBV class</sub>|<sub>EBV name</sub>|<sub>Step in identification process</sub>|<div style="width:290px"><sub>Spatial resolution unit</sub></div> |<sub>Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|
 |---|---|---|---|---|---|---|---|
 |<sub>43b</sub>|<sub>Freshwater</sub>|<sub>Genetic composition</sub>|<sub>Genetic diversity of selected freshwater taxa</sub>|<sub>Internal review process</sub>|<sub>Sample sites (populations) across the geographic range of selected taxa</sub>|<sub>10 years</sub>|<sub>Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.</sub>|
 |<sub>1</sub>|<sub>Freshwater</sub>|<sub>Species populations</sub>|<sub>Species abundances of wetland birds</sub>|<sub>Expert workshop</sub>|<sub>Wetlands as defined by The Critical Site Network (CSN) Tool which is an online resource for the conservation of 312 species of waterbirds and the important sites upon which they depend in Africa and Western Eurasia (http://criticalsites.wetlands.org/en/sites).</sub>|<sub>1 year</sub>|<sub>Wetland birds (taxonomy based on the HBW and BirdLife Taxonomic Checklist, with focus on those bird species that are officially recognized in the List of birds of the European Union, and wetland affiliation defined as the linkages of species and habitat types to MAES [wetland] ecosystems)
@@ -74,6 +74,6 @@ This will help in making them relevant and necessary for the EU parliament"
 |<sub>71</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Ecosystem disturbance as measured by HANPP</sub>|<sub>Internal review process</sub>|<sub>10x10m</sub>|<sub>10 days</sub>|<sub>European terrestrial land areas</sub>|
 |<sub>72</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Terrestrial ecosystem phenology</sub>|<sub>User & Policy Needs Assessment</sub>|<sub>10x10m</sub>|<sub>1 year</sub>|<sub>European terrestrial land areas</sub>|
 |<sub>73</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Standing and lying deadwood</sub>|<sub>KCBD ad hoc monitoring group meeting</sub>|<sub>100x100m</sub>|<sub>3 years</sub>|<sub> EUNIS forest habitats (e.g. level 3 or 4)</sub>|
-</div>
+
 
 Go back to [home page](./Home)
