@@ -1,8 +1,3 @@
-<style>
-    table {
-        width: 100%;
-    }
-</style>
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
 
