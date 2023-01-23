@@ -1,6 +1,7 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
 
+<table>
 |ID|Realm|EBV class|EBV name|Step in identification process|Spatial resolution unit|Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 |---|---|---|---|---|---|---|---|
 |43b|Freshwater|Genetic composition|Genetic diversity of selected freshwater taxa|Internal review process|Sample sites (populations) across the geographic range of selected taxa|10 years|Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.|
@@ -73,5 +74,6 @@ This will help in making them relevant and necessary for the EU parliament"
 |71|Terrestrial|Ecosystem function|Ecosystem disturbance as measured by HANPP|Internal review process|10x10m|10 days|European terrestrial land areas|
 |72|Terrestrial|Ecosystem function|Terrestrial ecosystem phenology|User & Policy Needs Assessment|10x10m|1 year|European terrestrial land areas|
 |73|Terrestrial|Ecosystem function|Standing and lying deadwood|KCBD ad hoc monitoring group meeting|100x100m|3 years| EUNIS forest habitats (e.g. level 3 or 4)|
+</table>
 
 Go back to [home page](./Home)
