@@ -10,7 +10,7 @@
 |Metric|<ul><li>Estimated count of individuals in winter</li><li>Modeled relative abundance in winter</li></ul> |
 |Spatial resolution unit|Wetlands as defined by [The Critical Site Network Tool CSN](http://criticalsites.wetlands.org/en/sites) which is an online resource for the conservation of 312 species of waterbirds and the important sites upon which they depend in Africa and Western Eurasia.|
 |Temporal resolution unit|1 year |
-|Taxonomic/ ecosystem focus group|Wetland birds (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm), and wetland affiliation defined as the [linkages of species and habitat types to MAES [wetland] ecosystems](https://www.eea.europa.eu/data-and-maps/data/linkages-of-species-and-habitat))|
+|Taxonomic/ ecosystem focus group|Wetland birds (taxonomy based on the [Handbook of the Birds of the World and the BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm), and wetland affiliation defined as the [linkages of species and habitat types to MAES [wetland] ecosystems](https://www.eea.europa.eu/data-and-maps/data/linkages-of-species-and-habitat))|
 |Which EESVs can be deduced from this EBV?|Recreation-related services, Biomass provisioning services|
 
 ## comments:
