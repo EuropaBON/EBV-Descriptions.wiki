@@ -11,7 +11,7 @@
 |Metric|<ul><li>Binary presence/absence during breeding season</li><li>Probability of occurrence during breeding season</li></ul>|
 |Spatial resolution unit|1 × 1 km – 10 × 10 km|
 |Temporal resolution unit|3 or 6 years|
-|Taxonomic/ ecosystem focus group|All terrestrial birds of the EU (taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm).|
+|Taxonomic/ ecosystem focus group|All terrestrial birds of the EU (taxonomy based on the [Handbook of the Birds of the World and the BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy), with focus on those bird species that are officially recognized in the [List of birds of the European Union](https://ec.europa.eu/environment/nature/conservation/wildbirds/eu_species/index_en.htm).|
 |Which EESVs can be deduced from this EBV?|Biological control services, Pollination services|
  
 ## comments:
