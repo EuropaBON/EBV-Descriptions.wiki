@@ -1,6 +1,6 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"
-[Jump to bottom](#EOP)
+[Jump to bottom](./EOP)
 |<sub>ID</sub>|<sub>Realm</sub>|<sub>EBV class</sub>|<sub>EBV name</sub>|<sub>Step in identification process</sub>|<span style="display: inline-block; width:190px"><sub>Spatial resolution unit</sub></span>|<sub>Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|
 |---|---|---|---|---|---|---|---|
 |<sub>43b</sub>|<sub>Freshwater</sub>|<sub>[Genetic composition](https://github.com/EuropaBON/EBV-Descriptions/wiki/Freshwater-Genetic-Composition)</sub>|<sub>Genetic diversity of selected freshwater taxa</sub>|<sub>Internal review process</sub>|<sub>Sample sites (populations) across the geographic range of selected taxa</sub>|<sub>10 years</sub>|<sub>Selected species of birds, mammals, reptiles, amphibians or other taxonomic groups which are categorized as threatened by the European Red List.</sub>|
