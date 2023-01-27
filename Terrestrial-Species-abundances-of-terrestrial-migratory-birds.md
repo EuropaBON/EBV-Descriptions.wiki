@@ -11,7 +11,7 @@
 |Metric|<ul><li>Estimated count of individuals</li><li>Modeled relative abundance</li></ul>|
 |Spatial resolution unit|1 x 1 km - 10 x 10 km|
 |Temporal resolution unit|Real-time|
-|Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [HBW and BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Migratory bird species defined as full migrants in the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html)</li></ul>|
+|Taxonomic/ ecosystem focus group|<ul><li>Taxonomy based on the [Handbook of the Birds of the World and the BirdLife Taxonomic Checklist](http://datazone.birdlife.org/species/taxonomy)</li><li>Migratory bird species defined as full migrants in the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.html)</li></ul>|
 |Which EESVs can be deduced from this EBV?|Biological control services, Pollination services, Recreation-related services|
  
 ## comments:
