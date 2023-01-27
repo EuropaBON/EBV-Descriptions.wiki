@@ -75,5 +75,4 @@ This will help in making them relevant and necessary for the EU parliament"
 |<sub>72</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Terrestrial ecosystem phenology</sub>|<sub>User & Policy Needs Assessment</sub>|<sub>10x10m</sub>|<sub>1 year</sub>|<sub>European terrestrial land areas</sub>|
 |<sub>73</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Standing and lying deadwood</sub>|<sub>KCBD ad hoc monitoring group meeting</sub>|<sub>100x100m</sub>|<sub>3 years</sub>|<sub> EUNIS forest habitats (e.g. level 3 or 4)</sub>|
 
-
 Go back to [home page](./Home)
