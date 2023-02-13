@@ -1,7 +1,7 @@
+<a name="test"></a>
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"<br>
 Jump to [the bottom](#pookie)
-<a name="test"></a>
 
 |<sub>ID</sub>|<sub>Realm</sub>|<sub>EBV class</sub>|<sub>EBV name</sub>|<sub>Step in identification process</sub>|<span style="display: inline-block; width:190px"><sub>Spatial resolution unit</sub></span>|<sub>Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|
 |---|---|---|---|---|---|---|---|
