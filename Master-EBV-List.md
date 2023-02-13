@@ -1,6 +1,7 @@
 Note in the old table: "Also include column with specific policy goals of the different Directives?
 This will help in making them relevant and necessary for the EU parliament"<br>
 Jump to [the bottom](#pookie)
+<a name="test"></a>
 
 |<sub>ID</sub>|<sub>Realm</sub>|<sub>EBV class</sub>|<sub>EBV name</sub>|<sub>Step in identification process</sub>|<span style="display: inline-block; width:190px"><sub>Spatial resolution unit</sub></span>|<sub>Temporal resolution &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Taxonomic/ecosystem&nbsp;focus&nbsp;group&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub>|
 |---|---|---|---|---|---|---|---|
@@ -76,5 +77,5 @@ Jump to [the bottom](#pookie)
 |<sub>73</sub>|<sub>Terrestrial</sub>|<sub>Ecosystem function</sub>|<sub>Standing and lying deadwood</sub>|<sub>KCBD ad hoc monitoring group meeting</sub>|<sub>100x100m</sub>|<sub>3 years</sub>|<sub> EUNIS forest habitats (e.g. level 3 or 4)</sub>|
 
 <a name="pookie"></a>
-Jump to [beginning](./Master-EBV-List) <br>
+Jump to [beginning](#test)
 Go back to [home page](./Home)
