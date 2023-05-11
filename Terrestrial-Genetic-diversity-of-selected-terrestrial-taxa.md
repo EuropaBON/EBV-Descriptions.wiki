@@ -11,7 +11,7 @@
 |Metric|<ul><li>Allelic richness</li><li>Nucleotide diversity (π)</li><li>He = expected heterozygosity under Hardy–Weinberg assumptions</li><li>HO = observed heterozygosity (probability of randomly drawing two different alleles from the population)</li></ul>|
 |Spatial resolution unit|Sample sites (populations) across the geographic range of selected taxa|
 |Temporal resolution unit|10 years|
-|Taxonomic/ ecosystem focus group|Selected species of birds, mammals, reptiles, amphibians, or other taxonomic groups like forest trees which are categorized as threatened by the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
+|Taxonomic/ ecosystem focus group|Selected species of birds, mammals, reptiles, amphibians, or other taxonomic groups, like forest trees, which are categorized as threatened by the[ European Red List](https://ec.europa.eu/environment/nature/conservation/species/redlist/index_en.htm).|
 |Which EESVs can be deduced from this EBV?|Biomass provisioning services|
 
 Go back to [Terrestrial Genetic Composition](./Terrestrial-Genetic-Composition)
