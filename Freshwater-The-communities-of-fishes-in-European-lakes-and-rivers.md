@@ -1,11 +1,11 @@
-#  Ecological Quality Ratio (EQR) of freshwater fish
+#  The communities of fishes in European lakes and rivers
 
 |Key|Value|
 |---|---|
 |ID|13|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name| Ecological Quality Ratio (EQR) of freshwater fish|
+|EBV name| The communities of fishes in European lakes and rivers|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The ecological status of fish in European freshwater systems (lakes and rivers), measured as Ecological Quality Ratio (EQR).|
 |Metric|The Ecological Quality Ratio (EQR) of fish in European lakes and rivers, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of fish community composition and abundance and its deviation from a reference condition.|
