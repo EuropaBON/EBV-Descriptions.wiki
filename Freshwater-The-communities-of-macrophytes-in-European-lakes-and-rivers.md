@@ -1,11 +1,11 @@
-#  Ecological Quality Ratio (EQR) of freshwater macrophytes
+#  The communities of macrophytes in European lakes and rivers
 
 |Key|Value|
 |---|---|
 |ID|10|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name| Ecological Quality Ratio (EQR) of freshwater macrophytes|
+|EBV name| The communities of macrophytes in European lakes and rivers|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|Community composition of macrophytes (Ecological Quality Ratio) based on presence-absence data|
 |Metric|The Ecological Quality Ratio (EQR) of macrophytes in European lakes, expressed as a numerical value between zero (bad) and one (very good), quantifying the ecological status of macrophyte community composition and its deviation from a reference condition.|
