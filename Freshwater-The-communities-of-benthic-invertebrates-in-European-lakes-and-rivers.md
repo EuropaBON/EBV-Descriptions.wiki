@@ -8,7 +8,7 @@
 |EBV name|The communities of benthic invertebrates in European lakes and rivers|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|The ecological status of benthic invertebrates in European rivers, measured as Ecological Quality Ratio (EQR).|
-|Metric|(Relative) abundance of benthic invertebrates as sampled for the WFD or, if that is not available, the Ecological Quality Ratio (EQR) of phytoplankton in European lakes, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of phytoplankton community composition and its deviation from a reference condition. The metric describes the deviation from natural benthic invertebrate communities. |
+|Metric|(Relative) abundance of benthic invertebrates as sampled for the WFD or, if that is not available, the Ecological Quality Ratio (EQR) of benthic invertebrates in European lakes, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of benthic invertebrate community composition and its deviation from a reference condition. The metric describes the deviation from natural benthic invertebrate communities.|
 |Spatial resolution unit|River catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|2–3 years|
 |Taxonomic/ ecosystem focus group|Benthic invertebrate species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 1, Rivers](https://op.europa.eu/en/publication-detail/-/publication/7be88d33-c8d2-4c6b-a9f2-0a274d6d782b/language-en/format-PDF/source-search))|
