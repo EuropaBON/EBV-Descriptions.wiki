@@ -16,4 +16,6 @@
 Jessi Junker:
 1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
+2) I incorporated Roy van Grunsven's comments on EBV name, metric, as well as spatial, temporal and taxonomic scope (May 2023)
+
 Go back to [Freshwater Species Populations](./Freshwater-Species-Populations)
