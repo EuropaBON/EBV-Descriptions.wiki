@@ -8,7 +8,7 @@
 
 * [Species distributions of freshwater mammals](./freshwater-Species-distributions-of-freshwater-mammals)
 
-* [Occurrence probability of invertebrate species in a representative subset of freshwater habitats](./freshwater-Occurrence-probability-of-invertebrate-species-in-a-representative-subset-of-freshwater-habitats)
+* [Occurrence probability of invertebrate species in freshwater habitats](./freshwater-Occurrence-probability-of-invertebrate-species-in-freshwater-habitats)
 
 * [Species distributions of freshwater macrophytes](./freshwater-Species-distributions-of-freshwater-macrophytes)
 
