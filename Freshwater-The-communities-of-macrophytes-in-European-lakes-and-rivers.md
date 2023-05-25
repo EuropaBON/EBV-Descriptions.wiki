@@ -8,7 +8,7 @@
 |EBV name| The communities of macrophytes in European lakes and rivers|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|Community composition of macrophytes (Ecological Quality Ratio) based on presence-absence data|
-|Metric|T(Relative) abundance of macrophytes as sampled for the WFD or, if that is not available, the Ecological Quality Ratio (EQR) of phytoplankton in European lakes, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of phytoplankton community composition and its deviation from a reference condition. The metric describes the deviation from natural phytoplankton communities.|
+|Metric|(Relative) abundance of macrophytes as sampled for the WFD or, if that is not available, the Ecological Quality Ratio (EQR) of phytoplankton in European lakes, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of phytoplankton community composition and its deviation from a reference condition. The metric describes the deviation from natural macrophytes communities.|
 |Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|6 years|
 |Taxonomic/ ecosystem focus group|All macrophytes species with indicator values as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 2, Lakes](https://op.europa.eu/en/publication-detail/-/publication/7c03183f-a1b8-4608-9d6d-7bde9fa12e02/language-en))|
