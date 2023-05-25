@@ -1,6 +1,6 @@
 # Overview of the EBV Names for freshwater - community composition
 
-* [Ecological Quality Ratio (EQR) of phytoplankton in lakes](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-phytoplankton-in-lakes)
+* [The communities of phytoplankton in European lakes and rivers](./The-communities-of-phytoplankton-in-European-lakes-and-rivers)
 
 * [Ecological Quality Ratio (EQR) of freshwater macrophytes](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-freshwater-macrophytes)
 
