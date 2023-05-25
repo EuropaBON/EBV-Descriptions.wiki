@@ -1,11 +1,11 @@
-# Ecological Quality Ratio (EQR) of phytoplankton in lakes
+# The communities of phytoplankton in European lakes and rivers
 
 |Key|Value|
 |---|---|
 |ID|9|
 |Realm|Freshwater|
 |EBV class|Community composition|
-|EBV name|Ecological Quality Ratio (EQR) of phytoplankton in lakes|
+|EBV name|The communities of phytoplankton in European lakes and rivers|
 |Step in identification process|User & Policy Needs Assessment|
 |Definition|Community composition and total biomass of phytoplankton in lakes (Ecological Quality Ratio) based on total abundance (biovolume), taxonomic composition index across all species based on biovolume per indicator species, and bloom intensity, e.g. maximum biomass of cyanobacteria or percentage of cyanobacteria of the total biomass for all taxa|
 |Metric|The Ecological Quality Ratio (EQR) of phytoplankton in European lakes, expressed as a numerical value between zero (low) and one (high), quantifying the ecological status of phytoplankton community composition and its deviation from a reference condition. The metric describes the deviation from natural phytoplankton communities.|
