@@ -2,7 +2,7 @@
 
 * [The communities of phytoplankton in European lakes and rivers](./Freshwater-The-communities-of-phytoplankton-in-European-lakes-and-rivers)
 
-* [EThe communities of macrophytes in European lakes and rivers](./Freshwater-The-communities-of-macrophytes-in-European-lakes-and-rivers)
+* [The communities of macrophytes in European lakes and rivers](./Freshwater-The-communities-of-macrophytes-in-European-lakes-and-rivers)
 
 * [Ecological Quality Ratio (EQR) of freshwater phytobenthos](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-freshwater-phytobenthos)
 
