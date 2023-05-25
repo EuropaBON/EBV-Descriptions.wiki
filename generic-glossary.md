@@ -55,9 +55,11 @@
 |Minimum Time Unit Resolution|Accuracy at which the time is registered (e.g. second, hour, day, month year).||
 |Raw data|Data collected in the field at the minimum sampling and time unit resolutions.||
 |Raw data access|The degree of compliance of the raw data with FAIR principles (Findability, Accessibility, Interoperability, and Reuse, https://www.go-fair.org/fair-principles/).||
+|DNA-based monitoring|Use of diagnostic molecular markers for traditional population monitoring through the identification of individuals, populations, and species ([Schwartz et al. 2007](https://www.sciencedirect.com/science/article/pii/S0169534706002722)).||
+|Genetic monitoring|Use of genetic markers to monitor population genetic parameters ([Schwartz et al. 2007](https://www.sciencedirect.com/science/article/pii/S0169534706002722)).||
 |**Other terms**|||
 |Policy targets|European Union action for environmental conservation and protection (e.g. Habitats Directive), and the restoration of habitats and ecosystems (e.g. Nature Restauration Law). This also includes economic policy with implications for biodiversity and ecosystems conservation (e.g. Common Agriculture Policy, CAP).||
-|Monitoring scheme|Systematic/standardised monitoring scheme where a field protocol is followed, and able to provides quantitative data on biodiversity for a given study area. Sampling undermonitoring schemes can be carried outonce or repeatedly over a given time frame. The former generates once-off estimates whereas the latter generates a time-series of estimates.||
+|Monitoring scheme|Systematic/standardised monitoring scheme where a field protocol is followed, and able to provides quantitative data on biodiversity for a given study area. Sampling under monitoring schemes can be carried out once or repeatedly over a given time frame. The former generates once-off estimates whereas the latter generates a time-series of estimates.||
 |Systematic/ standardised monitoring|Existence of a scheme where a specific field protocol is followed.||
 |European Integration Monitoring Initiatives (captured in the EuropaBON web-based database)|Initiative that integrates biodiversity data from systematic monitoring programs and that are able to generate an EBV /EESV/ Indicator at the European spatial scale. In most cases, these initiatives are associated with monitoring networks coordinated at the supranational level. Occasionally, initiatives also integrate data from non-systematic surveys.||
 Go back to [home page](./Home)
