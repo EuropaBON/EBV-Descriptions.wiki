@@ -1,10 +1,10 @@
-# Occurrence probability of invertebrate species in a representative subset of freshwater habitats
+# Occurrence probability of invertebrate species in freshwater habitats
 |Key|Value|
 |---|---|
 |ID|5|
 |Realm|Freshwater|
 |EBV class|Species populations|
-|EBV name| Occurrence probability of invertebrate species in a representative subset of freshwater habitats.|
+|EBV name| Occurrence probability of invertebrate species in freshwater habitats|
 |Step in identification process|Internal review process|
 |Definition|The presence/absence or probability of occurrence of invertebrate species in a representative subset of freshwater habitats over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Abundance or probability of occurrence</li></ul>|
