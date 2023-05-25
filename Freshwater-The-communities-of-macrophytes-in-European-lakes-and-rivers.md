@@ -17,4 +17,6 @@
 Jessi Junker:
 1) EESVs correspond to the EU-endorsed SEEA EA reference list, which I tried to align with the EESV propositions by experts at the EBV expert workshop in April 2022 and the EESVs on the preliminary EBV/EESV list developed during User & Policy Needs Assessment.
 
+2) I made changes according to Roy van Grunsven's suggestions in the EBV name, metric, and taxonomic/ ecosystem focus group (May 2023).
+
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
