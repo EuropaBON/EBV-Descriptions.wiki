@@ -6,7 +6,7 @@
 |EBV class|Species populations|
 |EBV name|Species distributions of freshwater macrophytes|
 |Step in identification process|Internal review process|
-|Definition|The presence/absence or probability of occurrence of European freshwater macrophyte species within lakes over time.|
+|Definition|The presence/absence or probability of occurrence of European macrophyte species in a representative subset of freshwater habitats over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|Lakes as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3 – 6 years|
