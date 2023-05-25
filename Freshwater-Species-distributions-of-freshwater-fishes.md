@@ -7,7 +7,7 @@
 |EBV class|Species populations|
 |EBV name|Species distributions of freshwater fishes|
 |Step in identification process|User & Policy Needs Assessment|
-|Definition|The presence/absence or probability of occurrence of each European freshwater fish species within lakes and river catchments over time.|
+|Definition|The presence/absence or probability of occurrence of each European freshwater fish species over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|1 x 1 – 10 x 10 km|
 |Temporal resolution unit|3 – 6 years|
