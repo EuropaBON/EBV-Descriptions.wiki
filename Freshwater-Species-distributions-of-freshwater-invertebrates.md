@@ -6,7 +6,7 @@
 |EBV class|Species populations|
 |EBV name| Species distributions of freshwater invertebrates|
 |Step in identification process|Internal review process|
-|Definition|The presence/absence or probability of occurrence of invertebrate species within lakes and river catchments over time.|
+|Definition|The presence/absence or probability of occurrence of invertebrate species in a representative subset of freshwater habitats over time.|
 |Metric|<ul><li>Binary presence/absence</li><li>Probability of occurrence</li></ul>|
 |Spatial resolution unit|Lakes and river catchments as delineated in [ECRINS (European catchments and rivers network system)](https://www.eea.europa.eu/data-and-maps/data/european-catchments-and-rivers-network)|
 |Temporal resolution unit|3 – 6 years|
