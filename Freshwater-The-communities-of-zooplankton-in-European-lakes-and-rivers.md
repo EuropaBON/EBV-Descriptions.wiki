@@ -14,5 +14,8 @@
 |Taxonomic/ ecosystem focus group|Lake zooplankton species with indicator value, as well as taxa without indicator value (at the level to which they are identified) as defined in the Water Framework Directive Intercalibration Technical Reports ([Part 1, Rivers](https://op.europa.eu/en/publication-detail/-/publication/7be88d33-c8d2-4c6b-a9f2-0a274d6d782b/language-en/format-PDF/source-search); [Part 2, Lakes](https://op.europa.eu/en/publication-detail/-/publication/7c03183f-a1b8-4608-9d6d-7bde9fa12e02/language-en)).
 |Which EESVs can be deduced from this EBV?|Biomass provisioning services|
 
+Jessi's comments: 
+1) I made changes according to Roy van Grunsven's suggestions in the EBV name, metric, and taxonomic/ ecosystem focus group (May 2023).
+
 
 Go back to [Freshwater Community composition](./Freshwater-Community-composition)
