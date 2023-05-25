@@ -10,7 +10,7 @@
 
 * [The communities of fishes in European lakes and rivers](./Freshwater-The-communities-of-fishes-in-European-lakes-and-rivers)
 
-* [Ecological Quality Ratio (EQR) of freshwater zooplankton](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-zooplankton)
+* [The communities of zooplankton in European lakes and rivers](./Freshwater-The-communities-of-zooplankton-in-European-lakes-and-rivers)
 
 
 Go back to [home page](./Home)
