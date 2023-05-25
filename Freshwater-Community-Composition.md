@@ -6,7 +6,7 @@
 
 * [The communities of phytobenthos in European lakes and rivers](./Freshwater-The-communities-of-phytobenthos-in-European-lakes-and-rivers)
 
-* [Ecological Quality Ratio (EQR) of benthic freshwater invertebrates](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-benthic-freshwater-invertebrates)
+* [The communities of benthic invertebrates in European lakes and rivers](./Freshwater-The-communities-of-benthic-invertebrates-in-European-lakes-and-rivers)
 
 * [Ecological Quality Ratio (EQR) of freshwater fish](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-freshwater-fish)
 
