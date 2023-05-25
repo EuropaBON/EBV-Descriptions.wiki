@@ -8,7 +8,7 @@
 
 * [The communities of benthic invertebrates in European lakes and rivers](./Freshwater-The-communities-of-benthic-invertebrates-in-European-lakes-and-rivers)
 
-* [Ecological Quality Ratio (EQR) of freshwater fish](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-freshwater-fish)
+* [The communities of fishes in European lakes and rivers](./Freshwater-The-communities-of-fishes-in-European-lakes-and-rivers)
 
 * [Ecological Quality Ratio (EQR) of freshwater zooplankton](./Freshwater-Ecological-Quality-Ratio-(EQR)-of-zooplankton)
 
