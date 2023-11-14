@@ -1,5 +1,5 @@
 # EBV Descriptions
-The detailed description of the EBVs is divided into the different realm and EBV classes.
+The detailed description of the EBVs is divided into the different realm and EBV classes. The IDs for each EBV follow a coding system which can be found [here](./Coding-System).
 
 ## Master EBV List
 [Overview table](./Master-EBV-List) holding all 84 EBV definitions in one view.

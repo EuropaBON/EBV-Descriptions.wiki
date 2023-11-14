@@ -1,0 +1,8 @@
+# Overview of the EBV Names for Marine - Ecosystem structure
+
+* [Ecosystem distribution of hard corals habitats](./Marine-Ecosystem-distribution-of-hard-corals-habitats)
+* [Ecosystem distribution of marine macroalgae canopy cover](./Marine-Ecosystem-distribution-of-marine-macroalgae-canopy-cover)
+* [Ecosystem distribution of marine seagrass habitats](./Marine-Ecosystem-distribution-of-marine-seagrass-habitats)
+* [Ecosystem distribution of oyster reef habitats](./Marine-Ecosystem-distribution-of-oyster-reef-habitats)
+
+Go back to [home page](./Home)
