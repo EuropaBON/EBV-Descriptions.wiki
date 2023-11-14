@@ -1,0 +1,16 @@
+# Fire disturbance regime
+
+| Key                            | Value                                                                                                                                                                                                                |
+|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ID                             | Eco_EF_dtb_fire_TER                                                                                                                                                                                                  |
+| Realm                          | Terrestrial                                                                                                                                                                                                          |
+| EBV class                      | Ecosystem function                                                                                                                                                                                                   |
+| EBV name                       | Fire disturbance regime                                                                                                                                                                                              |
+| Step in identification process | Internal review process                                                                                                                                                                                              |
+| Definition                     | The frequency, intensity and size of fire disturbances in vegetation in contiguous spatial units.                                                                                                                    |
+| Metric                         | <ul><li>Average disturbance size (Senf & Seidl, 2021, Nat Sust) </li><li>Avreage disturbance severity (Senf & Seidl, 2021, Nat Sust) </li><li>Average disturbance frequency (Senf & Seidl, 2021, Nat Sust)</li></ul> |
+| Spatial resolution unit        | 10x10m - 100x100m                                                                                                                                                                                                    |
+| Temporal resolution unit       | 1 year                                                                                                                                                                                                               |
+| Entity                         | European terrestrial land areas and EUNIS forest habitats (e.g. level 3 or 4)                                                                                                                                        |
+
+Go back to [Terrestrial Ecosystem function](./Terrestrial-Ecosystem-function)

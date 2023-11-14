@@ -1,0 +1,16 @@
+# River Connectivity - Free river flow
+
+| Key                            | Value                                                                                                                                                                                                                        |
+|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ID                             | Eco_ES_con_habi_FW                                                                                                                                                                                                           |
+| Realm                          | Freshwater                                                                                                                                                                                                                   |
+| EBV class                      | Ecosystem structure                                                                                                                                                                                                          |
+| EBV name                       | River Connectivity/Free river flow                                                                                                                                                                                           |
+| Step in identification process | Internal review process                                                                                                                                                                                                      |
+| Definition                     | The length of free-flowing rivers (without barriers) and the natural longitudinal and lateral connectivity of rivers and lakes.                                                                                              |
+| Metric                         | <ul><li>The percentage of free flowing river length per sub-catchment </li><li>The presence, number and location of artificial barriers in river segments </li><li>The connectivity between rivers, lakes and pond</li></ul> |
+| Spatial resolution unit        | 0.1×0.1km - 1×1km or per river segment                                                                                                                                                                                       |
+| Temporal resolution unit       | 6 years                                                                                                                                                                                                                      |
+| Entity                         | Broad types of rivers or level 3 EUNIS river habitats                                                                                                                                                                        |
+
+Go back to [Freshwater Ecosystem structure](./Freshwater-Ecosystem-structure)

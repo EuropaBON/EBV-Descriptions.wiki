@@ -1,0 +1,16 @@
+# Functional composition of marine plankton (based on traits)
+
+| Key                            | Value                                                                                                                                                                                                      |
+|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ID                             | Eco_CC_com_micr_MA                                                                                                                                                                                         |
+| Realm                          | Marine                                                                                                                                                                                                     |
+| EBV class                      | Community composition                                                                                                                                                                                      |
+| EBV name                       | Functional composition of marine plankton (based on traits)                                                                                                                                                |
+| Step in identification process | User & Policy Needs Assessment                                                                                                                                                                             |
+| Definition                     | The functional composition and diversity (e.g. based on morphological, physiological or behavioral traits) of marine plankton in EU's marine waters within contiguous spatial units (grid cells) over time |
+| Metric                         | <ul><li>Presence and dominance of key functional groups or life forms </li><li>Diversity of functional groups or life forms </li><li>Functional diversity indices</li></ul>                                |
+| Spatial resolution unit        | 10x10km - 50x50km                                                                                                                                                                                          |
+| Temporal resolution unit       | 1 year                                                                                                                                                                                                     |
+| Entity                         | Plankton in EU's marine waters as defined in the Marine Strategy Framework Directive - Review and analysis of EU Member States’ 2018 reports - Descriptor 1: Pelagic habitats                              |
+
+Go back to [Marine Community composition](./Marine-Community-composition)

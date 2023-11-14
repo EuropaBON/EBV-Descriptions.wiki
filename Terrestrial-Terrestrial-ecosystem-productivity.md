@@ -1,0 +1,16 @@
+# Terrestrial ecosystem productivity
+
+| Key                            | Value                                                                                                                                                                                                                                   |
+|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ID                             | Eco_EF_pro_unsp_TER                                                                                                                                                                                                                     |
+| Realm                          | Terrestrial                                                                                                                                                                                                                             |
+| EBV class                      | Ecosystem function                                                                                                                                                                                                                      |
+| EBV name                       | Terrestrial ecosystem productivity                                                                                                                                                                                                      |
+| Step in identification process | User & Policy Needs Assessment                                                                                                                                                                                                          |
+| Definition                     | Productivity in an ecosystem refers to the percentage of energy that enters the ecosystem in the form of biomass at a particular trophic level. It is the rate at which biomass is formed in the ecosystem.                             |
+| Metric                         | <ul><li>Gross primary production (e.g. gC/m2/year) </li><li>Respiration (e.g. gC/m2/year) </li><li>Net primary production (e.g. gC/m2/year) </li><li>Net secondary production (e.g. gC/m2/year) </li><li>Biomass (e.g. gC/m2)</li></ul> |
+| Spatial resolution unit        | 10x10m - 100x100 m                                                                                                                                                                                                                      |
+| Temporal resolution unit       | 1 year                                                                                                                                                                                                                                  |
+| Entity                         | European terrestrial land areas                                                                                                                                                                                                         |
+
+Go back to [Terrestrial Ecosystem function](./Terrestrial-Ecosystem-function)
