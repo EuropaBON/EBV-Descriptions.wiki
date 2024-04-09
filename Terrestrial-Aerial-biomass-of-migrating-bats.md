@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                             |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_bio_mamm_TER                                                                                                                                               |
+| ID                             | CC_bio_mamm_TER                                                                                                                                               |
 | Realm                          | Terrestrial                                                                                                                                                       |
 | EBV class                      | Community composition                                                                                                                                             |
 | EBV name                       | Aerial biomass of migrating bats                                                                                                                                  |
