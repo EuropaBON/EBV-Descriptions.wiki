@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                              |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_abn_inse_TER                                                                                                                               |
+| ID                             | SP_abn_inse_TER                                                                                                                               |
 | Realm                          | Terrestrial                                                                                                                                        |
 | EBV class                      | Species populations                                                                                                                                |
 | EBV name                       | Species abundances of butterflies                                                                                                                  |
