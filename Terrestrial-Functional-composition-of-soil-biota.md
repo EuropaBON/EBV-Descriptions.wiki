@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                                         |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_com_micr_TER                                                                                                                                                                           |
+| ID                             | CC_com_micr_TER                                                                                                                                                                           |
 | Realm                          | Terrestrial                                                                                                                                                                                   |
 | EBV class                      | Community composition                                                                                                                                                                         |
 | EBV name                       | Functional composition of soil biota                                                                                                                                                          |
