@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                         |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_bird_TER                                                                                                                           |
+| ID                             | ST_phe_bird_TER                                                                                                                           |
 | Realm                          | Terrestrial                                                                                                                                   |
 | EBV class                      | Species traits                                                                                                                                |
 | EBV name                       | Phenology of migration of terrestrial birds                                                                                                   |
