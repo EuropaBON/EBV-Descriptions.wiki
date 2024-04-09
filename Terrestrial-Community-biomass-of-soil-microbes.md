@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                     |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_bio_micr_TER                                                                                                                                                       |
+| ID                             | CC_bio_micr_TER                                                                                                                                                       |
 | Realm                          | Terrestrial                                                                                                                                                               |
 | EBV class                      | Community composition                                                                                                                                                     |
 | EBV name                       | Community biomass of soil microbes                                                                                                                                        |
