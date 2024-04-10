@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                     |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_ES_dis_habi_TER                                                                                                                       |
+| ID                             | ES_dis_habi_TER                                                                                                                       |
 | Realm                          | Terrestrial                                                                                                                               |
 | EBV class                      | Ecosystem structure                                                                                                                       |
 | EBV name                       | Ecosystem distribution of terrestrial EUNIS Habitats                                                                                      |
