@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                           |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_fish_MA                                                                                                                                             |
+| ID                             | SP_dis_fish_MA                                                                                                                                             |
 | Realm                          | Marine                                                                                                                                                          |
 | EBV class                      | Species populations                                                                                                                                             |
 | EBV name                       | Species distributions of marine fishes                                                                                                                          |
