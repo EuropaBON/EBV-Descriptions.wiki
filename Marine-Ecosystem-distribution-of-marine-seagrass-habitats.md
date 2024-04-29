@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                            |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_ES_dis_plan_MA                                                                                                                               |
+| ID                             | ES_dis_plan_MA                                                                                                                               |
 | Realm                          | Marine                                                                                                                                           |
 | EBV class                      | Ecosystem structure                                                                                                                              |
 | EBV name                       | Ecosystem distribution of marine seagrass habitats                                                                                               |
