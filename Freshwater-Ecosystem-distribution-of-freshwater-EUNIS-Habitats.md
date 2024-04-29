@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_ES_dis_habi_FW                                                                                                                  |
+| ID                             | ES_dis_habi_FW                                                                                                                  |
 | Realm                          | Freshwater                                                                                                                          |
 | EBV class                      | Ecosystem structure                                                                                                                 |
 | EBV name                       | Ecosystem distribution of freshwater EUNIS Habitats                                                                                 |
