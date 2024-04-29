@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                        |
 |--------------------------------|----------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_fish_FW                                                                           |
+| ID                             | ST_phe_fish_FW                                                                           |
 | Realm                          | Freshwater                                                                                   |
 | EBV class                      | Species traits                                                                               |
 | EBV name                       | Phenology of migration of freshwater fishes                                                  |
