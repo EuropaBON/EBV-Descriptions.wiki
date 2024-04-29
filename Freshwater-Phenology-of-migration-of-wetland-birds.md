@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                     |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_bird_FW                                                                                                                        |
+| ID                             | ST_phe_bird_FW                                                                                                                        |
 | Realm                          | Freshwater                                                                                                                                |
 | EBV class                      | Species traits                                                                                                                            |
 | EBV name                       | Phenology of migration of wetland birds                                                                                                   |
