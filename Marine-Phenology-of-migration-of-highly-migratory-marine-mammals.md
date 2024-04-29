@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                          |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_mamm_MA                                                                                                                                                             |
+| ID                             | ST_phe_mamm_MA                                                                                                                                                             |
 | Realm                          | Marine                                                                                                                                                                         |
 | EBV class                      | Species traits                                                                                                                                                                 |
 | EBV name                       | Phenology of migration of highly migratory marine mammals                                                                                                                      |
