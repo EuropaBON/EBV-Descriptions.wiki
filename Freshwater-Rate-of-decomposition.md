@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                        |
 |--------------------------------|----------------------------------------------------------------------------------------------|
-| ID                             | Eco_EF_dec_habi_FW                                                                           |
+| ID                             | EF_dec_habi_FW                                                                           |
 | Realm                          | Freshwater                                                                                   |
 | EBV class                      | Ecosystem function                                                                           |
 | EBV name                       | Rate of decomposition                                                                        |
