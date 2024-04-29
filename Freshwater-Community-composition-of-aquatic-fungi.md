@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                      |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_com_fung_FW                                                                                                                                                         |
+| ID                             | CC_com_fung_FW                                                                                                                                                         |
 | Realm                          | Freshwater                                                                                                                                                                 |
 | EBV class                      | Community composition                                                                                                                                                      |
 | EBV name                       | Community composition of aquatic fungi                                                                                                                                     |
