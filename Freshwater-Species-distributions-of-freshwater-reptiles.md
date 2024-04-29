@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                              |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_rept_FW                                                                                                                                                |
+| ID                             | SP_dis_rept_FW                                                                                                                                                |
 | Realm                          | Freshwater                                                                                                                                                         |
 | EBV class                      | Species populations                                                                                                                                                |
 | EBV name                       | Species distributions of freshwater reptiles                                                                                                                       |
