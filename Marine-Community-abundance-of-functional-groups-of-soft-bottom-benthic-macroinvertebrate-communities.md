@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                     |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_abn_inve_MA                                                                                                        |
+| ID                             | CC_abn_inve_MA                                                                                                        |
 | Realm                          | Marine                                                                                                                    |
 | EBV class                      | Community composition                                                                                                     |
 | EBV name                       | Community abundance of functional groups of soft-bottom benthic macroinvertebrate communities                             |
