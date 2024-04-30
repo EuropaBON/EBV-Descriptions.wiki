@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                              |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | ES_dis_cora_MA                                                                                                                                 |
+| ID                             | Eco_ES_dis_cora_MA                                                                                                                                 |
 | Realm                          | Marine                                                                                                                                             |
 | EBV class                      | Ecosystem structure                                                                                                                                |
 | EBV name                       | Ecosystem distribution of hard corals habitats                                                                                                     |

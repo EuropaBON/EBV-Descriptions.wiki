@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                            |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------|
-| ID                             | CC_bio_inve_TER                                                                                              |
+| ID                             | Eco_CC_bio_inve_TER                                                                                              |
 | Realm                          | Terrestrial                                                                                                      |
 | EBV class                      | Community composition                                                                                            |
 | EBV name                       | Community biomass of selected functional groups of terrestrial arthropods (e.g. predator, decomposer)            |

@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                               |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | SP_dis_rept_TER                                                                                                                                                |
+| ID                             | Spp_ SP_dis_rept_TER                                                                                                                                                |
 | Realm                          | Terrestrial                                                                                                                                                         |
 | EBV class                      | Species populations                                                                                                                                                 |
 | EBV name                       | Species distributions of terrestrial reptiles                                                                                                                       |

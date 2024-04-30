@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                        |
 |--------------------------------|----------------------------------------------------------------------------------------------|
-| ID                             | EF_dec_habi_FW                                                                           |
+| ID                             | Eco_EF_dec_habi_FW                                                                           |
 | Realm                          | Freshwater                                                                                   |
 | EBV class                      | Ecosystem function                                                                           |
 | EBV name                       | Rate of decomposition                                                                        |
@@ -14,3 +14,6 @@
 | Entity                         | Freshwater habitats in streams, river margins, ponds or lake littorals.                      |
 
 Go back to [Freshwater Ecosystem function](./Freshwater-Ecosystem-function)
+
+## Comments:
+<ul><li>https://link.springer.com/chapter/10.1007/978-3-030-72854-0_21.</li></ul>

@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                  |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | SP_dis_lich_TER                                                                                                                                                   |
+| ID                             | Spp_ SP_dis_lich_TER                                                                                                                                                   |
 | Realm                          | Terrestrial                                                                                                                                                            |
 | EBV class                      | Species populations                                                                                                                                                    |
 | EBV name                       | Species distributions of lichens (as indicators of pollution)                                                                                                          |

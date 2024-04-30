@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                   |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | ST_phe_fish_MA                                                                                                                                                      |
+| ID                             | Spp_ST_phe_fish_MA                                                                                                                                                      |
 | Realm                          | Marine                                                                                                                                                                  |
 | EBV class                      | Species traits                                                                                                                                                          |
 | EBV name                       | Phenology of migration of highly migratory marine fish                                                                                                                  |

@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                                                      |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | CC_com_micr_MA                                                                                                                                                                                         |
+| ID                             | Eco_CC_com_micr_MA                                                                                                                                                                                         |
 | Realm                          | Marine                                                                                                                                                                                                     |
 | EBV class                      | Community composition                                                                                                                                                                                      |
 | EBV name                       | Functional composition of marine plankton (based on traits)                                                                                                                                                |

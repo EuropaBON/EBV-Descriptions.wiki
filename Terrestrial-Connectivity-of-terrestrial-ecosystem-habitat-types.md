@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | ES_con_habi_TER                                                                                                                                                  |
+| ID                             | Eco_ES_con_habi_TER                                                                                                                                                  |
 | Realm                          | Terrestrial                                                                                                                                                          |
 | EBV class                      | Ecosystem structure                                                                                                                                                  |
 | EBV name                       | Connectivity of terrestrial ecosystem habitat types                                                                                                                  |

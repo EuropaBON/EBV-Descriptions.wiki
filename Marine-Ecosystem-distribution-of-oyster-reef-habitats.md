@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                               |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | ES_dis_oyst_MA                                                                                                                                  |
+| ID                             | Eco_ES_dis_oyst_MA                                                                                                                                  |
 | Realm                          | Marine                                                                                                                                              |
 | EBV class                      | Ecosystem structure                                                                                                                                 |
 | EBV name                       | Ecosystem distribution of oyster reef habitats                                                                                                      |
