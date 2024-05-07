@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                       |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_abn_dise_TER                                                                                                                        |
+| ID                             | SP_abn_dise_TER                                                                                                                        |
 | Realm                          | Terrestrial                                                                                                                                 |
 | EBV class                      | Species populations                                                                                                                         |
 | EBV name                       | Species abundances of selected terrestrial animal disease vectors                                                                           |
