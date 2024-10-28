@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                     |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_plan_TER                                                                                                                                                       |
+| ID                             | Spp_ST_phe_plan_TE                                                                                                                                                        |
 | Realm                          | Terrestrial                                                                                                                                                               |
 | EBV class                      | Species traits                                                                                                                                                            |
 | EBV name                       | Phenology of flowering and leaf senescence                                                                                                                                |

@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                        |
 |--------------------------------|----------------------------------------------------------------------------------------------|
-| ID                             | Eco_EF_pro_mamm_TER                                                                          |
+| ID                             | Eco_EF_pro_mamm_TE                                                                           |
 | Realm                          | Terrestrial                                                                                  |
 | EBV class                      | Ecosystem function                                                                           |
 | EBV name                       | Total mammal herbivory                                                                       |

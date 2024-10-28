@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                            |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_abn_inse_TER                                                                                                                              |
+| ID                             | Eco_CC_abn_inse_TE                                                                                                                               |
 | Realm                          | Terrestrial                                                                                                                                      |
 | EBV class                      | Community composition                                                                                                                            |
 | EBV name                       | Community abundance and taxonomic diversity of pollinator insects                                                                                |

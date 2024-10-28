@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                             |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_ES_bio_habi_TER                                                                                                                                               |
+| ID                             | Eco_ES_bio_habi_TE                                                                                                                                                |
 | Realm                          | Terrestrial                                                                                                                                                       |
 | EBV class                      | Ecosystem structure                                                                                                                                               |
 | EBV name                       | Standing and lying deadwood                                                                                                                                       |

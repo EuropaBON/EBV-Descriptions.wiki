@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                   |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_EF_dec_unsp_TER                                                                                                     |
+| ID                             | Eco_EF_dec_unsp_TE                                                                                                      |
 | Realm                          | Terrestrial                                                                                                             |
 | EBV class                      | Ecosystem function                                                                                                      |
 | EBV name                       | Rate of decomposition                                                                                                   |

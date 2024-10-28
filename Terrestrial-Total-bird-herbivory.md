@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                        |
 |--------------------------------|----------------------------------------------------------------------------------------------|
-| ID                             | Eco_EF_pro_bird_TER                                                                          |
+| ID                             | Eco_EF_pro_bird_TE                                                                           |
 | Realm                          | Terrestrial                                                                                  |
 | EBV class                      | Ecosystem function                                                                           |
 | EBV name                       | Total bird herbivory                                                                         |

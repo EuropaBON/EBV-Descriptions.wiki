@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                                          |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_mphy_FW                                                                                                                                                                            |
+| ID                             | Spp_SP_dis_mphy_FW                                                                                                                                                                             |
 | Realm                          | Freshwater                                                                                                                                                                                     |
 | EBV class                      | Species populations                                                                                                                                                                            |
 | EBV name                       | Species distributions of freshwater macrophytes                                                                                                                                                |

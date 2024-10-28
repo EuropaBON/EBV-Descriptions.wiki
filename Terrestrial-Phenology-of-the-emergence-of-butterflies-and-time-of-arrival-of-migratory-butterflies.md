@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                        |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_inse_TER                                                                                                          |
+| ID                             | Spp_ST_phe_inse_TE                                                                                                           |
 | Realm                          | Terrestrial                                                                                                                  |
 | EBV class                      | Species traits                                                                                                               |
 | EBV name                       | Phenology of the emergence of butterflies and time of arrival of migratory butterflies                                       |

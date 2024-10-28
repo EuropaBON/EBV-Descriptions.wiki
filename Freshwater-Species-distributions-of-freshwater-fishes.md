@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                       |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_fish_FW                                                                                                         |
+| ID                             | Spp_SP_dis_fish_FW                                                                                                          |
 | Realm                          | Freshwater                                                                                                                  |
 | EBV class                      | Species populations                                                                                                         |
 | EBV name                       | Species distributions of freshwater fishes                                                                                  |

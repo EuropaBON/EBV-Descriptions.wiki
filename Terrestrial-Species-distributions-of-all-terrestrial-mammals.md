@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                              |
 |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_mamm_TER                                                                                                                                               |
+| ID                             | Spp_SP_dis_mamm_TE                                                                                                                                                 |
 | Realm                          | Terrestrial                                                                                                                                                        |
 | EBV class                      | Species populations                                                                                                                                                |
 | EBV name                       | Species distributions of all terrestrial mammals                                                                                                                   |

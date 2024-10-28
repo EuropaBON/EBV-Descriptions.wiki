@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                                                  |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | SP_abn_pest_TER                                                                                                                                                                   |
+| ID                             | Spp_SP_abn_pest_TE                                                                                                                                                                     |
 | Realm                          | Terrestrial                                                                                                                                                                            |
 | EBV class                      | Species populations                                                                                                                                                                    |
 | EBV name                       | Species abundances of selected terrestrial crop and forest pests                                                                                                                       |

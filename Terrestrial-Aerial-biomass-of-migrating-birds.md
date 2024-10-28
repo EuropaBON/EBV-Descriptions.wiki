@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                               |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Eco_CC_bio_bird_TER                                                                                                                                                 |
+| ID                             | Eco_CC_bio_bird_TE                                                                                                                                                  |
 | Realm                          | Terrestrial                                                                                                                                                         |
 | EBV class                      | Community composition                                                                                                                                               |
 | EBV name                       | Aerial biomass of migrating birds                                                                                                                                   |

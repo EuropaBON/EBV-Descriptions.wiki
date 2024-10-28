@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                                                               |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_mamm_MA                                                                                                                                                 |
+| ID                             | Spp_SP_dis_mamm_MA                                                                                                                                                  |
 | Realm                          | Marine                                                                                                                                                              |
 | EBV class                      | Species populations                                                                                                                                                 |
 | EBV name                       | Species distributions of marine mammals                                                                                                                             |

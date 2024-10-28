@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                        |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ST_phe_frui_TER                                                                                                          |
+| ID                             | Spp_ST_phe_frui_TE                                                                                                           |
 | Realm                          | Terrestrial                                                                                                                  |
 | EBV class                      | Species traits                                                                                                               |
 | EBV name                       | Phenology of fructification of wild fruits                                                                                   |

@@ -2,7 +2,7 @@
 
 | Key                            | Value                                                                                                                               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| ID                             | Spp_ SP_dis_alie_FW                                                                                                                 |
+| ID                             | Spp_SP_dis_alie_FW                                                                                                                  |
 | Realm                          | Freshwater                                                                                                                          |
 | EBV class                      | Species populations                                                                                                                 |
 | EBV name                       | Species distributions of invasive alien freshwater taxa of European concern                                                         |
