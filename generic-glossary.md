@@ -62,4 +62,5 @@
 |Monitoring scheme|Systematic/standardised monitoring scheme where a field protocol is followed, and able to provides quantitative data on biodiversity for a given study area. Sampling under monitoring schemes can be carried out once or repeatedly over a given time frame. The former generates once-off estimates whereas the latter generates a time-series of estimates.||
 |Systematic/ standardised monitoring|Existence of a scheme where a specific field protocol is followed.||
 |European Integration Monitoring Initiatives (captured in the EuropaBON web-based database)|Initiative that integrates biodiversity data from systematic monitoring programs and that are able to generate an EBV /EESV/ Indicator at the European spatial scale. In most cases, these initiatives are associated with monitoring networks coordinated at the supranational level. Occasionally, initiatives also integrate data from non-systematic surveys.||
+
 Go back to [home page](./Home)
